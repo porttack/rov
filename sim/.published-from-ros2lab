@@ -1,2 +1,2 @@
-copied from nodes/rov_sim/web of the ros2lab repo at commit d94a9b8 on 2026-12-03T20:30Z
+copied from nodes/rov_sim/web of the ros2lab repo at commit 96bb5b2 on 2026-12-03T20:44Z
 edit it there, then run tools/publish_web.sh again: changes made here are overwritten
