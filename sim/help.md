@@ -289,7 +289,7 @@ A micro:bit that talks over the **radio** can use the same lines through a gatew
 | Nothing moves | look at the log: do the `p:` lines arrive? Is the value between -1 and 1? Is a program still `print`ing text that is not a line? |
 | It moves, then stops by itself | the cable came loose, or the board reset: the thrusters stop when the link breaks |
 
-Printable handouts for a class project: the [serial protocol cheat sheet](handout.html?doc=cheatsheet) and the [final project planning organizer](handout.html?doc=planner) and the [two micro:bits over radio handout](handout.html?doc=radio) (each has a Print button).
+Printable handouts for a class project: the [serial protocol cheat sheet](handout.html?doc=cheatsheet) and the [final project planning organizer](handout.html?doc=planner) and the [two micro:bits over radio handout](handout.html?doc=radio) (each has a Print button). The [lesson slides](slides.html) go with them.
 
 ## Page options and settings {#options}
 
@@ -333,6 +333,7 @@ Other options:
 | `buoyancy=positive`, `neutral` or `negative` | start floating, hovering, or sinking |
 | `quality=high`, `low`, `lowest` or `auto` | graphics level; **Auto** lowers it by itself if the page runs slowly, and `lowest` hides the ROV camera window |
 | `view=orbit`, `deck`, `follow` or `top` | the camera view the page starts in (normally `orbit`; with a mission `deck`). The buttons change it while the page runs |
+| `code=on` | **Code mode** (the **Code** button does this too): a CMU-style window where you write Python that drives the thrusters from the keyboard and mouse with `onKeyPress`, `onKeyRelease`, `onKeyHold`, `onStep` and `onMousePress` / `onMouseDrag` ...; the page's own keys, switch box, sticks, Alt + mouse and game controller are all switched off, so only your program moves the ROV. Set `rov.t1 = 0.8` ... `rov.t4`; read `rov.depth` and `rov.heading`. The editor has examples (floating up and down with the arrow keys is the first). |
 | `mode=local` or `mode=server` | force the built-in simulation, or the Python server |
 | `selftest` | the page drives itself for a few seconds and writes PASS or FAIL in its title |
 
