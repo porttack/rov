@@ -1,0 +1,378 @@
+---
+# Jekyll: this front matter makes it a Sass file.
+---
+// Minima's skin first, then the slice of learn.porttack.com's stylesheet that
+// ROV lessons use (lesson page, notes page, callouts, print rules). Copied,
+// not shared: two sites cannot share Sass without a third repo.
+@import "minima";
+
+.pathway-back {
+  font-size: 0.9em;
+  margin-bottom: 0.5em;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+// Minima's own default link style has no underline until :hover -- fine for
+// a nav/button-styled link (an arrow, a border, a pill shape already says
+// "click me"), but a plain inline link in running prose then has no way to
+// read as a link at all until a reader happens to hover it. Lesson bodies
+// are full of exactly that (figure captions, glossary entries, standards
+// notes, "see also" references), so restore the underline for links inside
+// lesson content specifically. The handful of nav-styled links already
+// opting out (.pathway-back above, .lesson-prev/.lesson-next below) keep
+// doing so explicitly, same convention either way.
+article.lesson a {
+  text-decoration: underline;
+}
+
+.lesson-label {
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.05em;
+  color: $grey-color;
+}
+
+figure {
+  margin: 1.5em 0;
+  text-align: center;
+
+  img {
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  figcaption {
+    font-size: 0.9em;
+    color: $grey-color-dark;
+    margin-top: 0.4em;
+  }
+}
+
+// A small screenshot (a dialog, a menu) that shouldn't stretch to the full
+// article width the way a photo or diagram does.
+figure.figure-small img {
+  max-width: 420px;
+}
+
+.callout {
+  margin: 1.5em 0;
+  padding: 1em 1.2em;
+  border-left: 5px solid $grey-color;
+  background: $grey-color-light;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  &.warning {
+    border-left-color: #c0392b;
+    background: #fdecea;
+  }
+
+  &.note {
+    border-left-color: #2980b9;
+    background: #eaf3fb;
+  }
+
+  &.challenge {
+    border-left-color: #8e44ad;
+    background: #f4eaf8;
+  }
+}
+
+.lesson-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  margin-top: 2.5em;
+  padding-top: 1.2em;
+  border-top: 1px solid $grey-color-light;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.lesson-nav-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+
+  .lesson-next {
+    margin-left: auto;
+    text-align: right;
+  }
+}
+
+.lesson-nav-top {
+  margin-bottom: 1.6em;
+  padding-bottom: 1.2em;
+  border-bottom: 1px solid $grey-color-light;
+  font-size: 0.95em;
+}
+
+// One row of same-size buttons: Print, Word, Slides, answer key.
+.lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+
+  .print-button {
+    display: inline-flex;
+    align-items: center;
+    font: inherit;
+    font-size: 0.9em;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: $text-color;
+    background: #fff;
+    border: 1px solid #c8c8c8;
+    border-radius: 6px;
+    padding: 0.45em 0.95em;
+    cursor: pointer;
+    text-decoration: none;
+
+    &:hover {
+      background: $grey-color-light;
+      border-color: $grey-color;
+      text-decoration: none;
+    }
+  }
+}
+
+.provenance {
+  margin-top: 2em;
+  font-size: 0.85em;
+  color: $grey-color-dark;
+
+  .provenance-link {
+    font-size: 0.85em;
+
+    a {
+      text-decoration: underline;
+    }
+  }
+}
+
+.lesson-subtitle {
+  margin: 0.15em 0 0;
+  font-size: 0.9em;
+  color: $grey-color-dark;
+}
+
+.lesson-companion-link {
+  margin-left: 0.6em;
+  font-size: 0.8em;
+  white-space: nowrap;
+  color: $grey-color-dark;
+  border: 1px solid $grey-color-light;
+  border-radius: 1em;
+  padding: 0.1em 0.7em;
+}
+
+// Same pill links as the pathway index's contents list, but shown directly
+// on the lesson page itself, so a reader who landed here straight from a
+// link doesn't have to go back to the pathway index to find the organizer
+// or slides. Right-aligned to sit near the title without competing with it.
+.lesson-companions {
+  text-align: right;
+  margin: 0.3em 0 1em;
+
+  .lesson-companion-link {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .lesson-companion-link + .lesson-companion-link {
+    margin-left: 0.6em;
+  }
+}
+
+.lesson-sublist {
+  list-style: none;
+  padding-left: 1.2em;
+  margin: 0.3em 0 0.6em;
+  font-size: 0.85em;
+
+  a {
+    color: $grey-color-dark;
+  }
+}
+
+.checkoff-fields {
+  display: flex;
+  gap: 1.5em;
+  align-items: baseline;
+  margin: 1.5em 0;
+}
+
+.fill-line {
+  display: inline-block;
+  min-width: 12em;
+  border-bottom: 1px solid $grey-color;
+
+  &.short {
+    min-width: 5em;
+  }
+}
+
+p.fill-line {
+  display: block;
+  min-width: 0;
+  height: 1.6em;
+}
+
+table.checkoff {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+
+  th, td {
+    border: 1px solid $grey-color;
+    padding: 0.5em 0.7em;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: $grey-color-light;
+  }
+
+  td.checkbox-cell {
+    width: 2.5em;
+    text-align: center;
+  }
+
+  &.checkoff-voltage td:not(:first-child) {
+    height: 2em;
+  }
+
+  // A worked example already filled in, so students know the expected
+  // answer format before their own first blank row. The "Example:" text
+  // in the cell carries the meaning on its own (in case styling is lost,
+  // e.g. in the Word export); this is just a visual reinforcement.
+  tr.example-row td {
+    font-style: italic;
+    background: $grey-color-light;
+  }
+
+  // Vocabulary tables (term + blank definition): the term column only ever
+  // holds a short word, but the definition column is where a student
+  // actually writes -- give it most of the row instead of letting an empty
+  // cell collapse to the width of its own header text. Extra vertical
+  // padding on top, since an empty cell has nothing else to force a taller
+  // row for a multi-line answer.
+  &.vocab-table {
+    table-layout: fixed;
+
+    th:first-child, td:first-child {
+      width: 30%;
+    }
+
+    td {
+      padding-top: 1.1em;
+      padding-bottom: 1.1em;
+    }
+
+    // A third, narrow column for physical pin numbers, between the term and
+    // its definition -- makes students check the pinout figure again rather
+    // than answer from memory.
+    &.with-pins {
+      th:nth-child(2), td:nth-child(2) {
+        width: 16%;
+      }
+    }
+  }
+
+  // Component ID tables (a labeled figure's parts, matched to a category and
+  // a description): column widths are set via <colgroup><col> in the markup
+  // itself, not here -- table-layout: fixed sizes columns from the first
+  // row's own cells, and the letter column's width lived only on its body
+  // <td class="checkbox-cell">, never its header <th>, so it was ignored.
+  // A <colgroup> is unambiguous regardless of which row has a class on it.
+  &.components-table {
+    table-layout: fixed;
+
+    td {
+      padding-top: 1.1em;
+      padding-bottom: 1.1em;
+    }
+  }
+}
+
+.checkoff-note {
+  font-size: 0.9em;
+  color: $grey-color-dark;
+}
+
+// An empty, bordered space for a hand-drawn answer (a sketch, a diagram).
+// Dashed rather than solid so it reads as "draw here," not a photo frame.
+.draw-box {
+  border: 1px dashed $grey-color;
+  border-radius: 4px;
+  min-height: 7em;
+  margin: 1em 0;
+}
+
+// Extra line-height so an inline .fill-line sitting mid-sentence has room to
+// write on, instead of crowding the line of text above it.
+.fill-line-paragraph {
+  line-height: 2.4;
+}
+
+.answer-key {
+  margin-top: 2.5em;
+  padding-top: 1em;
+  border-top: 2px solid $grey-color-light;
+}
+
+/* ROV Scout journey (/rov): session agendas, library lists, phases. */
+.rov-items { list-style: none; margin: .4rem 0 1rem; padding: 0; }
+.rov-item { margin: .3rem 0; padding: .35rem .6rem; border: 1px solid #d0d7de; border-radius: 8px; font-size: .92rem; background: #fbfcfd; }
+.rov-kind { display: inline-block; min-width: 4.8rem; margin-right: .5rem; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #57606a; }
+.rov-meta { color: #57606a; font-size: .84rem; margin: 0 .4rem; }
+.rov-out { font-size: .84rem; }
+.rov-min { display: inline-block; margin-left: .5rem; padding: .05rem .5rem; border-radius: 999px; background: #e0f1f2; color: #1b1f23; font-size: .78rem; font-weight: 600; vertical-align: middle; }
+.rov-phase { margin: 1.4rem 0; padding: .8rem 1rem 1rem; border-left: 5px solid var(--c, #3a86c8); background: var(--cb, rgba(58, 134, 200, .08)); border-radius: 0 10px 10px 0; }
+.rov-phase h3 { margin: 0 0 .2rem; }
+.rov-phase p { margin: 0 0 .5rem; color: #57606a; }
+.rov-sessions { list-style: none; margin: 0; padding: 0; }
+.rov-sessions li { margin: .25rem 0; }
+.rov-sessions .rov-num { display: inline-block; width: 1.9rem; height: 1.9rem; line-height: 1.9rem; margin-right: .5rem; text-align: center; border-radius: 50%; background: var(--c, #3a86c8); color: #fff; font-weight: 700; font-size: .85rem; }
+.rov-sessions .rov-sub { color: #57606a; font-size: .9rem; }
+.rov-back { margin: 0 0 1rem; }
+.rov-clock { width: 100%; border-collapse: collapse; margin: .5rem 0 1.2rem; font-size: .92rem; }
+
+@media print {
+  .site-header,
+  .site-footer,
+  .pathway-back,
+  .lesson-nav,
+  .print-button,
+  .lesson-companions {
+    display: none !important;
+  }
+
+  figure,
+  .callout,
+  table.checkoff tr,
+  .draw-box {
+    break-inside: avoid;
+  }
+
+  .no-split-table { break-inside: avoid; }
+
+  .checkoff-questions li { margin-bottom: 0.7em; }
+  p.fill-line { height: 1.3em; }
+  .fill-line-paragraph { line-height: 2; }
+  h2 { margin-top: 1em; margin-bottom: 0.3em; }
+  h3 { margin-top: 0.8em; margin-bottom: 0.2em; }
+  table.checkoff th,
+  table.checkoff td { padding: 0.3em 0.6em; }
+  h1, h2, h3 { break-after: avoid; }
+}

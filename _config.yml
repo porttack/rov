@@ -9,6 +9,24 @@ theme: minima
 minima:
   skin: classic
 
+author: "Eric Brown"
+author_url: "https://porttack.com"
+
+collections:
+  lessons:
+    output: true
+    permalink: /lessons/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: lessons
+    values:
+      layout: lesson
+
+header_pages:
+  - index.md
+
 plugins:
   - jekyll-seo-tag
 

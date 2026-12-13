@@ -42,6 +42,22 @@ The old `rov.porttack.com/calendar/`, `/newsletter/` and `/year/` are in
 parents' emails. This site must carry redirect pages for them to
 slvrov.porttack.com for as long as those links circulate.
 
+## Layout, styles and standards
+
+- Lessons are the `lessons` collection (`_lessons/`, address `/lessons/<name>/`,
+  layout `lesson`). Slides and other self-contained pages are plain files under
+  `lessons/` with a `permalink`.
+- `assets/main.scss` is minima plus a slice of `learn`'s stylesheet (lesson
+  page, notes page, callouts, print rules), copied because two sites cannot
+  share Sass. When a lesson needs a class that is missing, copy that rule from
+  `learn/assets/main.scss`.
+- **Standards alignment stays on learn.porttack.com.** The author wants no
+  duplicate of the data or the widget. When a page here needs the widget, load
+  it cross-origin the way `porttack.com/_includes/standards-alignment.html`
+  does (learn serves the carrier JSON with `access-control-allow-origin: *`).
+  The carriers are edited only in `learn/_standards/carriers/`. Links to the
+  MATE map and other standards pages go to learn by full address.
+
 ## Licensing, the part that is expensive to unwind
 
 - **Never mix sources on one page.** A page is entirely original or entirely

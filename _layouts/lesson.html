@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="lesson">
+  <p class="pathway-back"><a href="{{ '/' | relative_url }}">&larr; ROV</a></p>
+  <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}Lesson {{ page.order }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="lesson-subtitle">{{ page.subtitle }}</p>{% endif %}
+  {% if page.slides_link or page.organizer_link %}
+  <p class="lesson-companions">
+    {% if page.organizer_link %}<a class="lesson-companion-link" href="{{ page.organizer_link | relative_url }}">Notes page</a>{% endif %}
+    {% if page.slides_link %}<a class="lesson-companion-link" href="{{ page.slides_link | relative_url }}">Slides</a>{% endif %}
+  </p>
+  {% endif %}
+
+  {{ content }}
+
+  <nav class="lesson-nav">
+    <div class="lesson-actions">
+      <button class="print-button" onclick="window.print()">Print this page</button>
+    </div>
+  </nav>
+
+  {% include provenance.html %}
+</article>
