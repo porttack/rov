@@ -1,9 +1,20 @@
 ---
 layout: default
 ---
+{% assign pathway_meta = site.data.pathways | where: "id", page.pathway | first %}
+{% assign pathway_pages = site[page.pathway] | sort: "order" %}
+{% comment %}nav: none means no previous/next links.{% endcomment %}
+{% if pathway_meta.nav == "none" %}{% assign pathway_pages = "" | split: "" %}{% endif %}
+{% assign current_index = -1 %}
+{% for p in pathway_pages %}{% if p.url == page.url %}{% assign current_index = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_index = current_index | minus: 1 %}
+{% assign next_index = current_index | plus: 1 %}
+{% if current_index > 0 %}{% assign prev_page = pathway_pages[prev_index] %}{% endif %}
+{% if next_index < pathway_pages.size %}{% assign next_page = pathway_pages[next_index] %}{% endif %}
+
 <article class="lesson">
-  <p class="pathway-back"><a href="{{ '/' | relative_url }}">&larr; ROV</a></p>
-  <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}Lesson {{ page.order }}{% endif %}</p>
+  {% if pathway_meta %}<p class="pathway-back"><a href="{{ pathway_meta.url | relative_url }}">&larr; {{ pathway_meta.title }}</a></p>{% endif %}
+  <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}{{ pathway_meta.item_label | default: "Lesson" }} {{ page.order }}{% endif %}</p>
   <h1>{{ page.title }}</h1>
   {% if page.subtitle %}<p class="lesson-subtitle">{{ page.subtitle }}</p>{% endif %}
   {% if page.slides_link or page.organizer_link %}
@@ -16,6 +27,12 @@ layout: default
   {{ content }}
 
   <nav class="lesson-nav">
+    {% if current_index > 0 or next_index < pathway_pages.size %}
+    <div class="lesson-nav-pager">
+      {% if current_index > 0 %}<a class="lesson-prev" href="{{ prev_page.url | relative_url }}">&larr; {{ prev_page.title }}</a>{% endif %}
+      {% if next_index < pathway_pages.size %}<a class="lesson-next" href="{{ next_page.url | relative_url }}">{{ next_page.title }} &rarr;</a>{% endif %}
+    </div>
+    {% endif %}
     <div class="lesson-actions">
       <button class="print-button" onclick="window.print()">Print this page</button>
     </div>

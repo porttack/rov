@@ -30,10 +30,12 @@ New, empty apart from README, LICENSE and this file. **Not yet published:**
 `rov.porttack.com` is added in GitHub Pages only after slvrov.porttack.com has
 settled. Do not add a `CNAME` file before the author says so.
 
-Planned to move here from `learn` (not done; the author decides what and when):
-`_rov/` and `rov/` (the common ROV pages), `_rovmate/`, `_rovmatedecks/`,
-`rovmate/` (the SeaMATE scout journey and MATE's deck library), and probably
-`_rov2027/` and `rov2027/`. The `ranger2027` navigator is a Vite app with its
+Moved here from `learn`: Why We Float (`/lessons/`, 2026-12-13) and the Scout
+Journey (`/rovmate/`, same day; its generator is `tools/build_rovmate_library.py`
+and reads the gitignored `attic/angelfish/`). Still to move, the author
+deciding what and when: the rest of `rov/` (`resources.md`, an inventory that
+describes "this site" and needs rewriting), and probably `_rov2027/` and
+`rov2027/`. The `ranger2027` navigator is a Vite app with its
 own build and may want its own repo. When something moves, leave a redirect
 page behind in `learn` (like `jslogo/`), because old addresses are in slides
 and handouts.
@@ -63,11 +65,13 @@ slvrov.porttack.com for as long as those links circulate.
 - **Never mix sources on one page.** A page is entirely original or entirely
   adapted from one source. Each page declares `source:` in front matter and the
   layout renders its attribution footer; do not hand-write attribution.
-- **MATE's training material** (AngelFish and the deck library) is CC 4.0.
-  The author says it is CC BY 4.0; an earlier note in `learn` says BY-NC-SA.
-  **Not checked against MATE's own notice. Read it, then record the exact
-  licence here and in `LICENSE`.** If it is ShareAlike, adapted pages stay
-  under it.
+- **MATE's AngelFish slide decks are CC BY-NC-SA 4.0.** Checked 2026-12-13 in
+  the saved decks themselves: each carries "Educational Resources by MATE are
+  licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+  International License" and asks that the licence slide be kept. Adapted
+  pages stay under it (`source: mate-angelfish`). The Google Docs and PDFs in
+  the guide have **not** been checked for the same notice, so they are linked
+  to, never copied.
 - **MATE competition manuals are CC BY-NC-ND 4.0.** Never publish their text.
   Paraphrase with citations, quotes under 25 words, cite the **printed** page
   (the PDF index is printed + 1). Citation format: document name, printed

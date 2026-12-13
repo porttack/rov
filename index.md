@@ -15,6 +15,10 @@ year to the next. This site is being filled in.
 {% endfor %}
 </ol>
 
+## ROV Scout Journey
+
+[Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).
+
 ## Elsewhere
 
 - [SLV ROV: calendar, newsletter and year view](https://slvrov.porttack.com/)

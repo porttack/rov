@@ -348,6 +348,20 @@ table.checkoff {
 .rov-back { margin: 0 0 1rem; }
 .rov-clock { width: 100%; border-collapse: collapse; margin: .5rem 0 1.2rem; font-size: .92rem; }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.rov-clock th, .rov-clock td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid #d0d7de; vertical-align: top; }
+@media print { .rov-item { break-inside: avoid; } .rov-out { display: none; } }
+
 @media print {
   .site-header,
   .site-footer,
