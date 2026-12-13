@@ -1,0 +1,8 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.DS_Store
+# Source documents we may read but never publish (manuals are CC BY-NC-ND)
+attic/

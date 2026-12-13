@@ -1,0 +1,89 @@
+# rov (common ROV material)
+
+Jekyll site for what is common to every MATE ROV competition: running a
+program, skills, safety, training decks. Readers are students (grades 6 to 12),
+mentors and other teachers who may reuse it. The author is the classroom
+teacher.
+
+Shared rules (voice, working rules, ports, keys, school filter) are in
+`~/.claude/CLAUDE.md`. This file adds what is specific here.
+
+## The family of sites
+
+| Repo | Address | What it holds |
+|---|---|---|
+| `porttack/rov` (this) | rov.porttack.com | Common ROV material; links to the others |
+| `porttack/slvrov` (`../slvrov`) | slvrov.porttack.com | The SLV program: calendar, newsletter, year view |
+| `slvusd/ros2lab` (`../macros2`) | rovsim.porttack.com (planned) | The simulator and ROS 2 setup |
+| `learn` (`../learn`) | learn.porttack.com | CS pathways; ROV pages move here from there |
+
+`slvusd/slvrov` (`../slvrov-team`) is the students' GitHub project board and
+robot-code home. It is not a website and not related to the repo above.
+
+Link between sites by address, never by copying. Take every cross-site address
+from `_config.yml` (`site.data` or a variable), so a later domain change is one
+edit.
+
+## Status and what is planned
+
+New, empty apart from README, LICENSE and this file. **Not yet published:**
+`rov.porttack.com` is added in GitHub Pages only after slvrov.porttack.com has
+settled. Do not add a `CNAME` file before the author says so.
+
+Planned to move here from `learn` (not done; the author decides what and when):
+`_rov/` and `rov/` (the common ROV pages), `_rovmate/`, `_rovmatedecks/`,
+`rovmate/` (the SeaMATE scout journey and MATE's deck library), and probably
+`_rov2027/` and `rov2027/`. The `ranger2027` navigator is a Vite app with its
+own build and may want its own repo. When something moves, leave a redirect
+page behind in `learn` (like `jslogo/`), because old addresses are in slides
+and handouts.
+
+The old `rov.porttack.com/calendar/`, `/newsletter/` and `/year/` are in
+parents' emails. This site must carry redirect pages for them to
+slvrov.porttack.com for as long as those links circulate.
+
+## Licensing, the part that is expensive to unwind
+
+- **Never mix sources on one page.** A page is entirely original or entirely
+  adapted from one source. Each page declares `source:` in front matter and the
+  layout renders its attribution footer; do not hand-write attribution.
+- **MATE's training material** (AngelFish and the deck library) is CC 4.0.
+  The author says it is CC BY 4.0; an earlier note in `learn` says BY-NC-SA.
+  **Not checked against MATE's own notice. Read it, then record the exact
+  licence here and in `LICENSE`.** If it is ShareAlike, adapted pages stay
+  under it.
+- **MATE competition manuals are CC BY-NC-ND 4.0.** Never publish their text.
+  Paraphrase with citations, quotes under 25 words, cite the **printed** page
+  (the PDF index is printed + 1). Citation format: document name, printed
+  page, section, rule ID. The manuals live in `attic/`, which is gitignored
+  and must stay out of every commit.
+- **"New for 2027" labels in the manuals are unreliable.** Diff against the
+  previous year before calling anything new.
+- Original content is CC BY-NC-SA 4.0, code is MIT (see `LICENSE`). No ads,
+  sponsor logos or donation links on teaching pages; team fundraising belongs
+  on slvrov.
+
+## Safety
+
+Anything that touches thrusters, power or water gets a safety callout. Water
+and mains-adjacent power near teenagers is the real risk, not a syntax error.
+
+## Content conventions
+
+- Front matter: `layout`, `title`, `source:` (`original` or a source id).
+- No em or en dashes in original student-facing prose (not in code, not in
+  adapted text, which keeps its source's own dashes).
+- Plain, direct, second person, short paragraphs. Why before how.
+- Slides are one self-contained page: big type, few words, speaker notes
+  hidden by default and in the `?outline=1` print view. Printables are US
+  letter, two pages at most, name/period/date at the top, answer key kept off
+  the student sheet. Check page counts with a headless print-to-PDF.
+
+## Local
+
+Jekyll with the `github-pages` gem and minima theme. Verification server on
+port 4010, never 4000: `bundle exec jekyll serve --port 4010`. Stop only a
+server you started.
+
+Before moving content here, run the build and check the pages in a browser
+the author has already looked at. Commit only the files for the task.
