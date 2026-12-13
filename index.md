@@ -23,6 +23,10 @@ year to the next. This site is being filled in.
 
 [Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).
 
+## For the teacher
+
+[Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, by what a team has to do, with how finished each piece is.
+
 ## Elsewhere
 
 - [SLV ROV: calendar, newsletter and year view](https://slvrov.porttack.com/)

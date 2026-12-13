@@ -36,9 +36,9 @@ gitignored `attic/angelfish/`) and ROV 2027 (`/rov2027/`: lessons, slides,
 worksheets, the Hurricane Map Tool and Path Practice; `tools/build_landmap.py`
 makes `rov2027/land.js` from Natural Earth data, and
 `node tools/check_hurricane_practice.mjs` checks the generator). Still to move,
-the author deciding what and when: the rest of `rov/` in learn
-(`resources.md`, an inventory that describes "this site" and needs rewriting).
-The `ranger2027` navigator is a Vite app with its own build and may want its
+the author deciding what and when: nothing from `rov/` remains in learn except `rovrobotics` (the unused studio
+pathway, left there as an archive). `resources.md` (the inventory of every ROV resource, `/resources/`) was moved and
+rewritten on 2026-12-13; keep it current when something moves or a status changes. The `ranger2027` navigator is a Vite app with its own build and may want its
 own repo.
 
 **Kept on learn, loaded from there.** The float lessons use learn's Argo data
