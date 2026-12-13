@@ -13,3 +13,10 @@
   collection: rovmate
   url: /rovmate/
   item_label: "Session"
+
+- id: rov2027
+  title: "ROV 2027: This Year's Competition"
+  collection: rov2027
+  url: /rov2027/
+  item_label: "Lesson"
+  nav: none

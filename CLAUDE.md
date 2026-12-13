@@ -30,15 +30,23 @@ New, empty apart from README, LICENSE and this file. **Not yet published:**
 `rov.porttack.com` is added in GitHub Pages only after slvrov.porttack.com has
 settled. Do not add a `CNAME` file before the author says so.
 
-Moved here from `learn`: Why We Float (`/lessons/`, 2026-12-13) and the Scout
-Journey (`/rovmate/`, same day; its generator is `tools/build_rovmate_library.py`
-and reads the gitignored `attic/angelfish/`). Still to move, the author
-deciding what and when: the rest of `rov/` (`resources.md`, an inventory that
-describes "this site" and needs rewriting), and probably `_rov2027/` and
-`rov2027/`. The `ranger2027` navigator is a Vite app with its
-own build and may want its own repo. When something moves, leave a redirect
-page behind in `learn` (like `jslogo/`), because old addresses are in slides
-and handouts.
+Moved here from `learn` on 2026-12-13: Why We Float (`/lessons/`), the Scout
+Journey (`/rovmate/`; generator `tools/build_rovmate_library.py`, input in the
+gitignored `attic/angelfish/`) and ROV 2027 (`/rov2027/`: lessons, slides,
+worksheets, the Hurricane Map Tool and Path Practice; `tools/build_landmap.py`
+makes `rov2027/land.js` from Natural Earth data, and
+`node tools/check_hurricane_practice.mjs` checks the generator). Still to move,
+the author deciding what and when: the rest of `rov/` in learn
+(`resources.md`, an inventory that describes "this site" and needs rewriting).
+The `ranger2027` navigator is a Vite app with its own build and may want its
+own repo.
+
+**Kept on learn, loaded from there.** The float lessons use learn's Argo data
+(`assets/js/cs50psets/float-data.js`, `float-sim-data.js`), one photo and the
+CS50 Profiling Float pages, all by full `https://learn.porttack.com/` address.
+If those files move on learn, these pages break. `assets/js/unplugged/rng.js`
+and `generator-shell.js` are copies, because the practice generator imports
+them as modules.
 
 The old `rov.porttack.com/calendar/`, `/newsletter/` and `/year/` are in
 parents' emails. This site must carry redirect pages for them to

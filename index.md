@@ -15,6 +15,10 @@ year to the next. This site is being filled in.
 {% endfor %}
 </ol>
 
+## ROV 2027: this year's competition
+
+[Lessons by task](/rov2027/) for the 2027 competition, with slides and printable worksheets, the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+
 ## ROV Scout Journey
 
 [Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).

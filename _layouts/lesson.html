@@ -17,10 +17,11 @@ layout: default
   <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}{{ pathway_meta.item_label | default: "Lesson" }} {{ page.order }}{% endif %}</p>
   <h1>{{ page.title }}</h1>
   {% if page.subtitle %}<p class="lesson-subtitle">{{ page.subtitle }}</p>{% endif %}
-  {% if page.slides_link or page.organizer_link %}
+  {% if page.organizer or page.slides or page.slides_link or page.organizer_link or page.extra_links %}
   <p class="lesson-companions">
-    {% if page.organizer_link %}<a class="lesson-companion-link" href="{{ page.organizer_link | relative_url }}">Notes page</a>{% endif %}
-    {% if page.slides_link %}<a class="lesson-companion-link" href="{{ page.slides_link | relative_url }}">Slides</a>{% endif %}
+    {% if page.organizer or page.organizer_link %}<a class="lesson-companion-link" href="{{ page.organizer | default: page.organizer_link | relative_url }}">{{ page.organizer_label | default: "Notes page" }}</a>{% endif %}
+    {% if page.slides or page.slides_link %}<a class="lesson-companion-link" href="{{ page.slides | default: page.slides_link | relative_url }}">{{ page.slides_label | default: "Slides" }}</a>{% endif %}
+    {% for l in page.extra_links %}<a class="lesson-companion-link" href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}
   </p>
   {% endif %}
 
