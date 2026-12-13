@@ -6,3 +6,7 @@ vendor/
 .DS_Store
 # Source documents we may read but never publish (manuals are CC BY-NC-ND)
 attic/
+# RANGER navigator: extracted manual text is MATE's (CC BY-NC-ND), never committed or published
+ranger2027-src/data/extracted/
+ranger2027-src/node_modules/
+ranger2027-src/src/data/

@@ -66,3 +66,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - attic/
+  - ranger2027-src/
+  - tools/

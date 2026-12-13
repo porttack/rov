@@ -7,7 +7,7 @@ permalink: /rov2027/
 
 Lessons tied to the 2027 MATE ROV competition, **25 Years of Engineering for the Win: From the Deep Sea to Outer Space**. They are grouped by the competition's three tasks. A small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">R</sup> after a title means the lesson has a little extra for Ranger. Scouts can try it too. Printable sheets come with the lessons that need them.
 
-Lessons that would still make sense next year are in [ROV: Our Core Lessons]({{ '/' | relative_url }}). The manual itself, by topic, is the [RANGER 2027 Manual Navigator](https://learn.porttack.com/ranger2027/).
+Lessons that would still make sense next year are in [ROV: Our Core Lessons]({{ '/' | relative_url }}). The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
 
 Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url }}) checks the eye reading, plots the data sheet with wind speeds and the Saffir-Simpson key, writes the AI prompt, and saves a file for Google Earth. For practice, [Hurricane Path Practice]({{ '/rov2027/hurricane-practice/' | relative_url }}) makes a fresh set for a storm anywhere in the world: hurricanes, typhoons and cyclones.
 

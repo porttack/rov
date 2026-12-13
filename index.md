@@ -19,6 +19,8 @@ year to the next. This site is being filled in.
 
 [Lessons by task](/rov2027/) for the 2027 competition, with slides and printable worksheets, the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
 
+[RANGER 2027 Manual Navigator](/ranger2027/): a study aid for the 2027 Ranger manual, by topic, in our own words with page citations. It never shows the manual's text.
+
 ## ROV Scout Journey
 
 [Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).

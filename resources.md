@@ -15,7 +15,7 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 
 **How to read the status words.** *Ready* means a person has signed off on it (only two ROV Robotics cards say so). *Drafted* means a full page that nobody has taught from. *Stub* means a short outline, about 60 to 250 words. *Outline* is the same thing in the Scout Journey. *Mirror* means MATE's own slide text, credited to MATE. Everything written by Claude (the "Fable" cards, the Scout Journey session pages, the core lessons, the 2027 lessons) is unproofread unless you have read it; I do not know which you have.
 
-**Where things live.** The site you are on (rov.porttack.com) holds the core lessons, the Scout Journey and the 2027 lessons. Links to learn.porttack.com are the ROV Robotics cards, the CS50 float problems, the Pico and Electronics 101 sequences, the standards alignment and the MATE map. Standards stay on learn on purpose.
+**Where things live.** The site you are on (rov.porttack.com) holds the core lessons, the Scout Journey, the 2027 lessons and the RANGER 2027 Navigator. Links to learn.porttack.com are the ROV Robotics cards, the CS50 float problems, the Pico and Electronics 101 sequences, the standards alignment and the MATE map. Standards stay on learn on purpose.
 
 ## At a glance
 
@@ -31,7 +31,7 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 | [Pico projects](https://learn.porttack.com/pico/) | learn | MicroPython on a Raspberry Pi Pico, with the hardware project sequence | 12 chapters, 15 numbered projects, organizers, slides | Adapted book plus your own project pages. Foundation for sensors and servos. |
 | [Electronics 101](https://learn.porttack.com/electronics101/) | learn | Tinkercad circuit sequence | 6 lessons | Built. |
 | [The MATE map](https://learn.porttack.com/standards/mate/) | learn | MATE's skills, competencies and aims cross-referenced to standards | Generated pages | Built. |
-| [RANGER 2027 Manual Navigator](https://learn.porttack.com/ranger2027/) | learn | A study aid for the 2027 Ranger manual: questions and answers, rules, changes from 2026, tasks, a planner | Built | Paraphrase with printed-page citations only; the manuals' text is never published. |
+| [RANGER 2027 Manual Navigator](/ranger2027/) | here | A study aid for the 2027 Ranger manual: questions and answers, rules, changes from 2026, tasks, a planner | Built | Paraphrase with printed-page citations only; the manuals' text is never published. |
 
 ## 1. Understand the contest
 
@@ -113,7 +113,7 @@ This is where SeaMATE's materials are strong, and ROV Robotics has almost nothin
 - **Task 3:** reading the water column, the float lab (diver and thermocline), robots that watch the ocean, and a summary.
 - **After the tasks:** the whole scoreboard; documents, build and safety.
 - **Tools for Task 2:** the [Hurricane Map Tool](/rov2027/maptool/) checks an eye reading, plots a data sheet and writes the AI prompt; [Hurricane Path Practice](/rov2027/hurricane-practice/) makes a fresh practice sheet for a storm anywhere in the world.
-- The manual itself, by topic, is the [RANGER 2027 Manual Navigator](https://learn.porttack.com/ranger2027/) on learn.
+- The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
 - The float lessons load Argo data, a photo and the CS50 float pages from learn.porttack.com, so they depend on those staying where they are.
 
 ## 11. Practice in the simulator
