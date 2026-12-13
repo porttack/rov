@@ -1,0 +1,20 @@
+title: ROV
+email: ebrown@slvusd.org
+description: >-
+  ROV material common to every MATE competition year.
+baseurl: ""
+url: "https://rov.porttack.com"
+
+theme: minima
+minima:
+  skin: classic
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - attic/
