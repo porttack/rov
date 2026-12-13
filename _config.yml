@@ -20,6 +20,10 @@ collections:
   rov2027:
     output: true
     permalink: /rov2027/:name/
+  # The older studio program (sprints, lesson cards), kept as an archive.
+  rovrobotics:
+    output: true
+    permalink: /rovrobotics/:name/
   rovmate:
     output: true
     permalink: /rovmate/:name/
@@ -41,6 +45,12 @@ defaults:
     values:
       layout: lesson
       pathway: rov2027
+  - scope:
+      path: ""
+      type: rovrobotics
+    values:
+      layout: lesson
+      pathway: rovrobotics
   - scope:
       path: ""
       type: rovmate

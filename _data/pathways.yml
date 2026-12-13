@@ -20,3 +20,8 @@
   url: /rov2027/
   item_label: "Lesson"
   nav: none
+
+- id: rovrobotics
+  title: "ROV Robotics"
+  collection: rovrobotics
+  url: /rovrobotics/

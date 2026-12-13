@@ -32,14 +32,18 @@ settled. Do not add a `CNAME` file before the author says so.
 
 Moved here from `learn` on 2026-12-13: Why We Float (`/lessons/`), the Scout
 Journey (`/rovmate/`; generator `tools/build_rovmate_library.py`, input in the
-gitignored `attic/angelfish/`) and ROV 2027 (`/rov2027/`: lessons, slides,
+gitignored `attic/angelfish/`), ROV 2027 (`/rov2027/`: lessons, slides,
 worksheets, the Hurricane Map Tool and Path Practice; `tools/build_landmap.py`
 makes `rov2027/land.js` from Natural Earth data, and
-`node tools/check_hurricane_practice.mjs` checks the generator). Still to move,
-the author deciding what and when: nothing from `rov/` remains in learn except `rovrobotics` (the unused studio
-pathway, left there as an archive). `resources.md` (the inventory of every ROV resource, `/resources/`) was moved and
-rewritten on 2026-12-13; keep it current when something moves or a status changes. The `ranger2027` navigator is a Vite app with its own build and may want its
-own repo.
+`node tools/check_hurricane_practice.mjs` checks the generator), the RANGER 2027
+Navigator (`/ranger2027/`, its own section below), the inventory
+(`/resources/`) and ROV Robotics (`/rovrobotics/`, the unused studio program,
+kept as an archive; 40 lesson cards and 13 studio pages, mostly drafts). Its
+**sprint calendar went to `../slvrov`** (`/sprints/`), because it is the SLV
+class's own schedule. Other pages here that are about the SLV class rather than
+ROV in general (the daily rhythm, grading, the signoff sheet) may belong there
+too; the author has not decided. Keep `resources.md` current when something
+moves or a status changes.
 
 **Kept on learn, loaded from there.** The float lessons use learn's Argo data
 (`assets/js/cs50psets/float-data.js`, `float-sim-data.js`), one photo and the

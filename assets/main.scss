@@ -379,6 +379,21 @@ table.checkoff {
   .tl-embed figcaption a { display: none; } // (a link to click means nothing on paper: the address is shown instead)
 }
 
+.lesson-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lesson-list li {
+  margin-bottom: 0.9em;
+}
+
+.lesson-card-hint {
+  font-size: 0.85em;
+  color: $grey-color-dark;
+  margin: 0.2em 0 1em;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -420,4 +435,5 @@ table.checkoff {
   table.checkoff th,
   table.checkoff td { padding: 0.3em 0.6em; }
   h1, h2, h3 { break-after: avoid; }
+  .print-unit-divider { break-before: page; }
 }

@@ -25,6 +25,10 @@ layout: default
   </p>
   {% endif %}
 
+  {% if page.unit %}
+  <p class="lesson-card-hint">New to lesson cards? <a href="{{ '/rovrobotics/what-is-a-lesson-card/' | relative_url }}">See what a lesson card is</a>.</p>
+  {% endif %}
+
   {{ content }}
 
   <nav class="lesson-nav">

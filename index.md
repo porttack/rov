@@ -25,6 +25,10 @@ year to the next. This site is being filled in.
 
 [Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).
 
+## ROV Robotics (archive)
+
+[The studio program](/rovrobotics/): sprints, pool days, design decision records and 40 lesson cards on water physics, electricity, control, software and ocean science. It went unused and most of it is a rough draft, so it is kept here as an archive.
+
 ## For the teacher
 
 [Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, by what a team has to do, with how finished each piece is.
