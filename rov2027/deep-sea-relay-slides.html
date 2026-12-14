@@ -1,0 +1,1025 @@
+---
+title: "Deep Sea Relay Slides"
+permalink: /rov2027/deep-sea-relay-slides/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep Sea Relay: Slides</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<style>
+  :root {
+    --accent: #2a7ae2;
+    --ink: #1b1f23;
+    --paper: #ffffff;
+    --muted: #57606a;
+    --border: #d0d7de;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  #root { height: 100%; }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .stage-outer {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 0;
+    position: relative;
+  }
+
+  /* Fixed-size design canvas, scaled to fit via a JS-computed transform --
+     lets every slide be authored at generous, fixed pixel sizes ("bigger
+     type") without hand-tuning responsive font sizes per breakpoint. */
+  .stage {
+    width: 1280px;
+    background: var(--paper);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.18);
+    padding: 80px 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 auto;
+  }
+
+  .stage.ar-16-9 { height: 720px; }
+  .stage.ar-4-3 { height: 960px; }
+
+  .kicker {
+    font-size: 28px;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+  }
+
+  .slide-title {
+    font-size: 64px;
+    line-height: 1.1;
+    margin: 0 0 40px;
+    font-weight: 700;
+  }
+
+  .slide-body {
+    font-size: 36px;
+    line-height: 1.5;
+  }
+
+  .slide-body ul {
+    margin: 0;
+    padding-left: 1.1em;
+  }
+
+  .slide-body li {
+    margin-bottom: 22px;
+  }
+
+  .slide-body li:last-child { margin-bottom: 0; }
+
+  .slide-image-row {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .slide-image-row img {
+    max-height: 260px;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .slide-image-row .slide-body {
+    flex: 1 1 auto;
+    font-size: 30px;
+  }
+
+  .slide-image-row .slide-body li {
+    margin-bottom: 16px;
+  }
+
+  .slide-body a, .slide-image-row .slide-body a {
+    color: var(--accent);
+  }
+
+  .slide-gallery-row {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: flex-start;
+  }
+
+  .slide-gallery-item {
+    flex: 1 1 0;
+    text-align: center;
+  }
+
+  .slide-gallery-item img {
+    max-width: 100%;
+    max-height: 220px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .slide-gallery-item .caption {
+    margin-top: 14px;
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .depth-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 14px;
+    background: rgba(0,0,0,0.55);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 3;
+  }
+
+  .depth-nav.depth-up {
+    bottom: auto;
+    top: 14px;
+  }
+
+  .depth-nav:hover {
+    background: rgba(0,0,0,0.75);
+  }
+
+  .title-slide {
+    text-align: left;
+    justify-content: center;
+  }
+
+  .title-slide .slide-title {
+    font-size: 76px;
+    margin-bottom: 16px;
+  }
+
+  .title-slide .slide-subtitle {
+    font-size: 34px;
+    color: var(--muted);
+  }
+
+  .safety-slide {
+    background: #fff7e6;
+  }
+
+  .safety-slide .kicker {
+    color: #b25e00;
+  }
+
+  .slide-counter-badge {
+    position: absolute;
+    bottom: 18px;
+    right: 24px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  /* --- Toolbar (not part of the scaled stage, so it stays a readable,
+     fixed size regardless of projector distance / zoom level) --- */
+  .toolbar {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: #1b1f23;
+    color: #fff;
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+
+  .toolbar button {
+    background: #333a42;
+    color: #fff;
+    border: 1px solid #4a545e;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover { background: #444e58; }
+  .toolbar button.active { background: var(--accent); border-color: var(--accent); }
+  .toolbar button:disabled { opacity: 0.4; cursor: default; }
+
+  .toolbar .spacer { flex: 1 1 auto; }
+  .toolbar .counter { min-width: 4.5em; text-align: center; }
+  .toolbar a.back-link { color: #9db8e8; text-decoration: none; font-size: 14px; }
+  .toolbar a.back-link:hover { text-decoration: underline; }
+
+  /* --- Speaker notes panel: docked below the stage, plain readable text,
+     hidden by default so a mirrored/projected display shows a clean deck. --- */
+  .notes-panel {
+    flex: 0 0 auto;
+    background: #f6f8fa;
+    border-top: 1px solid var(--border);
+    padding: 16px 24px;
+    max-height: 26vh;
+    overflow-y: auto;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .notes-panel h3 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+
+  .click-zone {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 30%;
+    cursor: pointer;
+  }
+  .click-zone.left { left: 0; }
+  .click-zone.right { right: 0; }
+
+  /* --- Outline / print-notes view: a plain scrollable page listing every
+     slide with its full speaker notes, meant for printing ahead of class. --- */
+  .outline {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    overflow-y: auto;
+    height: 100%;
+  }
+
+  .outline h1 { margin-bottom: 4px; }
+  .outline .outline-sub { color: var(--muted); margin-top: 0; }
+
+  .outline-slide {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 20px 0;
+    break-inside: avoid;
+  }
+
+  .outline-slide h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+  }
+
+  .outline-slide.outline-nested {
+    margin: 12px 0 12px 32px;
+    background: #f6f8fa;
+    border-style: dashed;
+  }
+
+  .outline-slide h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    color: var(--muted);
+  }
+
+  .outline-slide .outline-bullets {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0 0 14px;
+  }
+
+  .outline-slide .outline-notes {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .outline-slide .outline-notes p:first-child { margin-top: 0; }
+
+  @media print {
+    .toolbar { display: none !important; }
+    .outline { height: auto; overflow: visible; }
+  }
+
+  .stage.compact { padding: 36px 64px; }
+  .stage.compact .slide-title { font-size: 48px; margin-bottom: 20px; }
+  .stage.compact .kicker { margin-bottom: 10px; font-size: 24px; }
+  .diagram-row { display: flex; gap: 48px; align-items: center; }
+  .diagram-row svg { flex: 0 0 auto; background: #fff; }
+  .diagram-row .slide-body { flex: 1 1 auto; font-size: 34px; line-height: 1.4; }
+  .diagram-row .slide-body li { margin-bottom: 18px; }
+  .big-pair { font-size: 54px; line-height: 1.35; margin: 0; }
+  .big-pair b { color: var(--accent); }
+  .pause-bar {
+    background: #c0392b; color: #fff; border-radius: 10px; padding: 14px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 40px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 28px;
+  }
+  .pause-bar .timer { font-variant-numeric: tabular-nums; font-size: 48px; }
+  .pause-bar button {
+    font-size: 18px; margin-left: 20px; padding: 6px 14px; border-radius: 6px;
+    border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer;
+  }
+  @media print {
+    .toolbar { display: none !important; }
+    .outline { height: auto; overflow: visible; }
+  }
+  .rsup { font-size: 0.42em; font-weight: 600; vertical-align: super; margin-left: 0.3em; color: #8a929c; }
+  .title-split { display: flex; gap: 48px; align-items: center; }
+  .title-text { flex: 1 1 auto; }
+  .title-split .slide-title { font-size: 60px; }
+  .title-split .figbox img { max-width: 500px; max-height: 360px; }
+  .figbox { flex: 0 0 auto; max-width: 560px; }
+  .figbox img { display: block; max-width: 560px; max-height: 400px; border-radius: 8px; border: 1px solid var(--border); }
+  .stage.wide-stage { padding: 24px 48px; }
+  .stage.wide-stage .kicker { display: none; }
+  .stage.wide-stage .slide-title { font-size: 40px; margin-bottom: 12px; }
+  .diagram-row.wide .figbox { max-width: 860px; }
+  .diagram-row.wide .figbox img { max-width: 840px; max-height: 520px; }
+  .diagram-row.wide .slide-body { font-size: 26px; line-height: 1.3; }
+  .diagram-row.wide .slide-body li { margin-bottom: 14px; }
+  .points-stage { padding: 28px 56px; }
+  .points-stage .slide-title { font-size: 44px; margin-bottom: 12px; }
+  .points-table { width: 100%; border-collapse: collapse; font-size: 22px; line-height: 1.25; }
+  .points-table th, .points-table td { border: 1px solid #d0d7de; padding: 6px 12px; text-align: left; vertical-align: top; }
+  .points-table th { background: #f6f8fa; }
+  .points-table { table-layout: fixed; }
+  .points-table tr.group td { background: #f6f8fa; font-weight: 700; }
+  .points-table .none { color: #8a929c; }
+  .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
+  .outline-tag { font-size: 13px; font-weight: 700; margin-left: 12px; padding: 2px 8px; border: 1.5px solid #1b1f23; border-radius: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"></script>
+
+<script type="text/babel" data-type="module">
+{% raw %}
+const DECK_TITLE = "Deep Sea Relay";
+const LESSON_HREF = "/rov2027/task-1-deep-sea-relay/";
+const SLIDES = [
+  {
+    "kind": "title",
+    "kicker": "MATE ROV 2027, Task 1",
+    "title": "Deep Sea Relay",
+    "subtitle": "The node, the sensor and the connector",
+    "image": "/assets/img/rov2027/primary-node-jason-ooi.jpg",
+    "alt": "A seafloor primary node, lit yellow-green, with red crabs sitting on it",
+    "credit": "Photo: Ocean Observatories Initiative, public domain, via Wikimedia Commons. A real primary node on the seafloor, with crabs.",
+    "notes": "About 50 minutes. Task 1.2 for Scout and Task 1.3 for Ranger. Scout is worth 20 points here (node 10, sensor 5, connection 5); Ranger is worth 45 (node 10, the generator 10, the sensor 25 with leveling). Ranger-only slides say so in the corner. The drawings of the props are ours, from the manuals' descriptions, and their shapes and sizes are guesses."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Warm-up",
+    "title": "A camera sits on the seafloor. How does it get power? How do its pictures get home?",
+    "bullets": [
+      "What does it need?",
+      "What connects it?",
+      "Talk to your partner"
+    ],
+    "notes": "Let them invent it: a cable for power, a cable for the pictures, something in the middle that shares both. That middle thing is the node."
+  },
+  {
+    "kind": "image",
+    "kicker": "A real one",
+    "title": "A primary node on the seafloor",
+    "image": "/assets/img/rov2027/primary-node-jason-ooi.jpg",
+    "alt": "A seafloor primary node, lit yellow-green, with red crabs sitting on it",
+    "credit": "Photo: Ocean Observatories Initiative, public domain, via Wikimedia Commons.",
+    "bullets": [
+      "From a cabled observatory off the Pacific coast",
+      "An ROV (Jason) is inspecting it",
+      "Instruments plug into it",
+      "Yes, those are crabs"
+    ],
+    "notes": "The photo's title on Wikimedia Commons is \"The ROV Jason inspects the crab-infested Primary Node PN1B\", from the Ocean Observatories Initiative. A cabled observatory has nodes on the seafloor that get power from a cable and share it, and carry data back, for the instruments plugged into them. The manual's background mentions cabled observatories with connected sensors. I have not checked the details of this particular node."
+  },
+  {
+    "kind": "youtube",
+    "dark": true,
+    "kicker": "Eyes on the seafloor",
+    "title": "A cabled observatory camera view",
+    "youtube": "mlV7C7klUV0",
+    "credit": "Video: Ocean Observatories Initiative, on YouTube. If it does not load, skip it.",
+    "bullets": [
+      "Cameras and sensors on the seafloor",
+      "Power and data come down a cable",
+      "A node makes that possible"
+    ],
+    "notes": "An Ocean Observatories Initiative video titled \"OOI's Regional Cabled Array Provides Eyes on the Seafloor Bottom\", embedded from YouTube (youtube-nocookie). I have not watched it myself, only checked that it can be embedded, so watch it before class and adjust the bullets. If YouTube is blocked at school or it will not load, skip it; nothing later depends on it."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "The relay",
+    "title": "Three pieces",
+    "bullets": [
+      "The primary node: the hub on the bottom",
+      "The pressure and tilt sensor: measures and reports",
+      "The connector: plugs the sensor into the node"
+    ],
+    "notes": "The task's name is Deep Sea Relay: carry critical observing technology across the finish line to reconnect the offshore network (2027 SCOUT Manual, Task 1.2; 2027 RANGER Manual, Task 1.3). The team installs the node, installs the sensor, and connects the two. Ranger also reconnects the node to a generator and levels the sensor."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "Scout, Task 1.2",
+    "title": "The Scout props",
+    "image": "/assets/img/rov2027/prop-deep-sea-scout.svg",
+    "alt": "A PVC frame node with a handle and a port, a sensor on four legs with a rope, and a connector on a long rope",
+    "credit": "Our drawing, from the manual's description. Shapes and sizes are guesses.",
+    "bullets": [
+      "Node: 1/2 inch and 1 inch PVC, a handle, a 2 inch port",
+      "Sensor: four legs and a rope",
+      "Connector on 2 m of rope",
+      "Each under 10 N in water"
+    ],
+    "notes": "From the 2027 SCOUT Manual, Task 1.2, pp. 22 to 23: the primary node is built from 1/2 inch and 1 inch PVC pipe with a 1/2 inch handle (the manual's text also mentions a milk crate, which looks like a leftover from the Ranger text); the node sits on the surface at the start. The designated square is 40 cm by 40 cm of 1/2 inch PVC painted orange. The sensor is 1/2 inch and 1 inch PVC with rope as the carrying mechanism and four legs; its square is 40 cm by 40 cm, red. The connector is a 1/2 inch pipe in a 1 inch holder on 2 m of rope; the port on the node is 2 inch pipe. Each weighs under 10 N in water. The drawing is ours."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "Ranger, Task 1.3",
+    "title": "The Ranger props",
+    "image": "/assets/img/rov2027/prop-deep-sea-ranger.svg",
+    "alt": "A milk crate node, a generator with a covered port, and a sensor with three legs and a bubble level on a platform",
+    "credit": "Our drawing, from the manual's description. Shapes and sizes are guesses.",
+    "bullets": [
+      "Node: a milk crate with a handle",
+      "Generator: a 3 inch port with a cover on a rope",
+      "Sensor: three legs, a bubble level",
+      "The sensor starts on a platform"
+    ],
+    "notes": "From the 2027 RANGER Manual, Task 1.3 (pp. 31 to 33): the node is a milk crate with a 1/2 inch PVC handle and a power connector (2 inch and 1/2 inch pipe) in a 3 inch holder inside the crate; its square is 35 cm by 35 cm, orange; it weighs under 20 N in water. The generator is a 1/2 inch PVC frame on the bottom within 1 m of the node, with a 3 inch port and a corrugated plastic cover on a rope. The sensor is 1/2 inch and 1 inch PVC with a bubble level on top and three legs; it starts on a platform of PVC and green mesh on the bottom, its square is 50 cm by 50 cm, red, and it weighs under 30 N in water. The connector is two 1/2 inch pipes in a 1 inch holder on 2 m of rope; the port on the node is two 1 1/2 inch pipes. The drawing is ours."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "Both classes",
+    "title": "Where things might sit",
+    "image": "/assets/img/rov2027/layout-deep-sea.svg",
+    "alt": "A top-down sketch with an orange square and a red square within one meter of each other",
+    "credit": "Our drawing. The manual does not fix the layout.",
+    "bullets": [
+      "Orange square: the node",
+      "Red square: the sensor",
+      "Within 1 m of each other",
+      "The connector rope is 2 m"
+    ],
+    "notes": "Both manuals say the sensor's red square is within 1 meter of the node's orange square, and the connector is on 2 m of rope. Where the squares sit in the pool is not given in what I read. Ask: why is the rope longer than the gap? (Slack for the ROV to work, and for the rope to route.)"
+  },
+  {
+    "kind": "youtube",
+    "dark": true,
+    "kicker": "An ROV works a connector",
+    "title": "Underwater connector manipulation",
+    "youtube": "lMfnwZiPp2s",
+    "credit": "Video: ROPOS ROV, on YouTube. If it does not load, skip it.",
+    "bullets": [
+      "An ROV plugs in an underwater connector",
+      "How would you hold it?",
+      "What could go wrong?"
+    ],
+    "notes": "A video from the ROPOS ROV channel titled \"ODI Underwater Connector Manipulation\", embedded from YouTube (youtube-nocookie). Going by its title it shows an ROV handling an underwater connector. I have not watched it myself, only checked that it can be embedded, so watch it before class. If YouTube is blocked at school or it will not load, skip it."
+  },
+  {
+    "kind": "points",
+    "kicker": "Both classes",
+    "title": "Where the points are",
+    "col0": "Step",
+    "heads": [
+      "Step",
+      "Scout",
+      "Ranger"
+    ],
+    "widths": [
+      60,
+      20,
+      20
+    ],
+    "rows": [
+      {
+        "item": "Anchor the Starting Block: install the primary node",
+        "scout": "10",
+        "ranger": "10"
+      },
+      {
+        "item": "Power Play: remove the generator cover",
+        "scout": "none",
+        "ranger": "5"
+      },
+      {
+        "item": "Power Play: install the power connector",
+        "scout": "none",
+        "ranger": "5"
+      },
+      {
+        "item": "Sensor, Set, Match: install the sensor",
+        "scout": "5",
+        "ranger": "5"
+      },
+      {
+        "item": "Sensor, Set, Match: connect the sensor to the node",
+        "scout": "5",
+        "ranger": "5"
+      },
+      {
+        "item": "Sensor, Set, Match: level the sensor",
+        "scout": "none",
+        "ranger": "15"
+      },
+      {
+        "item": "Total",
+        "scout": "20",
+        "ranger": "45"
+      }
+    ],
+    "source": "Points are from the 2027 manuals. Check them, and the regional rules, before the event. The Ranger manual lists 125 for Task 1 in all; its items add to 120.",
+    "notes": "Scout: node 10, sensor 5, connection 5, for 20 (2027 SCOUT Manual, Task 1.2, p. 20 and the descriptions on pp. 22 to 23). Ranger: node 10, Power Play 10, sensor 25 (install 5, connect 5, level 15), for 45 (2027 RANGER Manual, Task 1.3, pp. 31 to 33). Leveling is the biggest single item. In both classes a prop that leaves its place loses its points, and putting it back earns them again."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Both classes",
+    "title": "What counts as installed",
+    "bullets": [
+      "No longer touching the ROV",
+      "Completely inside the pipe of its square",
+      "Resting on top of the pipe does not count",
+      "And it stays there for the whole run"
+    ],
+    "notes": "From the node's definition in both manuals: the node is no longer in contact with the ROV and completely within the pipe of the designated location; if any part of the node (Ranger: the milk crate) rests on top of the orange pipe, it is not installed. The sensor is the same idea with its legs: all legs (Scout four, Ranger three) completely inside the red pipe. Companies may keep trying until they succeed; if a prop moves out later the points are lost but can be regained by putting it back."
+  },
+  {
+    "kind": "bullets",
+    "pause": 10,
+    "kicker": "Worksheet, part 1",
+    "title": "Pressure tells you the depth",
+    "bullets": [
+      "Every meter of water adds about 10 kPa",
+      "Sensor reads 20 kPa above the air? About 2 m deep",
+      "Do part 1 and part 2"
+    ],
+    "notes": "Water pressure rises with depth: in fresh water about 9.8 kPa for each meter (density 1000 kg per cubic meter times 9.8 m/s squared times 1 m), and about 10 kPa in sea water. The sensor in the task is a pressure and tilt sensor; the pressure half is how it would tell you its depth. This is not in the manual; it is the physics behind the sensor's name. Students fill in part 1 (the table) and part 2 (read the depth). Walk around: the common slip is forgetting that the air above the pool adds pressure too, which is why the worksheet gives the reading above the air."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Ranger",
+    "title": "Leveling the sensor",
+    "bullets": [
+      "Three legs, each with a bolt",
+      "Turn the tee on top of a leg: the leg goes up or down",
+      "Goal: the bubble completely inside the 2 degree circle",
+      "Level it on the bottom"
+    ],
+    "notes": "From the 2027 RANGER Manual, Task 1.3: each of the three legs has a 3/8 inch by 5 1/2 inch hex bolt with a nut in the 1/2 inch pipe; rotating a tee at the top of a leg turns the bolt in the nut and raises or lowers that leg. Any or all legs can be adjusted. The sensor must be leveled on the bottom of the pool, not at the surface, and the team shows the judge the bubble completely within the 2 degree circle (pp. 32 to 33). Worth 15 points. Scout does not level."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "Ranger",
+    "title": "Inside the circle, or not",
+    "image": "/assets/img/rov2027/bubble-level-2deg.svg",
+    "alt": "Two bubble levels: the bubble inside the 2 degree circle counts; the bubble touching its edge does not",
+    "credit": "Our drawing of the idea. The real bubble level may look different.",
+    "bullets": [
+      "Completely inside the 2 degree circle",
+      "Touching the edge: not yet",
+      "Show the judge"
+    ],
+    "notes": "The manual's words: the bubble level showing the bubble completely within the 2 degree circle, and the company must show the station judge. The drawing is ours."
+  },
+  {
+    "kind": "bullets",
+    "pause": 10,
+    "kicker": "Ranger, worksheet part 3",
+    "title": "Turn a bolt, move a leg",
+    "bullets": [
+      "A standard 3/8 inch coarse bolt has 16 threads to the inch",
+      "One full turn moves it 1/16 inch, about 1.6 mm",
+      "Legs 30 cm apart, tilted 2 degrees: about 10 mm difference",
+      "How many turns?"
+    ],
+    "notes": "Two numbers here are not from the manual. The bolt: a standard coarse 3/8 inch bolt has 16 threads per inch, so one turn moves it 1/16 inch = 1.59 mm; the manual does not give the thread, so check the real hardware. The leg spacing of 30 cm is made up to make the arithmetic concrete. A 2 degree tilt across 30 cm is 30 cm times tan 2 degrees = about 1.05 cm, 10.5 mm; at 1.59 mm per turn that is about 6.6 turns. Students do part 3 on the worksheet. The point: leveling is a small number of turns, and you do it by feel and by watching the bubble."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Plan",
+    "title": "Which first?",
+    "bullets": [
+      "Install the node first? Why?",
+      "Connect before or after leveling?",
+      "What would you practice first?"
+    ],
+    "notes": "The manual says the sensor may be leveled before or after it is connected to the node, but it must be done on the bottom. The node comes first in the list because the connector goes into it, but the manual does not force an order, and the tasks of Task 1 may be done in any order. Take two or three plans and ask for the reasoning."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "What does the node do for the sensor?",
+      "Which step is worth the most for your class, and why?"
+    ],
+    "notes": "Collect the answers or read a few aloud."
+  }
+];
+const { useState, useEffect, useRef, useCallback } = React;
+
+// Official MATE PDFs (PDF page = printed page + 1, because of the cover).
+const MANUALS = {
+  SCOUT: "https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf",
+  RANGER: "https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf",
+};
+
+// Turn "2027 SCOUT Manual, Task 1.1, pp. 20 to 21" into a link to that page.
+function renderNotes(text) {
+  const re = /2027 (SCOUT|RANGER) Manual((?:, [A-Za-z0-9 .,\/()-]+?)?), (pp?)\. (\d+)((?: (?:to|and) \d+)*)/g;
+  const out = [];
+  let last = 0, m;
+  while ((m = re.exec(text)) !== null) {
+    out.push(text.slice(last, m.index));
+    out.push(<a key={m.index} href={MANUALS[m[1]] + "#page=" + (parseInt(m[4], 10) + 1)} target="_blank" rel="noopener">{m[0]}</a>);
+    last = m.index + m[0].length;
+  }
+  out.push(text.slice(last));
+  return out;
+}
+
+// Generic line chart. series: [{ name, color, pts: [[x, y], ...], dashed }].
+// invertY draws y increasing downward (depth).
+function Chart({ w = 460, h = 400, xmin, xmax, ymin, ymax, xticks, yticks, xlabel, ylabel, series, invertY }) {
+  const L = 62, R = 18, T = 18, B = 56;
+  const pw = w - L - R, ph = h - T - B;
+  const X = x => L + (x - xmin) / (xmax - xmin) * pw;
+  const Y = y => invertY ? T + (y - ymin) / (ymax - ymin) * ph : T + ph - (y - ymin) / (ymax - ymin) * ph;
+  return (
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} fontFamily="Helvetica,Arial,sans-serif">
+      {xticks.map(v => <g key={"x" + v}><line x1={X(v)} y1={T} x2={X(v)} y2={T + ph} stroke="#d0d7de" /><text x={X(v)} y={T + ph + 22} fontSize="16" textAnchor="middle">{v}</text></g>)}
+      {yticks.map(v => <g key={"y" + v}><line x1={L} y1={Y(v)} x2={L + pw} y2={Y(v)} stroke="#d0d7de" /><text x={L - 8} y={Y(v) + 5} fontSize="16" textAnchor="end">{v}</text></g>)}
+      <rect x={L} y={T} width={pw} height={ph} fill="none" stroke="#222" strokeWidth="2" />
+      <text x={L + pw / 2} y={h - 10} fontSize="18" fontWeight="700" textAnchor="middle">{xlabel}</text>
+      <text x="18" y={T + ph / 2} fontSize="18" fontWeight="700" textAnchor="middle" transform={`rotate(-90 18 ${T + ph / 2})`}>{ylabel}</text>
+      {series.map((s, i) => (
+        <g key={i}>
+          {!s.noline && <polyline points={s.pts.map(p => `${X(p[0])},${Y(p[1])}`).join(" ")} fill="none" stroke={s.color} strokeWidth="3.5" strokeDasharray={s.dashed ? "8 5" : null} />}
+          {!s.dashed && s.pts.map((p, j) => <circle key={j} cx={X(p[0])} cy={Y(p[1])} r="5" fill={s.color} />)}
+          {s.name && !s.noline && <text x={X(s.pts[s.pts.length - 1][0]) - 8} y={Y(s.pts[s.pts.length - 1][1]) - 10} fontSize="16" fontWeight="700" fill={s.color} textAnchor="end">{s.name}</text>}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+function PointsTable({ slide }) {
+  const heads = slide.heads || [slide.col0 || "What to do", "Scout", "Ranger"];
+  const widths = slide.widths || [50, 25, 25];
+  return (
+    <div className="points-wrap">
+      <table className="points-table" style={{ fontSize: slide.rows.length <= 3 ? 30 : slide.rows.length <= 5 ? 26 : slide.rows.length <= 7 ? 23 : 20 }}>
+        <colgroup>{widths.map((w, i) => <col key={i} style={{ width: w + "%" }} />)}</colgroup>
+        <thead><tr>{heads.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
+        <tbody>
+          {slide.rows.map((r, i) => (
+            <tr key={i} className={r.group ? "group" : ""}>
+              <td>{r.item}</td>
+              <td className={r.scout === "none" ? "none" : ""}>{r.scout}</td>
+              <td className={r.ranger === "none" ? "none" : ""}>{r.ranger}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {slide.source && <p className="credit">{slide.source}</p>}
+    </div>
+  );
+}
+
+function renderBullets(bullets, ranger) {
+  return (
+    <ul>
+      {bullets.map((b, i) => (
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
+      ))}
+    </ul>
+  );
+}
+
+function PauseBar({ minutes, slideKey }) {
+  const [left, setLeft] = useState(minutes * 60);
+  const [running, setRunning] = useState(false);
+  useEffect(() => { setLeft(minutes * 60); setRunning(false); }, [slideKey, minutes]);
+  useEffect(() => {
+    if (!running) return;
+    const t = setInterval(() => setLeft(v => (v > 0 ? v - 1 : 0)), 1000);
+    return () => clearInterval(t);
+  }, [running]);
+  const mm = String(Math.floor(left / 60)).padStart(2, "0");
+  const ss = String(left % 60).padStart(2, "0");
+  return (
+    <div className="pause-bar">
+      <span>PAUSE HERE</span>
+      <span>
+        <span className="timer">{mm}:{ss}</span>
+        <button onClick={e => { e.stopPropagation(); setRunning(r => !r); }}>{running ? "Stop" : "Start"}</button>
+      </span>
+    </div>
+  );
+}
+
+function TitleText({ slide }) {
+  return <React.Fragment>{slide.title}</React.Fragment>;
+}
+
+function Stage({ slide, aspect, index }) {
+  const arClass = aspect === "4:3" ? "ar-4-3" : "ar-16-9";
+  if (slide.kind === "title") {
+    const text = (
+      <div className="title-text">
+        {slide.kicker && <p className="kicker">{slide.kicker}</p>}
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        {slide.subtitle && <p className="slide-subtitle">{slide.subtitle}</p>}
+      </div>
+    );
+    return (
+      <div className={"stage title-slide " + arClass}>
+        {slide.image ? (
+          <div className="title-split">
+            {text}
+            <div className="figbox">
+              <img src={slide.image} alt={slide.alt || ""} />
+              {slide.credit && <p className="credit">{slide.credit}</p>}
+            </div>
+          </div>
+        ) : text}
+      </div>
+    );
+  }
+  if (slide.kind === "image") {
+    return (
+      <div className={"stage compact " + arClass + (slide.wide ? " wide-stage" : "")}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className={"diagram-row" + (slide.wide ? " wide" : "")}>
+          <div className="figbox">
+            <img src={slide.image} alt={slide.alt || ""} />
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "points") {
+    return (
+      <div className={"stage compact points-stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <PointsTable slide={slide} />
+      </div>
+    );
+  }
+  if (slide.kind === "gallery") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="slide-gallery-row">
+          {slide.images.map((im, i) => (
+            <div className="slide-gallery-item" key={i}>
+              <img src={im.src} alt="" />
+              <p className="caption">{im.caption}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "youtube") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <div className="figbox">
+            <iframe width="560" height="315" src={"https://www.youtube-nocookie.com/embed/" + slide.youtube + "?rel=0"} title={slide.title} frameBorder="0" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{ display: "block", borderRadius: 8, border: "1px solid #d0d7de" }}></iframe>
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "video") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <div className="figbox">
+            <video src={slide.video} poster={slide.poster} controls muted loop playsInline style={{ display: "block", maxWidth: 560, maxHeight: 340, borderRadius: 8, border: "1px solid #d0d7de" }} />
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "chart") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <Chart {...slide.chart} />
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div className={"stage " + arClass}>
+      {slide.pause && <PauseBar minutes={slide.pause} slideKey={index} />}
+      <p className="kicker">{slide.kicker}</p>
+      <h1 className="slide-title"><TitleText slide={slide} /></h1>
+      <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+    </div>
+  );
+}
+
+function ScaledStage({ slide, aspect, index }) {
+  const outerRef = useRef(null);
+  const [scale, setScale] = useState(1);
+  const designW = 1280;
+  const designH = aspect === "4:3" ? 960 : 720;
+  useEffect(() => {
+    const el = outerRef.current;
+    if (!el) return;
+    const recompute = () => {
+      const rect = el.getBoundingClientRect();
+      const s = Math.min((rect.width * 0.94) / designW, (rect.height * 0.94) / designH);
+      setScale(s > 0 ? s : 1);
+    };
+    recompute();
+    const ro = new ResizeObserver(recompute);
+    ro.observe(el);
+    window.addEventListener("resize", recompute);
+    return () => { ro.disconnect(); window.removeEventListener("resize", recompute); };
+  }, [designH]);
+  return (
+    <div className="stage-outer" ref={outerRef}>
+      <div style={{ transform: `scale(${scale})`, transformOrigin: "center center" }}>
+        <Stage slide={slide} aspect={aspect} index={index} />
+      </div>
+    </div>
+  );
+}
+
+function bulletsToText(bullets) {
+  return bullets.map(b => (typeof b === "string" ? b : b.text)).join(" / ");
+}
+
+function OutlineCard({ slide, heading }) {
+  return (
+    <div className="outline-slide">
+      <h2>{heading}</h2>
+      {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
+      {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
+      <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
+    </div>
+  );
+}
+
+// ?slide=3 opens on that slide (counting all slides), ?outline=1 opens the
+// speaker notes outline.
+function initialStateFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const slideParam = parseInt(params.get("slide"), 10);
+  const index = Number.isInteger(slideParam) ? Math.min(Math.max(slideParam - 1, 0), SLIDES.length - 1) : 0;
+  return { index, mode: params.get("outline") ? "outline" : "deck" };
+}
+
+function App() {
+  const initial = initialStateFromUrl();
+  const [index, setIndex] = useState(initial.index);
+  const [showNotes, setShowNotes] = useState(false);
+  const [aspect, setAspect] = useState("16:9");
+  const [mode, setMode] = useState(initial.mode);
+  const list = SLIDES;
+  const i = Math.min(index, list.length - 1);
+  const slide = list[i];
+
+  const next = useCallback(() => setIndex(v => Math.min(v + 1, list.length - 1)), [list.length]);
+  const prev = useCallback(() => setIndex(v => Math.max(v - 1, 0)), []);
+
+  useEffect(() => {
+    function onKey(e) {
+      if (mode !== "deck") { if (e.key === "Escape") setMode("deck"); return; }
+      if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); next(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); prev(); }
+      else if (e.key === "n" || e.key === "N") setShowNotes(v => !v);
+      else if (e.key === "f" || e.key === "F") toggleFullscreen();
+      else if (e.key === "o" || e.key === "O") setMode("outline");
+    }
+    // Touch: swipe left for the next slide, right for the previous. Swipes
+    // that start on a link, button, video or form field are left alone.
+    let touchStart = null;
+    function onTouchStart(e) {
+      if (mode !== "deck" || e.touches.length !== 1 || e.target.closest("a, button, iframe, input, textarea, select")) { touchStart = null; return; }
+      touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    }
+    function onTouchEnd(e) {
+      if (!touchStart) return;
+      const dx = e.changedTouches[0].clientX - touchStart.x;
+      const dy = e.changedTouches[0].clientY - touchStart.y;
+      touchStart = null;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+      if (dx < 0) next(); else prev();
+    }
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchend", onTouchEnd);
+    };
+  }, [mode, next, prev]);
+
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen();
+  }
+
+  if (mode === "outline") {
+    return (
+      <div className="app">
+        <div className="toolbar">
+          <a className="back-link" href={LESSON_HREF}>&larr; Lesson plan</a>
+          <div className="spacer"></div>
+          <button onClick={() => setMode("deck")}>Back to slides (Esc)</button>
+          <button onClick={() => window.print()}>Print</button>
+        </div>
+        <div className="outline">
+          <h1>{DECK_TITLE}</h1>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
+          {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="app">
+      <div className="stage-outer" style={{ position: "relative" }}>
+        <ScaledStage slide={slide} aspect={aspect} index={i} />
+        <div className="click-zone left" onClick={prev} title="Previous slide"></div>
+        <div className="click-zone right" onClick={next} title="Next slide"></div>
+        <div className="slide-counter-badge">{i + 1} / {list.length}</div>
+      </div>
+      {showNotes && (
+        <div className="notes-panel">
+          <h3>Speaker notes</h3>
+          <p>{renderNotes(slide.notes)}</p>
+        </div>
+      )}
+      <div className="toolbar">
+        <a className="back-link" href={LESSON_HREF}>&larr; Lesson plan</a>
+        <div className="spacer"></div>
+        <button onClick={prev} disabled={i === 0}>&larr; Prev</button>
+        <span className="counter">{i + 1} / {list.length}</span>
+        <button onClick={next} disabled={i === list.length - 1}>Next &rarr;</button>
+        <button className={showNotes ? "active" : ""} onClick={() => setShowNotes(v => !v)}>Notes (N)</button>
+        <button onClick={() => setMode("outline")}>Print notes (O)</button>
+        <button onClick={() => setAspect(a => a === "16:9" ? "4:3" : "16:9")}>{aspect}</button>
+        <button onClick={toggleFullscreen}>Fullscreen (F)</button>
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+{% endraw %}
+</script>
+</body>
+</html>

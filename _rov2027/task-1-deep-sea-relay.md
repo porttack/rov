@@ -1,0 +1,144 @@
+---
+code: "1.2 / 1.3"
+label: "Task 1.2 (Scout) and 1.3 (Ranger): Deep Sea Relay"
+subtask: "Task 1.2 (Scout) and 1.3 (Ranger): Deep Sea Relay"
+title: "Deep Sea Relay: Node, Sensor and Connector"
+order: 4
+task: 1
+classes: [scout, ranger]
+slides: /rov2027/deep-sea-relay-slides/
+slides_label: "Slides"
+subtitle: "One period: the seafloor node, a pressure and tilt sensor and the connector between them, with the Ranger additions (generator and leveling). Pressure and depth, and the arithmetic of turning a bolt. Two printable pages."
+source: original
+extra_links:
+  - { label: "Worksheet: points, pressure and depth, leveling (2 pages)", url: /rov2027/deep-sea-relay-worksheet/ }
+---
+
+<!-- DRAFT NOTES (delete before publishing)
+- Written by Claude 2026-12-14 to fill the gap in Task 1: Scout Task 1.2 and Ranger Task 1.3 are the same idea (node, sensor, connector), so one lesson covers both. Task facts are from my reading of the 2027 SCOUT Manual (Task 1.2, printed pp. 22 to 23, list p. 20) and the 2027 RANGER Manual (Task 1.3, printed pp. 31 to 33, leveling pp. 32 to 33). Paraphrased. I did not run tools/check_content.py.
+- The Ranger manual lists the task as 125 points but its items add to 120. The sheet and slides use the items. Check the manual.
+- Not from the manual and made up: the 30 cm spacing between legs, and the 16 threads to the inch for a 3/8 inch bolt (a standard coarse thread, but the manual gives only the bolt size). The sheet says so on its face.
+- Pressure: about 10 kPa for each meter of water is a standard figure, not from the manual.
+- Photos: the ROV Jason at a primary node (OOI, public domain, Wikimedia Commons). Two YouTube videos (OOI Regional Cabled Array; ROPOS connector work). I did not watch them, only checked they embed. Please watch before class.
+- The prop drawings, the layout and the bubble level are ours, from the manual's words, not to scale and not MATE's figures.
+- Standards are not on this page and none were checked.
+- Nothing here has been tried with students, and no step was run.
+-->
+
+A seafloor observatory needs power and a way to send data home. A node on the bottom does both, and instruments plug into it. Task 1.2 for Scout and 1.3 for Ranger is the underwater version: install a node, install a pressure and tilt sensor, and connect them. Ranger adds a power generator and a leveling job worth 15 points.
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/primary-node-jason-ooi.jpg' | relative_url }}" alt="A remotely operated vehicle beside a seafloor primary node with crabs on it" style="max-width: 100%; height: auto;">
+  <figcaption>The ROV Jason inspects a primary node on the seafloor. Photo: Ocean Observatories Initiative, public domain, <a href="https://commons.wikimedia.org/wiki/File:The_ROV_Jason_inspects_the_crab-infested_Primary_Node_PN1B_(OOI_286).jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mlV7C7klUV0?rel=0" title="OOI Regional Cabled Array" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>The Regional Cabled Array, embedded from YouTube. If it does not load, skip it.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-deep-sea-scout.svg' | relative_url }}" alt="Drawing of the Scout props: an orange node square, a red sensor square with four legs, and a connector in a holder" style="max-width: 100%; height: auto;">
+  <figcaption>The Scout props. Our drawing from the manual's words, not to scale.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-deep-sea-ranger.svg' | relative_url }}" alt="Drawing of the Ranger props: a milk crate node, a generator with a cover, and a sensor platform on three legs" style="max-width: 100%; height: auto;">
+  <figcaption>The Ranger props. Our drawing from the manual's words, not to scale.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/layout-deep-sea.svg' | relative_url }}" alt="A layout of the pool floor with the node square, the sensor square within one meter of it, and the generator" style="max-width: 100%; height: auto;">
+  <figcaption>Where things might sit. Our drawing; the layout is a guess.</figcaption>
+</figure>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lMfnwZiPp2s?rel=0" title="ROPOS underwater connector manipulation" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>A research ROV handling an underwater connector, embedded from YouTube. If it does not load, skip it.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/bubble-level-2deg.svg' | relative_url }}" alt="A bubble level with the bubble inside and outside the 2 degree circle" style="max-width: 100%; height: auto;">
+  <figcaption>Inside the circle is level enough; outside is not. Our drawing.</figcaption>
+</figure>
+
+## The task in the manual
+
+Scout: install the node (10), install the sensor (5) and connect the sensor to the node (5), 20 points in all. Ranger: the same, plus a generator whose cover is removed (5) and a power connector installed (5), and leveling the sensor so the bubble sits completely inside a 2 degree circle (15). ([2027 SCOUT Manual, Task 1.2, pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23); [2027 RANGER Manual, Task 1.3, pp. 31 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=32).)
+
+## If you were not in class
+
+You can do this lesson on your own.
+
+1. Click through the slides. Press N to see the speaker notes.
+2. Print the worksheet and do page 1. Ranger students also do page 2.
+3. Open the answer key below to check your work.
+4. Tell your teacher one thing that surprised you.
+
+You need a pencil and a calculator. Allow about 30 minutes.
+
+## Learning goals
+
+Students can:
+
+1. Name the three pieces of the task and what each is worth for Scout and for Ranger.
+2. Say what counts as installed and what happens to the points if a prop moves.
+3. Turn a pressure reading into a depth, and say why the air's pressure is subtracted.
+4. (Ranger) Work out how many turns of a bolt level a leg.
+5. Choose which step to practice first and say why.
+
+## Materials
+
+- [Slides]({{ '/rov2027/deep-sea-relay-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Worksheet]({{ '/rov2027/deep-sea-relay-worksheet/' | relative_url }}). Two pages.
+- A calculator.
+
+## The period
+
+**Launch (8 min).** Slides 1 to 4. How does a camera on the seafloor get power and send its pictures home? Then the node photo and the first video.
+
+**The three pieces (12 min).** Slides 5 to 9. Node, sensor, connector; the Scout and Ranger props; where they sit; the connector video.
+
+**The points (7 min).** Slides 10 and 11, then worksheet Part 1.
+
+**Pressure and depth (10 min).** Slide 12, PAUSE HERE, and worksheet Part 2.
+
+**Leveling, Ranger (13 min).** Slides 13 to 15, PAUSE HERE, and worksheet Part 3. Scouts can follow along or start Part 4.
+
+**Plan and exit (5 min).** Slides 16 and 17 and Part 4.
+
+## Answer key
+
+<details markdown="1">
+<summary>Show the answer key (check your own work first)</summary>
+
+**Part 1.** Scout total 20. Ranger total 45.
+
+1. Level the sensor, 15 points.
+2. The points for the node are lost if it is not installed when time ends, so go back and reinstall it if you can. Check the manual for the exact wording.
+
+**Part 2.** Pressure above air at 0, 1, 2, 3 and 4 m: 0, 10, 20, 30, 40 kPa.
+
+3. 2.5 m.
+4. 30 kPa above the air.
+5. The air presses on the water too, so a sensor reading includes it. Subtracting it leaves the pressure from the water alone, which is the part that depends on depth.
+
+Exit ticket: open. Example: gives it power and carries its data.
+
+**Part 3.**
+
+6. 30 cm is 300 mm, times 0.035 is about 10.5 mm.
+7. 5 mm divided by 1.6 mm a turn is about 3 turns.
+8. 8 mm divided by 1.6 mm a turn is 5 turns.
+9. Open. A leg can only be raised so far, and moving two legs a little keeps the platform steadier.
+
+**Part 4.** Open. Check that the order is sensible, for example node before sensor, sensor before connector, leveling last.
+
+</details>
+
+## Going further
+
+- Build the sensor platform from cardboard and three bolts and level it with a bubble level.
+- Time how long the leveling takes, and work out whether 15 points is worth that time.
+
+Sources: [2027 SCOUT Manual, Task 1.2, pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23); [2027 RANGER Manual, Task 1.3, pp. 31 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=32). Paraphrased.

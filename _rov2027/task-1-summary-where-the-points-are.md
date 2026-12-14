@@ -2,7 +2,7 @@
 code: "1"
 label: "Task 1: every step and its points"
 title: "Task 1 Summary: Where the Points Are"
-order: 5
+order: 6
 task: 1
 classes: [scout, ranger]
 slides: /rov2027/task1-summary-scout-slides/

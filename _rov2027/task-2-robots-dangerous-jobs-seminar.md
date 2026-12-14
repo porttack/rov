@@ -31,6 +31,10 @@ The 2027 Scout manual makes a pitch to the students building its ROVs. The small
   <img src="{{ '/assets/img/rov2027/robonaut-and-astronaut.jpg' | relative_url }}" alt="A white humanoid robot with a gold helmet standing next to an astronaut in a white spacesuit" style="max-width: 100%; height: auto;">
   <figcaption>Robonaut 2 next to an astronaut in a spacesuit. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:Robonaut_and_astronaut.jpg">via Wikimedia Commons</a>.</figcaption>
 </figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/eod-robot-usaf.jpg' | relative_url }}" alt="A tracked bomb disposal robot with a gripper arm and cameras on a paved surface" style="max-width: 100%; height: auto;">
+  <figcaption>A bomb disposal robot. Photo: James Hodgman, U.S. Air Force, public domain, <a href="https://commons.wikimedia.org/wiki/File:F6_-_a_bomb_disposal_robot_-_151027-F-YM354-265.JPG">via Wikimedia Commons</a>.</figcaption>
+</figure>
 </div>
 
 <figure class="video-fig">

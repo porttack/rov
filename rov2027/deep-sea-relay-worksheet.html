@@ -1,0 +1,129 @@
+---
+title: "Deep Sea Relay"
+permalink: /rov2027/deep-sea-relay-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep Sea Relay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.2em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+
+<div class="tools">
+  <p>Page 1 is the steps and the pressure. Page 2 is leveling, which is for Ranger, and a plan for both. The answer key is on the lesson page.</p>
+  <button type="button" onclick="window.print()">Print</button>
+</div>
+
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Deep Sea Relay <small>The steps and the pressure</small></h1>
+  <div class="rule">A seafloor <b>node</b> gets power and shares it. Instruments plug into it. In the task you install a node, install a pressure and tilt <b>sensor</b>, and connect them with a <b>connector</b>.</div>
+  <h2>Part 1. Count the points</h2>
+  <table class="tbl"><tr><th>Step</th><th>Scout</th><th>Ranger</th></tr>
+  <tr><td style="text-align:left">Install the primary node</td><td>10</td><td>10</td></tr>
+  <tr><td style="text-align:left">Remove the generator cover</td><td>none</td><td>5</td></tr>
+  <tr><td style="text-align:left">Install the power connector</td><td>none</td><td>5</td></tr>
+  <tr><td style="text-align:left">Install the sensor</td><td>5</td><td>5</td></tr>
+  <tr><td style="text-align:left">Connect the sensor to the node</td><td>5</td><td>5</td></tr>
+  <tr><td style="text-align:left">Level the sensor</td><td>none</td><td>15</td></tr>
+  <tr><td style="text-align:left"><b>Total</b></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr></table>
+  <div class="qs"><ol>
+    <li>Which step is worth the most for Ranger? <span class="blank ww"></span></li>
+    <li>The node is installed, then it slides out of its square. What happens to its points? Can you get them back?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 2. Pressure and depth</h2>
+  <div class="rule">Every meter of water adds about <b>10 kPa</b> of pressure. The sensor reads the pressure <i>above the air</i>.</div>
+  <table class="tbl"><tr><th>Depth (m)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>Pressure above air (kPa)</th><td></td><td></td><td></td><td></td><td></td></tr></table>
+  <div class="qs"><ol start="3">
+    <li>The sensor reads 25 kPa above the air. How deep is it? <span class="blank w"></span> m</li>
+    <li>The sensor sits on the bottom of a pool that is 3 m deep. What does it read? <span class="blank w"></span> kPa</li>
+    <li>Why do we subtract the pressure of the air? <div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <div class="work"><b>Exit ticket.</b> The node does this for the sensor: <span class="blank ww"></span><span class="blank ww"></span></div>
+</div>
+
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Deep Sea Relay <small>Level the sensor, and a plan</small></h1>
+  <div class="rule"><b>Ranger.</b> The sensor has three legs. Each has a bolt. Turning the tee on top of a leg raises or lowers that leg. The bubble must end up completely inside the 2 degree circle, on the bottom of the pool.</div>
+  <h2>Part 3. Turn a bolt, move a leg</h2>
+  <p class="small" style="margin:0 0 4px;">Two numbers here are not from the manual: the legs are 30 cm apart (made up for this page) and a standard coarse 3/8 inch bolt has 16 threads to the inch.</p>
+  <div class="work">One turn of a bolt with 16 threads to the inch moves it 1/16 inch, about <b>1.6 mm</b>. A tilt of 2 degrees across 30 cm makes a height difference of about 30 cm &times; 0.035.</div>
+  <div class="qs"><ol start="6">
+    <li>Height difference for a 2 degree tilt across 30 cm: <span class="blank w"></span> mm</li>
+    <li>One leg is 5 mm too low. About how many turns raise it? <span class="blank w"></span></li>
+    <li>One leg is 8 mm too low. About how many turns? <span class="blank w"></span></li>
+    <li>Why might you turn two legs a little instead of one leg a lot?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Make a plan (both classes)</h2>
+  <p class="small" style="margin:0 0 4px;">Write the steps of your class in the order you would do them, and say why.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="qs"><ol start="10">
+    <li>Which step would you practice first? Why?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>
