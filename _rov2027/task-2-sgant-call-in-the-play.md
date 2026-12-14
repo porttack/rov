@@ -23,6 +23,7 @@ extra_links:
 - The drawings (Ranger props, slot lock) are ours, and the Scout props drawing was made earlier for the Task 2 summary; none is to scale.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 - Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the Ranger SGANT has a bucket-lid dish on a 1 inch mast, a corrugated plastic piece, a base of two 1/2 inch sections and the link on its 1 m cable; the port has a slot and a 1 1/4 inch link port. Shapes and sizes are my guesses.
+- Scout SGANT and port redrawn 2026-12-14: a 2 gallon bucket-lid dish on a 1/2 inch pipe with a 1/2 inch pipe section as its base, and a corrugated sheet in a 1/2 inch frame with a slot. From the Scout manual's words only; the sizes are my guesses.
 -->
 
 Antennas are how a spacecraft phones home. When one fails, somebody has to swap it, and outside the station that means a spacewalk or a robot. Task 2.4 for Scout and 2.5 for Ranger is a pool version: install a new antenna in a port and keep it there. Ranger also has a power and communications link to plug in.
