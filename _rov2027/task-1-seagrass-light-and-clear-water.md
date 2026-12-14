@@ -31,6 +31,7 @@ extra_links:
 - The competition does compare two grids (Ranger only): last year's is at the mission station and today's is on a laminated sheet on the pool bottom, both 10 by 10 simulated pictures. Slide 17 says so.
 - The two 10 by 10 grids on page 2 are made up. The key numbers below were counted by the script that drew them.
 - The manual bans lasers in 2027 (from my notes on the 2027 changes). I did not re-check the page.
+- Redrawn 2026-12-14: the healthy seagrass sample and the seedling (and the grab points figure) now follow MATE's 2026 Scout recipe for the coral species (a 1/2 inch tee with chenille pipe cleaners inserted into holes in its top). That picture was the 2026 coral, not the 2027 seagrass, so the pipe cleaner count (three) and lengths (about 30 cm for the sample, shorter for the seedling) are my guesses. The 2026 instructions are in the attic (CC BY-NC-ND); I looked at them and drew my own.
 -->
 
 Seagrass is the first thing in Task 1. The competition wants a team to collect seagrass and plant seedlings, and Ranger also surveys and measures the bed. This lesson is the science behind all of it, and a first look at the design problem. Seagrass is a plant, so it needs light, and cloudy water takes the light away. It needs no materials. If you want a hands-on version, use the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}).

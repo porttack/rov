@@ -27,6 +27,7 @@ extra_links:
 - The food web is simplified on purpose. I did not check it against a source for a Puget Sound bed; the arrows are the ones the manual's background supports (crabs eat native invertebrates and damage eelgrass) plus ordinary ecology (clams filter plankton, small fish shelter in eelgrass). Check them with a biologist if a judge might ask.
 - The model in the Ranger section uses made-up numbers (r = 0.5, 100 crabs). It is not about real crabs.
 - Added 2026-12-14: two more crab photos (Wikimedia Commons; licences read from Commons that day), a YouTube video (CBC News NL; not watched by me, only checked that it can be embedded), and three drawings of the trap swap and what counts (ours, from the manual's description, not to scale), plus a simulator screenshot (the simulator's trap is a guess). The trap weight in the trap drawing now says 10 N for Scout and 15 N for Ranger, which is what the two manuals say. The deck went from 16 to 21 slides, so the slide numbers below changed.
+- Redrawn 2026-12-14: the crab trap is now a cube of 1/2 inch pipe with corner fittings, green mesh on every face and a U-bolt in the middle of the top. The manual gives no size for the trap; about 30 cm is my guess from the 40 cm yellow square. MATE's 2026 Scout props had no crab trap, so this is from the manual's words only.
 -->
 
 The invasive European green crab is why Task 1 has a crab trap in it. It eats young shellfish and damages eelgrass, so it links straight back to the seagrass lesson.
