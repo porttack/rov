@@ -53,6 +53,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/task2-summary-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Scout slides]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) and [Ranger slides]({{ '/rov2027/task2-summary-ranger-slides/' | relative_url }}). Teach the deck for your class. Add `?outline=1` for the speaker notes. In the Ranger deck a small S marks a step Scout also has.
 - Pencils. Nothing else.
 

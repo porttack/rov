@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period, no materials: why seagrass needs light, how clear water relates to how deep it grows, and what that means for planting and grabbing a seedling. A worksheet with a graph and a design question."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/seagrass-organizer/ }
   - { label: "Hands-on version: the Cloudy Water Lab", url: /rov2027/task-1-cloudy-water-lab/ }
   - { label: "Worksheet: six sites and a design question (2 pages)", url: /rov2027/seagrass-worksheet/ }
 ---
@@ -103,6 +104,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/seagrass-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/seagrass-slides/' | relative_url }}). Nineteen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/seagrass-worksheet/' | relative_url }}). Page 1 is the data and the evidence. Page 2 is the design question and a going-further part.
 - Pencils. Nothing else.
@@ -143,6 +145,15 @@ Students can:
 3. Green squares last year: 34.
 4. Green squares now: 52.
 5. Net change: +18 (22 squares gained, 4 lost). The competition reports it as "seagrass recovery of 18 squares".
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. This is eelgrass: flowering plant, quadrat
+- Part 2. A neighborhood: fish, erosion, stores, light
+- Part 3. Cloudy water is a screen: Turbidity, silt, scatter, NTU, vanishes, Secchi depth, deep, shallow
+- Part 4. Six sites, one pattern: deeper, 1.5, 5.5, less
+- Part 6. Collect, then plant: 5, 5, 10, inside, lost, regain, turbidity
+- Part 7. Compare two years of a bed: recovered, decreased
 
 </details>
 

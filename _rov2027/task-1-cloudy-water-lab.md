@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period of hands-on work with a glass and some milk: how does the amount of cloud change how far light gets through? A Secchi-disk idea, a worksheet, and an extension with a Pico and a light sensor."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/cloudy-water-organizer/ }
   - { label: "Worksheet: the disappearing pattern, then a sensor (2 pages)", url: /rov2027/seagrass-lab-worksheet/ }
 ---
 
@@ -56,6 +57,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/cloudy-water-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/seagrass-lab-slides/' | relative_url }}). Nine slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/seagrass-lab-worksheet/' | relative_url }}). Page 1 is the lab. Page 2 is the sensor.
 - Per group or student: a clear straight-sided glass or jar (taller is better), a measuring cup, milk, a teaspoon, a ruler, and the printed target on worksheet page 1 (print at 100 percent).
@@ -93,6 +95,13 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 **Worksheet, page 1.** The numbers are the students' own, and I have not run this lab, so these are the expected pattern and not measured values. The more milk in the cup, the less water it takes to hide the pattern, so the height falls as the milk goes up. Doubling the milk should roughly halve the height, which makes milk times height come out about the same on each row (expect scatter of a third or so). That is light being absorbed and scattered as it passes through cloudy water. A good claim: the height dropped as the water got cloudier. Good evidence quotes two readings. Good reasoning says cloudy water blocks and scatters light, a plant on the bottom gets less of it, and it can only grow where enough light arrives.
 
 **Worksheet, page 2.** Student data. The reading should fall as milk rises, because milk scatters and absorbs the light before it reaches the sensor. Calibrating against known cups gives a scale to read an unknown against. For the NTU question: with a cup of known NTU, add it as a calibration point and draw a line, or a table, from reading to NTU.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. The Secchi idea: vanishes, clarity, glass, milk
+- Part 2. Find where the pattern vanishes: 1, disappears, height
+- Part 3. What the numbers say: half, same, scattered
+- Part 5. Give cloudiness a number: NTU, LED, know, unknown, 5, 5
 
 </details>
 

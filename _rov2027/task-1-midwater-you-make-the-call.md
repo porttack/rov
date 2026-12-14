@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period, a Ranger task that Scouts can learn from: build the first-seen and last-seen table from a log, then grade a program's calls against a person's with true and false positives. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/midwater-organizer/ }
   - { label: "Worksheet: build the table, then grade the program (2 pages)", url: /rov2027/midwater-worksheet/ }
 ---
 
@@ -93,6 +94,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/midwater-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/midwater-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/midwater-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -140,6 +142,14 @@ Clips by number, person then program: TP for clips 1, 2, 6, 9 and 11. FP for cli
 3. Recall = 5 / 6, about 0.83.
 4. Open. For a table that must list every species, a false negative leaves a row out, so recall is the one to raise first. A false positive adds a wrong row, so a judge who checks the table will care about that too.
 5. What goes in (the video), the rule that decides, how it was tested, and what it gets wrong.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. The midwater: bottom, sinking, species
+- Part 2. First seen, last seen: first, last, 20, 10, 5
+- Part 3. Rules: movement, classifier
+- Part 4. Four ways to be right or wrong: true positive, false negative, false positive, true negative
+- Part 5. Grade the program: FP, FN, wrong, out, rule, tested
 
 </details>
 

@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period: how an invader changes an eelgrass bed, what trapping does about it, and how to swap a trap with an ROV. A food web sheet, and a Ranger toy model of growth and trapping."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/crab-organizer/ }
   - { label: "Worksheet: food web, then Ranger model (2 pages)", url: /rov2027/crab-worksheet/ }
 ---
 
@@ -105,6 +106,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/crab-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Twenty-one slides. Slides 16 to 19 go a little further. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/crab-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
 - Pencils. A calculator or spreadsheet for Ranger. Python for the last part of page 2.
@@ -155,6 +157,14 @@ Students can:
 3. 100 &times; 1.5 &times; (2/3) = 100. It holds steady.
 4. With f = 0.1 the factor is 1.35 per cycle, and the population first passes 1000 on cycle 8.
 5. Open. Examples: crabs arrive from outside the trapped area (trapping looks better than reality or worse, depending on the source); traps catch some places more than others (worse); growth is not the same every cycle (either way).
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. A new animal arrives: clams, eelgrass, web
+- Part 2. The food web: down, down, down
+- Part 3. Trap them and take them out: 50, 2, going
+- Part 4. Into the Net: 5, 5, 10, upright, pipe, U-bolt
+- Part 5. Growth, then trapping (Ranger): 150, 120, 90, shrink, 1/3
 
 </details>
 

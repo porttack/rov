@@ -10,6 +10,7 @@ slides_label: "Slides"
 subtitle: "One period of hands-on work: a bottle diver that sinks when you squeeze it, and a tank of warm water floating on cold. Why a float changes volume, and what a thermocline looks like."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/float-lab-organizer/ }
   - { label: "Worksheet: diver and thermocline (1 page)", url: /rov2027/float-lab-worksheet/ }
 ---
 
@@ -55,6 +56,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/float-lab-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/float-lab-slides/' | relative_url }}). Eight slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/float-lab-worksheet/' | relative_url }}). One page.
 - A clear plastic bottle with a cap, a pen cap or small dropper, water.
@@ -87,6 +89,12 @@ Students can:
 3. Squeezing raises the pressure, which shrinks the bubble, so the diver displaces less water. Its mass has not changed, so it is denser than the water and sinks. A float does the same with oil: it changes volume, not mass.
 4. The tank readings are the students' own. Expect the biggest change between two neighboring readings near the interface between the layers.
 5. The colors stay mostly separate where the layers meet, which shows that warm and cold water do not mix quickly. If they mixed, the pour was too fast.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. A Cartesian diver: water, air, smaller, denser, sinks
+- Part 2. Build a thermocline: cold, warm, five, , 
+- Part 3. Hook a sensor to a Pico, and the points: 5, 5, none, 5, 15, 10, Pico
 
 </details>
 

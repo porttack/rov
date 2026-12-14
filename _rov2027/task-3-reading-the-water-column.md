@@ -10,6 +10,7 @@ slides_label: "Slides"
 subtitle: "One period, no materials: why a float sinks and rises, what a thermocline is, and how to read temperature and light against depth. A worksheet with a density problem and a graph."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/water-column-organizer/ }
   - { label: "Hands-on version: the Float Lab", url: /rov2027/task-3-float-lab-diver-and-thermocline/ }
   - { label: "Worksheet: density and temperature, then light (2 pages)", url: /rov2027/water-column-worksheet/ }
 ---
@@ -69,6 +70,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/water-column-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/water-column-slides/' | relative_url }}). Fifteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/water-column-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
 - Pencils and a calculator. For the light part, a calculator with an ln button.
@@ -116,6 +118,13 @@ ln(light), in order: 6.91, 6.73, 6.56, 6.38, 6.21, 6.03, 5.86, 5.68, 5.51.
 4. 2.33 - 1.67 = 0.66 m wide.
 5. It can drift 0.33 m before it leaves the band. 0.33 / 0.1 = 3.3 seconds. Thirty seconds is nine times longer than that.
 6. Open. A good answer is feedback: too deep, make the float more buoyant; too shallow, less, and a small correction each step. Do not hand them a controller.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. The task: nine, 15, 10, light
+- Part 2. Density: volume, less, rises, sinks, 1.04, sink, 0.96, rise
+- Part 3. The thermocline: less, top, thermocline, 2.0, 2.5
+- Part 4. Readings and light: 4, computer, fraction, log, k
 
 </details>
 

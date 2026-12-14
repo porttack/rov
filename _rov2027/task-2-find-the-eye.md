@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One or two class periods: read a hurricane's position off a map in degrees and minutes, starting from the coordinate plane. Two printable worksheets. Ranger adds a day with the Hurricane Map Tool."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/find-the-eye-organizer/ }
   - { label: "Worksheet: x and y, then latitude and longitude (2 pages)", url: /rov2027/find-the-eye-worksheet/ }
   - { label: "Worksheet: the curved map (1 page)", url: /rov2027/find-the-eye-curved-worksheet/ }
 ---
@@ -77,6 +78,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/find-the-eye-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [The slides]({{ '/rov2027/find-the-eye-slides/' | relative_url }}). Twenty-five slides (the core lesson, then the curved map and the Ranger day), with a PAUSE HERE bar and timer before each worksheet page. Add `?outline=1` to print the speaker notes.
 - [Worksheet: x and y, then latitude and longitude]({{ '/rov2027/find-the-eye-worksheet/' | relative_url }}). Two pages, one sheet front and back. Page 1 is a 0 to 10 grid. Page 2 is a map from 16°N to 22°N and 150°W to 156°W with ticks every 10 minutes.
 - [Worksheet: the curved map]({{ '/rov2027/find-the-eye-curved-worksheet/' | relative_url }}). One page, for a second day or early finishers. Same part of the Pacific, drawn the way a globe gets flattened.

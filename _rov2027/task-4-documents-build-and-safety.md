@@ -35,6 +35,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/documents-safety-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/documents-safety-slides/' | relative_url }}). Add `?outline=1` for the speaker notes.
 - Pencils. Nothing else.
 
