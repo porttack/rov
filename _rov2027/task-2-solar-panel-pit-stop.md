@@ -20,11 +20,21 @@ extra_links:
 - The manual says both the breaker and the main power must be disconnected before the panel comes out, and both reconnected after, but it does not say which of each pair comes first. The sheet accepts either order for steps 2 and 3 and for steps 6 and 7.
 - Not from the manual: the outside sizes of PVC (about 6 cm for 2 inch, about 2.1 cm for 1/2 inch), and 1 kg = 9.8 N. The sheet says so on its face. Check real pipe.
 - The drawings (panel and frame, the seven steps, the breaker and plug) are ours. Which way the handle starts, and every shape and size, are guesses.
-- There is no photo and no video on this one. I did not look for any. A photo of a real damaged solar array on a spacecraft, and a video of a breaker or an ROV handling a plug, would help; the user decides.
+- Added 2026-12-14: a NASA photo (an astronaut on Canadarm2 during a spacewalk to install new roll-out solar arrays; public domain; licence read from Wikimedia Commons) and a YouTube video (VideoFromSpace, a roll-out array installation; not watched by me, only checked that it embeds; the slide bullets come from its title). Both show installing NEW arrays, not repairing a damaged one; I found no photo or video of a damaged array being swapped. I did not find a breaker or plug video; a CC BY-SA photo of a real circuit breaker exists on Commons but I did not use it. The deck went from 14 to 16 slides, so the slide numbers in The period changed.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 -->
 
 In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop for a spacecraft's solar panel. A damaged panel comes out and a new one goes in. For Scout that is two jobs. For Ranger the power must be switched off first and on again afterward, so it is seven jobs that go in a set order.
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/solar-array-spacewalk-nasa.jpg' | relative_url }}" alt="An astronaut in a white spacesuit on the end of a robot arm, next to a white box of equipment, against black space" style="max-width: 100%; height: auto;">
+  <figcaption>An astronaut on the end of the Canadarm2 robot arm during a spacewalk to install new roll-out solar arrays, Expedition 65. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:ISS-65_Thomas_Pesquet_during_a_solar_array_installation_spacewalk.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5Hvmv1VFRkE?rel=0" title="Spacewalkers Install Final ISS Roll-Out Solar Array for Power Boost!" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>Astronauts installing a roll-out solar array on the space station, from VideoFromSpace, embedded from YouTube. If it does not load, skip it.</figcaption>
+</figure>
 
 <figure>
   <img src="{{ '/assets/img/rov2027/prop-solar-panel.svg' | relative_url }}" alt="A solar panel with a 2 inch pipe and a U-bolt on top, and a frame of two parallel pipes it fits between" style="max-width: 100%; height: auto;">
@@ -71,23 +81,23 @@ Students can:
 ## Materials
 
 - [Graphic organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}). Sixteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/solar-panel-worksheet/' | relative_url }}). Two pages.
 - A calculator.
 
 ## The period
 
-**Launch (10 min).** Slides 1 to 3. Why do you switch the power off before you fix something? Then the panel and its frame.
+**Launch (10 min).** Slides 1 to 5. Why do you switch the power off before you fix something? Then the panel and its frame.
 
-**The jobs and the points (12 min).** Slides 4 to 7. Scout's two jobs, the Ranger order, the breaker and the plug, and the points table.
+**The jobs and the points (12 min).** Slides 6 to 9. Scout's two jobs, the Ranger order, the breaker and the plug, and the points table.
 
-**Order and scores (8 min).** Slide 8, PAUSE HERE, worksheet Part 1.
+**Order and scores (8 min).** Slide 10, PAUSE HERE, worksheet Part 1.
 
-**The lights must stay on (8 min).** Slides 9 and 10, PAUSE HERE, Part 2 (Ranger).
+**The lights must stay on (8 min).** Slides 11 and 12, PAUSE HERE, Part 2 (Ranger).
 
-**Carrying and fitting (8 min).** Slides 11 and 12, PAUSE HERE, Part 3.
+**Carrying and fitting (8 min).** Slides 13 and 14, PAUSE HERE, Part 3.
 
-**Plan and exit (5 min).** Slides 13 and 14 and Part 4.
+**Plan and exit (5 min).** Slides 15 and 16 and Part 4.
 
 ## Answer key
 
