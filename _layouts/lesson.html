@@ -16,6 +16,7 @@ layout: default
   {% if pathway_meta %}<p class="pathway-back"><a href="{{ pathway_meta.url | relative_url }}">&larr; {{ pathway_meta.title }}</a></p>{% endif %}
   <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}{{ pathway_meta.item_label | default: "Lesson" }} {{ page.order }}{% endif %}</p>
   <h1>{{ page.title }}</h1>
+  {% if page.draft %}<p class="draft-flag"><strong>Draft.</strong> This lesson is still being worked on and may change.</p>{% endif %}
   {% if page.subtitle %}<p class="lesson-subtitle">{{ page.subtitle }}</p>{% endif %}
   {% if page.organizer or page.slides or page.slides_link or page.organizer_link or page.extra_links %}
   <p class="lesson-companions">

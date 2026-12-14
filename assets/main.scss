@@ -394,6 +394,17 @@ table.checkoff {
   margin: 0.2em 0 1em;
 }
 
+.draft-flag {
+  display: inline-block;
+  margin: 0.3em 0 0.6em;
+  padding: 0.25em 0.8em;
+  font-size: 0.9em;
+  color: #6b4e00;
+  background: #fff6d6;
+  border: 1px solid #e0c668;
+  border-radius: 4px;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

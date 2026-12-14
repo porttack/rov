@@ -36,6 +36,7 @@ defaults:
     values:
       layout: lesson
       pathway: rov2027
+      draft: true
   - scope:
       path: ""
       type: rovrobotics
