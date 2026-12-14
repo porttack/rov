@@ -32,6 +32,7 @@ extra_links:
 - The two 10 by 10 grids on page 2 are made up. The key numbers below were counted by the script that drew them.
 - The manual bans lasers in 2027 (from my notes on the 2027 changes). I did not re-check the page.
 - Redrawn 2026-12-14: the healthy seagrass sample and the seedling (and the grab points figure) now follow MATE's 2026 Scout recipe for the coral species (a 1/2 inch tee with chenille pipe cleaners inserted into holes in its top). That picture was the 2026 coral, not the 2027 seagrass, so the pipe cleaner count (three) and lengths (about 30 cm for the sample, shorter for the seedling) are my guesses. The 2026 instructions are in the attic (CC BY-NC-ND); I looked at them and drew my own.
+- Added 2026-12-14: a drawing of the Ranger transect (an 8 m rope with ten 2 inch numbers on corrugated sheets, and the two black 30 cm planting squares attached to it). It had no drawing before. The manual does not give the spacing or the order of the numbers; those, and which side the numbers face, are my guesses.
 -->
 
 Seagrass is the first thing in Task 1. The competition wants a team to collect seagrass and plant seedlings, and Ranger also surveys and measures the bed. This lesson is the science behind all of it, and a first look at the design problem. Seagrass is a plant, so it needs light, and cloudy water takes the light away. It needs no materials. If you want a hands-on version, use the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}).
@@ -70,6 +71,12 @@ Seagrass is the first thing in Task 1. The competition wants a team to collect s
   <img src="{{ '/assets/img/rov2027/placement-in-or-out.svg' | relative_url }}" alt="Three views of a black square: both tees inside counts, one tee over the pipe does not, a tee knocked out does not" style="max-width: 100%; height: auto;">
   <figcaption>What counts as planted. Our drawing from the manual's description.</figcaption>
 </figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-ranger-transect.svg' | relative_url }}" alt="The Ranger transect from above: a rope with ten numbered sheets and two black 30 cm squares" style="max-width: 100%; height: auto;">
+  <figcaption>The Ranger transect: about 8 m of rope, ten numbers, two black planting squares. Our drawing from the manual's words; the spacing and the order of the numbers are guesses.</figcaption>
+</figure>
+
 
 ## How does the robot grab a seedling?
 

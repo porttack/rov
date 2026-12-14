@@ -25,6 +25,7 @@ extra_links:
 - Sources: 2027 SCOUT Manual, Task 3, printed pp. 26 and 29; 2027 RANGER Manual, Task 3, p. 50 (temperature and light every 0.5 m).
 - I have NOT run either activity. The Cartesian diver is a standard classroom demonstration; the layered tank is the brief's suggestion. Try both once first: the diver needs just enough air in the pen cap to barely float.
 - Use warm tap water, not hot. Put the tank on a tray.
+- Added 2026-12-14: a drawing of the Scout float's size and power limits (2027 SCOUT Manual, Task 3, pp. 26 to 27). It is not a design for a float.
 -->
 
 This is the hands-on companion to [Reading the Water Column]({{ '/rov2027/task-3-reading-the-water-column/' | relative_url }}). The main lesson needs no materials; this one needs a bottle, a tank, warm and cold water and food coloring.
@@ -33,6 +34,12 @@ This is the hands-on companion to [Reading the Water Column]({{ '/rov2027/task-3
   <img src="{{ '/assets/img/rov2027/argo-float-deploy.jpg' | relative_url }}" alt="An Argo profiling float underwater with a diver beside it" style="max-width: 100%; height: auto;">
   <figcaption>An Argo profiling float during a deployment dive. Photo: Olivier Dugornay / Ifremer, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Plong%C3%A9e_de_d%C3%A9ploiement_d%27un_profileur_Argo_Arvor_(Ifremer_00800-91157_-_52169).jpg">via Wikimedia Commons</a>.</figcaption>
 </figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/float-limits-scout.svg' | relative_url }}" alt="The Scout float: a cylinder at most 50 centimeters tall and 18 centimeters across, tethered to the surface power supply" style="max-width: 100%; height: auto;">
+  <figcaption>The Scout float's limits. Our drawing from the manual's rules; what goes inside is your design.</figcaption>
+</figure>
+
 
 ## If you were not in class
 

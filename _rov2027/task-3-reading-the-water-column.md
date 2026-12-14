@@ -30,6 +30,7 @@ extra_links:
 - I did not check whether the manual says which way the depth axis points. The worksheet draws depth increasing downward, with 0 at the top. The manual says depth up the side. Check pp. 26 and 53.
 - Scout float scoring: I read 15 points per profile for an autonomous float and 10 for a manual one (p. 29) and 10 points for nine temperatures. Check the full Task 3 summary on p. 26 before you tell students the numbers.
 - This follows "Robots That Watch the Ocean" (task-3-robots-that-watch-the-ocean), which is the story of real floats. This one is the data. They can run in either order. (A separate lesson, Why We Float, was retired on 2026-12-13 because it covered the same ground.)
+- Added 2026-12-14: two drawings with no earlier version. The Ranger vertical profile (surface, down to 2.0 m and hold 30 s within 0.33 m, down to 4.0 m, then up with a reading every 0.5 m; the bottom is a 5 point penalty) is from the 2027 RANGER Manual, Task 3, pp. 45 to 48. The Scout float's limits (50 cm or less tall, 18 cm or less across, no onboard batteries, powered from the surface, autonomous or manual) are from the 2027 SCOUT Manual, Task 3, pp. 26 to 27. The times and the pool depth in the picture are made up; the drawing is not a design for a float.
 -->
 
 The profiling float in Task 3 does one job: go down, come up, write down what it sees. This lesson is about how it moves and what it sees. It needs no materials. For a hands-on version use the [Float Lab]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }}).
@@ -38,6 +39,17 @@ The profiling float in Task 3 does one job: go down, come up, write down what it
   <img src="{{ '/assets/img/rov2027/argo-float-deploy.jpg' | relative_url }}" alt="An Argo profiling float underwater with a diver beside it" style="max-width: 100%; height: auto;">
   <figcaption>An Argo profiling float during a deployment dive. Photo: Olivier Dugornay / Ifremer, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Plong%C3%A9e_de_d%C3%A9ploiement_d%27un_profileur_Argo_Arvor_(Ifremer_00800-91157_-_52169).jpg">via Wikimedia Commons</a>.</figcaption>
 </figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/float-profile-ranger.svg' | relative_url }}" alt="A depth against time sketch of the Ranger float profile: surface, down to 2 meters and hold, down to 4 meters, then up measuring every half meter" style="max-width: 100%; height: auto;">
+  <figcaption>One Ranger vertical profile. Our drawing; the depths and the 30 second hold are from the manual, the times are made up.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/float-limits-scout.svg' | relative_url }}" alt="The Scout float: a cylinder at most 50 centimeters tall and 18 centimeters across, tethered to the surface power supply" style="max-width: 100%; height: auto;">
+  <figcaption>The Scout float's limits. Our drawing from the manual's rules; what goes inside is your design.</figcaption>
+</figure>
+
 
 ## The task in the manual
 
