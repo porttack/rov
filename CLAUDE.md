@@ -30,7 +30,7 @@ New, empty apart from README, LICENSE and this file. **Not yet published:**
 `rov.porttack.com` is added in GitHub Pages only after slvrov.porttack.com has
 settled. Do not add a `CNAME` file before the author says so.
 
-Moved here from `learn` on 2026-12-13: Why We Float (`/lessons/`), the Scout
+Moved here from `learn` on 2026-12-13: the Scout
 Journey (`/rovmate/`; generator `tools/build_rovmate_library.py`, input in the
 gitignored `attic/angelfish/`), ROV 2027 (`/rov2027/`: lessons, slides,
 worksheets, the Hurricane Map Tool and Path Practice; `tools/build_landmap.py`
@@ -60,9 +60,10 @@ slvrov.porttack.com for as long as those links circulate.
 
 ## Layout, styles and standards
 
-- Lessons are the `lessons` collection (`_lessons/`, address `/lessons/<name>/`,
-  layout `lesson`). Slides and other self-contained pages are plain files under
-  `lessons/` with a `permalink`.
+- ROV 2027 lessons are the `rov2027` collection (`_rov2027/`, address `/rov2027/<name>/`, layout `lesson`).
+  Slides and other self-contained pages are plain files with a `permalink`. The old "Why We Float" lesson was
+  retired on 2026-12-13 (its addresses under `/lessons/` forward to the 2027 float lesson); there is no
+  "core lessons" collection now. If one returns, add a collection and a `pathways.yml` entry.
 - `assets/main.scss` is minima plus a slice of `learn`'s stylesheet (lesson
   page, notes page, callouts, print rules), copied because two sites cannot
   share Sass. When a lesson needs a class that is missing, copy that rule from

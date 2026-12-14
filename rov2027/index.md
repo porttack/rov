@@ -33,7 +33,7 @@ Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url 
 
 <h2 id="task-3">Task 3: The Vertical Game: MATE Floats!</h2>
 {% assign group = lessons | where: "task", 3 %}
-{% if group.size == 0 %}<p class="rov-sub">Nothing here yet. The first float lesson, <a href="{{ '/lessons/why-we-float/' | relative_url }}">Why we float</a>, is in the core lessons.</p>{% endif %}
+{% if group.size == 0 %}<p class="rov-sub">Nothing here yet.</p>{% endif %}
 <ol class="rov-sessions">
 {% for l in group %}
   <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>

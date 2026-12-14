@@ -13,15 +13,14 @@ DRAFT NOTES, delete before publishing
 
 A working inventory for the teacher. It lists what exists for a MATE ROV team, by what a team has to do, with notes on how finished each piece is. It is not a plan. Use it to decide what to keep, rewrite or drop. First written 2026-11-22 on learn.porttack.com; moved here and brought up to date 2026-12-13.
 
-**How to read the status words.** *Ready* means a person has signed off on it (only two ROV Robotics cards say so). *Drafted* means a full page that nobody has taught from. *Stub* means a short outline, about 60 to 250 words. *Outline* is the same thing in the Scout Journey. *Mirror* means MATE's own slide text, credited to MATE. Everything written by Claude (the "Fable" cards, the Scout Journey session pages, the core lessons, the 2027 lessons) is unproofread unless you have read it; I do not know which you have.
+**How to read the status words.** *Ready* means a person has signed off on it (only two ROV Robotics cards say so). *Drafted* means a full page that nobody has taught from. *Stub* means a short outline, about 60 to 250 words. *Outline* is the same thing in the Scout Journey. *Mirror* means MATE's own slide text, credited to MATE. Everything written by Claude (the "Fable" cards, the Scout Journey session pages, the 2027 lessons) is unproofread unless you have read it; I do not know which you have.
 
-**Where things live.** The site you are on (rov.porttack.com) holds the core lessons, the Scout Journey, the 2027 lessons and the RANGER 2027 Navigator. Links to learn.porttack.com are the ROV Robotics cards, the CS50 float problems, the Pico and Electronics 101 sequences, the standards alignment and the MATE map. Standards stay on learn on purpose.
+**Where things live.** The site you are on (rov.porttack.com) holds the Scout Journey, the 2027 lessons and the RANGER 2027 Navigator. Links to learn.porttack.com are the ROV Robotics cards, the CS50 float problems, the Pico and Electronics 101 sequences, the standards alignment and the MATE map. Standards stay on learn on purpose.
 
 ## At a glance
 
 | Section | Where | What it is | How much | State |
 |---|---|---|---|---|
-| [Core lessons](/) | here | Your own short lessons, original content | One lesson (the 2027 float and the ocean problem): plan, 17 slides, organizer | Drafted, unproofread. |
 | [ROV Scout Journey](/rovmate/) | here | Eleven four-hour sessions for a first team, built on SeaMATE's AngelFish ROV kit | Sessions 1 to 4 drafted, 5 to 11 outlines, plus 23 MATE deck mirrors | Mirror and drafted, unproofread. |
 | [ROV 2027](/rov2027/) | here | Lessons for this year's tasks, with slides and printable sheets, and the Hurricane tools | 14 lessons, 13 slide pages, 8 worksheets, 1 organizer | Drafted; check before teaching. |
 | [ROV Pool simulator](https://rovsim.porttack.com/) | rovsim | A browser ROV simulator with missions for Scout and Ranger tasks, handouts, and ROS 2 setup | Built, runs in the browser | Landing page is a draft you have not reviewed. |
@@ -37,7 +36,7 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 
 What the task is, how it is scored, and why it matters.
 
-- **The 2027 float and the ocean problem behind it.** [Lesson plan](/lessons/why-we-float/), [slides](/lessons/why-we-float-slides/), [notes page](/lessons/why-we-float-organizer/). Drafted, one 45 minute period.
+- **The 2027 float and the ocean problem behind it.** [Robots That Watch the Ocean](/rov2027/task-3-robots-that-watch-the-ocean/), with [slides](/rov2027/floats-slides/) adapted from your CS50 Profiling Float deck and a [two page organizer](/rov2027/floats-organizer/). Drafted, one period. (An earlier lesson, Why We Float, was retired on 2026-12-13 because it covered the same ground.)
 - **CS50 Profiling Float.** [Profiling Float](https://learn.porttack.com/cs50-psets/float-profile/) and [Profiling Float: PID](https://learn.porttack.com/cs50-psets/float-pid/). Students write a steering rule and a judge for a simulated float. Includes a map of about 4,000 real floats and graphs of real data. [Slides](https://learn.porttack.com/cs50-psets/float-profile-slides/).
 - **Reading a scoresheet.** [Card 0.4: Score Autopsy](/rovrobotics/card-0-4-score-autopsy-reading-a-mate-scoresheet/). Stub; the card says it needs last year's real scoresheets.
 - **The mission, from SeaMATE.** [ROV Mission deck](/rovmate/decks/rov-mission/) and [ROV 101 deck](/rovmate/decks/rov-101/). Mirror.
@@ -81,7 +80,7 @@ This is where SeaMATE's materials are strong, and ROV Robotics has almost nothin
 
 ## 6. The float
 
-- Contest side: [the 2027 float lesson](/lessons/why-we-float/) and the CS50 problems above.
+- Contest side: [the 2027 float lesson](/rov2027/task-3-robots-that-watch-the-ocean/) and the CS50 problems above.
 - Build side: [Session 7, float design and build](/rovmate/session-7-float-design-and-build/) and [Session 8, float tests and a pool run](/rovmate/session-8-float-tests-and-a-pool-run/) are outlines. [Card 1.3, buoyancy control and the Argo mechanism](/rovrobotics/card-1-3-buoyancy-control-and-the-argo-mechanism/) is a stub.
 - What is not written anywhere yet: the buoyancy engine build, the radio link and receiver, the light and temperature sensors, the DOC-004 document.
 
@@ -94,7 +93,7 @@ This is where SeaMATE's materials are strong, and ROV Robotics has almost nothin
 ## 8. Ocean and environmental context
 
 - [5.3 Seabed 2030](/rovrobotics/card-5-3-seabed-2030-why-map-the-ocean/), [5.4 The Argo Program](/rovrobotics/card-5-4-the-argo-program/), [5.5 Monterey Bay](/rovrobotics/card-5-5-monterey-bay-our-sanctuary/), [5.6 Coral Restoration](/rovrobotics/card-5-6-coral-restoration-2026-mission-context/), [5.7 Deep-Sea Mining](/rovrobotics/card-5-7-the-deep-sea-mining-debate/), [5.8 Ocean Acidification](/rovrobotics/card-5-8-ocean-acidification/), [5.9 Ghost Gear and Plastics](/rovrobotics/card-5-9-ghost-gear-and-ocean-plastics/), [5.10 The Blue Economy](/rovrobotics/card-5-10-the-blue-economy-who-does-this-for-a-living/). All stubs of about 250 words.
-- [The 2027 float lesson](/lessons/why-we-float/) is the only environmental piece tied to contest points.
+- [The 2027 float lesson](/rov2027/task-3-robots-that-watch-the-ocean/) is the only environmental piece tied to contest points.
 - The MATE map has an [Ocean Decade page](https://learn.porttack.com/standards/mate/ocean-decade/) for how the Ocean Decade challenges map to the tasks.
 - Gaps against what MATE says it teaches: invasive species and eDNA, cryosphere and icebergs, cold-water corals, shipwreck heritage, offshore energy.
 

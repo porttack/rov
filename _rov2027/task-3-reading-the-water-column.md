@@ -26,7 +26,7 @@ extra_links:
 - The practice data (nine temperatures from 24.0 down to 17.2 C, and nine light readings from 1000 down to 247) are made up. The light numbers come from 1000 times e to the minus 0.35 times depth, rounded.
 - I did not check whether the manual says which way the depth axis points. The worksheet draws depth increasing downward, with 0 at the top. The manual says depth up the side. Check pp. 26 and 53.
 - Scout float scoring: I read 15 points per profile for an autonomous float and 10 for a manual one (p. 29) and 10 points for nine temperatures. Check the full Task 3 summary on p. 26 before you tell students the numbers.
-- This overlaps /rov/why-we-float/. That lesson is the ocean problem and the words. This one is the data. They can run in either order.
+- This follows "Robots That Watch the Ocean" (task-3-robots-that-watch-the-ocean), which is the story of real floats. This one is the data. They can run in either order. (A separate lesson, Why We Float, was retired on 2026-12-13 because it covered the same ground.)
 -->
 
 The profiling float in Task 3 does one job: go down, come up, write down what it sees. This lesson is about how it moves and what it sees. It needs no materials. For a hands-on version use the [Float Lab]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }}).

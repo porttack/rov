@@ -1,13 +1,6 @@
 # A pathway is a collection of lessons that a lesson page knows how to label
 # and link: the "back" link, the label ("Session 3") and previous/next.
 # nav: none means the lessons have no single reading order.
-- id: lessons
-  title: "ROV"
-  collection: lessons
-  url: /
-  item_label: "Lesson"
-  nav: none
-
 - id: rovmate
   title: "ROV Scout Journey (SeaMATE)"
   collection: rovmate

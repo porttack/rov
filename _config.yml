@@ -14,9 +14,6 @@ author: "Eric Brown"
 author_url: "https://porttack.com"
 
 collections:
-  lessons:
-    output: true
-    permalink: /lessons/:name/
   rov2027:
     output: true
     permalink: /rov2027/:name/
@@ -33,12 +30,6 @@ collections:
     permalink: /rovmate/decks/:name/
 
 defaults:
-  - scope:
-      path: ""
-      type: lessons
-    values:
-      layout: lesson
-      pathway: lessons
   - scope:
       path: ""
       type: rov2027
