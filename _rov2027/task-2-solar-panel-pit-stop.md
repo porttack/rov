@@ -22,6 +22,7 @@ extra_links:
 - The drawings (panel and frame, the seven steps, the breaker and plug) are ours. Which way the handle starts, and every shape and size, are guesses.
 - Added 2026-12-14: a NASA photo (an astronaut on Canadarm2 during a spacewalk to install new roll-out solar arrays; public domain; licence read from Wikimedia Commons) and a YouTube video (VideoFromSpace, a roll-out array installation; not watched by me, only checked that it embeds; the slide bullets come from its title). Both show installing NEW arrays, not repairing a damaged one; I found no photo or video of a damaged array being swapped. I did not find a breaker or plug video; a CC BY-SA photo of a real circuit breaker exists on Commons but I did not use it. The deck went from 14 to 16 slides, so the slide numbers in The period changed.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
+- Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): a new Ranger-only drawing (panel with the black damage tape, breaker, plug and socket) was added to the lesson page; the Scout panel and frame drawing is unchanged. Shapes and sizes are my guesses.
 -->
 
 In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop for a spacecraft's solar panel. A damaged panel comes out and a new one goes in. For Scout that is two jobs. For Ranger the power must be switched off first and on again afterward, so it is seven jobs that go in a set order.
@@ -39,6 +40,11 @@ In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop
 <figure>
   <img src="{{ '/assets/img/rov2027/prop-solar-panel.svg' | relative_url }}" alt="A solar panel with a 2 inch pipe and a U-bolt on top, and a frame of two parallel pipes it fits between" style="max-width: 100%; height: auto;">
   <figcaption>The panel and its frame. Our drawing from the manual's description; shapes and sizes are guesses.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-solar-ranger.svg' | relative_url }}" alt="The Ranger solar panel pit stop props: a panel with a strip of black tape, a U-bolt and a frame; a breaker with a handle and blue light; a power plug in a socket with a green light" style="max-width: 100%; height: auto;">
+  <figcaption>The Ranger props: the panel with its damage tape, the breaker and the power plug. Our drawing from the manual's words; shapes and sizes are guesses.</figcaption>
 </figure>
 
 <figure>

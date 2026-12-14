@@ -24,6 +24,7 @@ extra_links:
 - Photo: NASA Johnson Space Center, public domain (Wikimedia Commons; licence read today). One YouTube video (VideoFromSpace, 'Robotic arm catch! Space station astronauts pick up a Cygnus spacecraft'). I did not watch it; I only checked that it embeds, and the slide bullets come from its title. Please watch it before class. I did not find a good video about AprilTags.
 - The drawings (Scout props, Ranger props, camera view) are ours, from the manual's words, not to scale.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
+- Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the Ranger payload is a bucket with a flat corrugated piece, a U-bolt, and a pipe with a tag on its end; the bay is shown as a cutaway with the camera at least 15 cm down the pipe. Shapes and sizes are my guesses.
 -->
 
 In space, the supply ship does not dock itself. A robot arm catches it and brings it in. Task 2.3 for Scout and 2.4 for Ranger is the pool version: carry a cargo payload to a docking bay and put it in. Ranger gets a camera in the bay, because the payload hides the vehicle's own view, and can earn double for letting the program do it.

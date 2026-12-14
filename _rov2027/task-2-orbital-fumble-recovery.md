@@ -22,6 +22,7 @@ extra_links:
 - Photo: NASA, STS-126, public domain (Wikimedia Commons; licence read from Commons today). The two YouTube videos are Associated Press clips about a tool bag lost on a spacewalk. I did not watch them, only checked that they embed, and I wrote the slide bullets from their titles and from news reports. The news said the bag was lost on a spacewalk of the same mission as the photo (November 2008); I did not check that against NASA, and a second loss in 2023 is also in the news. Please watch both before class.
 - The drawings are ours, not to scale.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
+- Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the tool frame is shown tilted and sinking, and the square has a pipe tee at each corner. Shapes and sizes are my guesses.
 -->
 
 A tool floats away on a spacewalk and nobody gets it back. The 2027 task takes that fear and puts it in the pool. The vehicle waits on the bottom, a teammate throws a tool into the water, and the vehicle rises to catch it before it lands. A catch in the water is worth 15 points, a catch on the bottom 5.
