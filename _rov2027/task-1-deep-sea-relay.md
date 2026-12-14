@@ -21,7 +21,7 @@ extra_links:
 - Not from the manual and made up: the 30 cm spacing between legs, and the 16 threads to the inch for a 3/8 inch bolt (a standard coarse thread, but the manual gives only the bolt size). The sheet says so on its face.
 - Pressure: about 10 kPa for each meter of water is a standard figure, not from the manual.
 - Photos: the ROV Jason at a primary node (OOI, public domain, Wikimedia Commons). Two YouTube videos (OOI Regional Cabled Array; ROPOS connector work). I did not watch them, only checked they embed. Please watch before class.
-- The prop drawings, the layout and the bubble level are ours, from the manual's words, not to scale and not MATE's figures. The Scout sensor and connector were redrawn 2026-12-14 after MATE's 2026 Scout prop instructions for the similar eDNA sensor (a 2 inch body with four small caps, four 10 cm feet, a rope, a holder built from a short 1 inch pipe, a coupling and a reducer bushing, and a T-shaped 1/2 inch connector on 2 m of cable). The 2027 manual does not say the sensor is built that way; that is my guess. The 2026 instructions are in the attic and are CC BY-NC-ND, so I looked at them and drew my own.
+- The Ranger props were redrawn 2026-12-14 from the 2027 Ranger manual's text (the crate's two 1 1/2 inch sensor-port pipes, the connector's two 1/2 inch pipes, the generator cover's handle and rope, the tee atop each leg); the shapes are my guesses. The prop drawings, the layout and the bubble level are ours, from the manual's words, not to scale and not MATE's figures. The Scout sensor and connector were redrawn 2026-12-14 after MATE's 2026 Scout prop instructions for the similar eDNA sensor (a 2 inch body with four small caps, four 10 cm feet, a rope, a holder built from a short 1 inch pipe, a coupling and a reducer bushing, and a T-shaped 1/2 inch connector on 2 m of cable). The 2027 manual does not say the sensor is built that way; that is my guess. The 2026 instructions are in the attic and are CC BY-NC-ND, so I looked at them and drew my own.
 - Standards are not on this page and none were checked.
 - Nothing here has been tried with students, and no step was run.
 -->
@@ -44,7 +44,7 @@ A seafloor observatory needs power and a way to send data home. A node on the bo
 </figure>
 
 <figure>
-  <img src="{{ '/assets/img/rov2027/prop-deep-sea-ranger.svg' | relative_url }}" alt="Drawing of the Ranger props: a milk crate node, a generator with a cover, and a sensor platform on three legs" style="max-width: 100%; height: auto;">
+  <img src="{{ '/assets/img/rov2027/prop-deep-sea-ranger.svg' | relative_url }}" alt="Drawing of the Ranger props: a milk crate node with a handle, a generator with a covered port, a sensor on three legs with a bubble level standing on a mesh platform, and a connector with two pipes on a rope" style="max-width: 100%; height: auto;">
   <figcaption>The Ranger props. Our drawing from the manual's words, not to scale.</figcaption>
 </figure>
 
