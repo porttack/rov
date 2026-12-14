@@ -1,12 +1,12 @@
 ---
-title: "Task 3 Summary: MATE Floats! Slides"
-permalink: /rov2027/task3-summary-slides/
+title: "Task 3 Summary: MATE Floats!, Ranger: Slides"
+permalink: /rov2027/task3-summary-ranger-slides/
 ---
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Task 3 Summary: MATE Floats!: Slides</title>
+<title>Task 3 Summary: MATE Floats!, Ranger: Slides</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 <style>
@@ -367,6 +367,7 @@ permalink: /rov2027/task3-summary-slides/
   .points-table .none { color: #8a929c; }
   .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
   .outline-tag { font-size: 13px; font-weight: 700; margin-left: 12px; padding: 2px 8px; border: 1.5px solid #1b1f23; border-radius: 4px; vertical-align: middle; }
+  sup.ssup { font-size: 0.6em; font-weight: 700; color: #fff; background: #2a7ae2; border-radius: 4px; padding: 0.05em 0.4em; margin-left: 0.5em; vertical-align: 0.5em; }
 </style>
 </head>
 <body>
@@ -378,214 +379,168 @@ permalink: /rov2027/task3-summary-slides/
 
 <script type="text/babel" data-type="module">
 {% raw %}
-const DECK_TITLE = "Task 3 Summary: MATE Floats!";
+const DECK_TITLE = "Task 3 Summary: MATE Floats!, Ranger";
 const LESSON_HREF = "/rov2027/task-3-summary-where-the-points-are/";
 const SLIDES = [
- {
-  "kind": "title",
-  "kicker": "MATE Floats! 2027, Task 3",
-  "title": "Task 3: every step, and what it is worth",
-  "subtitle": "The Vertical Game: MATE Floats! 2027",
-  "image": "/assets/img/rov2027/argo-float-deploy.jpg",
-  "alt": "An Argo profiling float underwater with a diver beside it",
-  "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons. An Argo profiling float during a deployment dive.",
-  "notes": "About 40 minutes. The summary of Task 3, the float. Scout is worth 50 points and Ranger 70. Teach the slides for your class. Points are from the 2027 manuals; check them before the event."
- },
- {
-  "kind": "bullets",
-  "kicker": "How to read the points",
-  "title": "Scout: 50. Ranger: 70.",
-  "bullets": [
-   "Both classes: design and build a float (Game Plan)",
-   "Both: two vertical profiles, graphed",
-   "Ranger adds checking in, holding 2.0 m and light",
-   "Ranger can lose 5 points each profile"
-  ],
-  "notes": "Scout: Game Plan 5, two profiles at 15 each if autonomous or 10 each if manual, temperature data 10 and the graph 5, for 50 (2027 SCOUT Manual, Task 3, pp. 26 to 27). Ranger: Game Plan 5, Mic'd Up 5, up to two profiles each worth the profile, sending the data, holding 2.0 m and the readings, and Review the Play, for 70 (2027 RANGER Manual, Task 3, p. 46)."
- },
- {
-  "kind": "points",
-  "kicker": "Scout: Task 3",
-  "title": "Scout, Task 3 (50 points)",
-  "heads": [
-   "Step",
-   "Points",
-   "How you earn it, or lose it"
-  ],
-  "rows": [
-   {
-    "item": "Game Plan: design and build a vertical profiling float",
-    "scout": "5",
-    "ranger": "Design document and float at the station"
-   },
-   {
-    "item": "Execute: complete the first vertical profile",
-    "scout": "15 or 10",
-    "ranger": "15 autonomous, 10 manual"
-   },
-   {
-    "item": "Execute: complete the second vertical profile",
-    "scout": "15 or 10",
-    "ranger": "15 autonomous, 10 manual"
-   },
-   {
-    "item": "Check the Playing Conditions: record the nine temperatures",
-    "scout": "10 or 5",
-    "ranger": "10 for all nine, 5 for two to eight"
-   },
-   {
-    "item": "Review the Play: graph temperature versus depth",
-    "scout": "5",
-    "ranger": "On a computer or on paper"
-   },
-   {
-    "item": "Fallback: graph MATE's data instead",
-    "scout": "5",
-    "ranger": "If there is no float, no temperature sensor, or no data. You give up the points for your own graph"
-   }
-  ],
-  "source": "Points are from the 2027 manuals. Check them, and the regional rules, before the event.",
-  "notes": "Game Plan 5, Execute 15 or 10 each, Check the Playing Conditions 10 or 5, Review the Play 5 (2027 SCOUT Manual, Task 3, pp. 26 to 31). How the float moves (a buoyancy engine or something else) does not change the points; autonomous or manual does.",
-  "widths": [
-   38,
-   14,
-   48
-  ]
- },
- {
-  "kind": "points",
-  "kicker": "Ranger: each vertical profile",
-  "title": "Ranger, each of two profiles",
-  "heads": [
-   "Step",
-   "Points",
-   "How you earn it, or lose it"
-  ],
-  "rows": [
-   {
-    "item": "Execute: complete the vertical profile",
-    "scout": "10 or 5",
-    "ranger": "10 with a buoyancy engine, 5 with another mechanism"
-   },
-   {
-    "item": "Execute: send the profile data",
-    "scout": "5",
-    "ranger": "At least ten data packets shown on a screen"
-   },
-   {
-    "item": "Execute: hold 2.0 m for 30 seconds",
-    "scout": "5",
-    "ranger": "Top of the float within 0.33 m, seven packets in a row"
-   },
-   {
-    "item": "Execute: temperature and light at each depth",
-    "scout": "5",
-    "ranger": "Nine packets, every 0.5 m from 4.0 m up, temperature within 2.0 C"
-   },
-   {
-    "item": "Float touches the bottom",
-    "scout": "minus 5",
-    "ranger": "One penalty per profile, however many times it touches"
-   }
-  ],
-  "source": "Points are from the 2027 manuals. Check them, and the regional rules, before the event. Worth up to 25 points per profile, minus any penalty.",
-  "notes": "Per profile: the profile 10 or 5, sending the data 5, holding 2.0 m for 30 seconds 5 and the readings 5, with a 5 point penalty if the float touches the bottom, once per profile (2027 RANGER Manual, Task 3, pp. 46 to 53).",
-  "widths": [
-   38,
-   14,
-   48
-  ]
- },
- {
-  "kind": "points",
-  "kicker": "Ranger: the rest of Task 3",
-  "title": "Ranger, before and after the profiles",
-  "heads": [
-   "Step",
-   "Points",
-   "How you earn it, or lose it"
-  ],
-  "rows": [
-   {
-    "item": "Game Plan: design and build a float",
-    "scout": "5",
-    "ranger": "Float design document (DOC-004), float at the station"
-   },
-   {
-    "item": "Mic'd Up: the float talks to the station before diving",
-    "scout": "5",
-    "ranger": "A defined data packet before the first profile"
-   },
-   {
-    "item": "Review the Play: graph temperature against depth",
-    "scout": "5",
-    "ranger": "One profile, made on a computer"
-   },
-   {
-    "item": "Review the Play: graph light against depth",
-    "scout": "5",
-    "ranger": "From data that covers every required depth"
-   },
-   {
-    "item": "Fallback: graph MATE's data instead",
-    "scout": "10",
-    "ranger": "5 for each graph. You give up the points for sending, readings and your own graphs"
-   }
-  ],
-  "source": "Points are from the 2027 manuals. Check them, and the regional rules, before the event. Task 3 is 70 points.",
-  "notes": "Game Plan 5, Mic'd Up 5, the two graphs 5 each, and the fallback if the float fails (2027 RANGER Manual, Task 3, pp. 46 to 53). Checking in must happen before the first descent.",
-  "widths": [
-   38,
-   14,
-   48
-  ]
- },
- {
-  "kind": "bullets",
-  "kicker": "Ways to lose points",
-  "title": "Task 3: what costs you",
-  "bullets": [
-   "Ranger: touch the bottom, lose 5 on that profile, once per profile",
-   "Ranger: dive before checking in, no Mic'd Up points",
-   "Scout: fewer than all nine temperatures gives 5, not 10",
-   "If the float fails you give up your own data points and graph MATE's instead"
-  ],
-  "notes": "The bottom penalty is 5 points per vertical profile, however many times the float touches (2027 RANGER Manual, Task 3, pp. 49 and 51). The check-in must come after deployment and before the first profile (2027 RANGER Manual, Task 3, p. 49). Scout's nine temperatures are 10 points; two to eight are 5 (2027 SCOUT Manual, Task 3, pp. 29 to 30). The fallback graphs MATE's data for 5 points each and gives up the points for the float's own data (2027 RANGER Manual, Task 3, pp. 52 to 53; 2027 SCOUT Manual, Task 3, p. 31)."
- },
- {
-  "kind": "bullets",
-  "kicker": "Ways to gain points",
-  "title": "Task 3: second chances and tiers",
-  "bullets": [
-   "A buoyancy engine earns 10 for a profile, anything else 5 (Ranger)",
-   "Autonomous earns 15, manual 10 (Scout)",
-   "A float that fails to report can keep trying: extra profiles can make up missed points (Ranger)",
-   "Show the judge the data for any extra profile yourself"
-  ],
-  "notes": "If a Ranger float fails to communicate, it can complete more vertical profiles until it succeeds; if a later profile shows what an earlier one missed, the judge replaces the lower score with the higher, but the company must tell the judge and show the data (2027 RANGER Manual, Task 3, pp. 51 to 52). A buoyancy engine moves fluid from inside the float to outside, changing its volume and density."
- },
- {
-  "kind": "bullets",
-  "pause": 10,
-  "kicker": "Team talk",
-  "title": "Plan your float",
-  "bullets": [
-   "Which points are in reach for our float this year?",
-   "Autonomous or manual (Scout)? Buoyancy engine or not (Ranger)?",
-   "What is the first thing to test in the pool?"
-  ],
-  "notes": "Teams of two or three. The aim is to connect the design choices to points, as in the manual's own tiers. Take a few plans."
- },
- {
-  "kind": "bullets",
-  "kicker": "Exit ticket",
-  "title": "One sentence",
-  "bullets": [
-   "Name one Task 3 step and what it is worth",
-   "What would you do to avoid a 5 point penalty?"
-  ],
-  "notes": "Collect the answers or read a few aloud."
- }
+  {
+    "kind": "title",
+    "kicker": "MATE Floats! 2027, Task 3",
+    "title": "Task 3: every step, and what it is worth",
+    "subtitle": "The Vertical Game: MATE Floats! 2027",
+    "image": "/assets/img/rov2027/argo-float-deploy.jpg",
+    "alt": "An Argo profiling float underwater with a diver beside it",
+    "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons. An Argo profiling float during a deployment dive.",
+    "notes": "About 40 minutes. The summary of Task 3, the float, for Ranger. Ranger is worth 70 points. A small S marks a step Scout also has. The points can differ. Points are from the 2027 RANGER Manual; check them before the event."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "How to read the points",
+    "title": "Ranger: 70 points",
+    "bullets": [
+      "Design and build a float (Game Plan)",
+      "Two vertical profiles, graphed",
+      "Checking in, holding 2.0 m, and light readings",
+      "You can lose 5 points each profile",
+      "A small S marks a step Scout also has. The points can differ"
+    ],
+    "notes": "Game Plan 5, Mic'd Up 5, up to two profiles each worth the profile, sending the data, holding 2.0 m and the readings, and Review the Play, for 70 (2027 RANGER Manual, Task 3, p. 46). A small S on a step means Scout also has that step. The points can differ between the classes."
+  },
+  {
+    "kind": "points",
+    "kicker": "Ranger: each vertical profile",
+    "title": "Ranger, each of two profiles",
+    "heads": [
+      "Step",
+      "Points",
+      "How you earn it, or lose it"
+    ],
+    "rows": [
+      {
+        "item": "Execute: complete the vertical profile",
+        "scout": "10 or 5",
+        "ranger": "10 with a buoyancy engine, 5 with another mechanism",
+        "also": true
+      },
+      {
+        "item": "Execute: send the profile data",
+        "scout": "5",
+        "ranger": "At least ten data packets shown on a screen"
+      },
+      {
+        "item": "Execute: hold 2.0 m for 30 seconds",
+        "scout": "5",
+        "ranger": "Top of the float within 0.33 m, seven packets in a row"
+      },
+      {
+        "item": "Execute: temperature and light at each depth",
+        "scout": "5",
+        "ranger": "Nine packets, every 0.5 m from 4.0 m up, temperature within 2.0 C"
+      },
+      {
+        "item": "Float touches the bottom",
+        "scout": "minus 5",
+        "ranger": "One penalty per profile, however many times it touches"
+      }
+    ],
+    "source": "Points are from the 2027 RANGER Manual. Check them, and the regional rules, before the event. Worth up to 25 points per profile, minus any penalty. S: Scout also has this step. The points can differ.",
+    "notes": "Per profile: the profile 10 or 5, sending the data 5, holding 2.0 m for 30 seconds 5 and the readings 5, with a 5 point penalty if the float touches the bottom, once per profile (2027 RANGER Manual, Task 3, pp. 46 to 53).",
+    "widths": [
+      38,
+      14,
+      48
+    ]
+  },
+  {
+    "kind": "points",
+    "kicker": "Ranger: the rest of Task 3",
+    "title": "Ranger, before and after the profiles",
+    "heads": [
+      "Step",
+      "Points",
+      "How you earn it, or lose it"
+    ],
+    "rows": [
+      {
+        "item": "Game Plan: design and build a float",
+        "scout": "5",
+        "ranger": "Float design document (DOC-004), float at the station",
+        "also": true
+      },
+      {
+        "item": "Mic'd Up: the float talks to the station before diving",
+        "scout": "5",
+        "ranger": "A defined data packet before the first profile"
+      },
+      {
+        "item": "Review the Play: graph temperature against depth",
+        "scout": "5",
+        "ranger": "One profile, made on a computer",
+        "also": true
+      },
+      {
+        "item": "Review the Play: graph light against depth",
+        "scout": "5",
+        "ranger": "From data that covers every required depth"
+      },
+      {
+        "item": "Fallback: graph MATE's data instead",
+        "scout": "10",
+        "ranger": "5 for each graph. You give up the points for sending, readings and your own graphs",
+        "also": true
+      }
+    ],
+    "source": "Points are from the 2027 RANGER Manual. Check them, and the regional rules, before the event. Task 3 is 70 points. S: Scout also has this step. The points can differ.",
+    "notes": "Game Plan 5, Mic'd Up 5, the two graphs 5 each, and the fallback if the float fails (2027 RANGER Manual, Task 3, pp. 46 to 53). Checking in must happen before the first descent.",
+    "widths": [
+      38,
+      14,
+      48
+    ]
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Ways to lose points",
+    "title": "Task 3: what costs you",
+    "bullets": [
+      "Touch the bottom, lose 5 on that profile, once per profile",
+      "Dive before checking in, no Mic'd Up points",
+      "If the float fails you give up your own data points and graph MATE's instead"
+    ],
+    "notes": "The bottom penalty is 5 points per vertical profile, however many times the float touches (2027 RANGER Manual, Task 3, pp. 49 and 51). The check-in must come after deployment and before the first profile (2027 RANGER Manual, Task 3, p. 49). The fallback graphs MATE's data for 5 points each and gives up the points for the float's own data (2027 RANGER Manual, Task 3, pp. 52 to 53)."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Ways to gain points",
+    "title": "Task 3: second chances and tiers",
+    "bullets": [
+      "A buoyancy engine earns 10 for a profile, anything else 5",
+      "A float that fails to report can keep trying: extra profiles can make up missed points",
+      "Show the judge the data for any extra profile yourself"
+    ],
+    "notes": "If a Ranger float fails to communicate, it can complete more vertical profiles until it succeeds; if a later profile shows what an earlier one missed, the judge replaces the lower score with the higher, but the company must tell the judge and show the data (2027 RANGER Manual, Task 3, pp. 51 to 52). A buoyancy engine moves fluid from inside the float to outside, changing its volume and density."
+  },
+  {
+    "kind": "bullets",
+    "pause": 10,
+    "kicker": "Team talk",
+    "title": "Plan your float",
+    "bullets": [
+      "Which points are in reach for our float this year?",
+      "Buoyancy engine or not?",
+      "What is the first thing to test in the pool?"
+    ],
+    "notes": "Teams of two or three. The aim is to connect the design choices to points, as in the manual's own tiers. Take a few plans."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "Name one Task 3 step and what it is worth",
+      "What would you do to avoid a 5 point penalty?"
+    ],
+    "notes": "Collect the answers or read a few aloud."
+  }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
 
@@ -645,7 +600,7 @@ function PointsTable({ slide }) {
         <tbody>
           {slide.rows.map((r, i) => (
             <tr key={i} className={r.group ? "group" : ""}>
-              <td>{r.item}</td>
+              <td>{r.item}{r.also && <sup className="ssup" title="Scout teams also have this step">S</sup>}</td>
               <td className={r.scout === "none" ? "none" : ""}>{r.scout}</td>
               <td className={r.ranger === "none" ? "none" : ""}>{r.ranger}</td>
             </tr>
@@ -908,7 +863,7 @@ function App() {
         </div>
         <div className="outline">
           <h1>{DECK_TITLE}</h1>
-          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen. Slides with a small Ranger note go a little further; Scout students can do them too.</p>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
           {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
         </div>
       </div>

@@ -22,6 +22,7 @@ layout: default
   <p class="lesson-companions">
     {% if page.organizer or page.organizer_link %}<a class="lesson-companion-link" href="{{ page.organizer | default: page.organizer_link | relative_url }}">{{ page.organizer_label | default: "Notes page" }}</a>{% endif %}
     {% if page.slides or page.slides_link %}<a class="lesson-companion-link" href="{{ page.slides | default: page.slides_link | relative_url }}">{{ page.slides_label | default: "Slides" }}</a>{% endif %}
+    {% if page.slides_ranger %}<a class="lesson-companion-link" href="{{ page.slides_ranger | relative_url }}">{{ page.slides_ranger_label | default: "Ranger slides" }}</a>{% endif %}
     {% for l in page.extra_links %}<a class="lesson-companion-link" href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}
   </p>
   {% endif %}

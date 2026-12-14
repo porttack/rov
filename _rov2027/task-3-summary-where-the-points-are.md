@@ -3,8 +3,10 @@ title: "Task 3 Summary: Where the Points Are"
 order: 4
 task: 3
 classes: [scout, ranger]
-slides: /rov2027/task3-summary-slides/
-slides_label: "Slides"
+slides: /rov2027/task3-summary-scout-slides/
+slides_label: "Scout slides"
+slides_ranger: /rov2027/task3-summary-ranger-slides/
+slides_ranger_label: "Ranger slides"
 subtitle: "One period: every step of Task 3 by its name, with its points, for Scout and for Ranger, and the ways to lose or gain them."
 source: original
 ---
@@ -12,7 +14,7 @@ source: original
 <!-- DRAFT NOTES (delete before publishing)
 - Written 2026-12-13 from the 2027 SCOUT and RANGER manuals and the task data in ranger2027-src. Every point value and page number is from the manuals' printed pages (not PDF indexes), but I did not run tools/check_content.py on this page and the slides' wording is mine.
 - Points can change: the manual says rubrics are posted by March 1, 2027, and regionals may differ. The slides say so.
-- Scout and Ranger are on separate slides. Nothing here is marked R, because each class has its own slides.
+- Scout and Ranger have separate slide decks (split from one shared deck on 2026-12-13). In the Ranger decks a small S marks a step that Scout also has. I matched steps by their names in the two manuals' lists; I have not checked each match against the manuals' wording, and the points can differ between the classes.
 - Not run with students.
 - Scout Task 3 is 50 points; Ranger is 70. The Ranger profile points are per profile, so the table shows one profile and says it happens twice.
 - Scout page numbers for the temperature and fallback items are pp. 29 to 31 in the manual.
@@ -31,20 +33,20 @@ Students can:
 
 ## Materials
 
-- [Slides]({{ '/rov2027/task3-summary-slides/' | relative_url }}). Add `?outline=1` for the speaker notes.
+- [Scout slides]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}) and [Ranger slides]({{ '/rov2027/task3-summary-ranger-slides/' | relative_url }}). Teach the deck for your class. Add `?outline=1` for the speaker notes. In the Ranger deck a small S marks a step Scout also has.
 - Pencils. Nothing else.
 
 ## The period
 
-**Launch (5 min).** Slides 1 and 2.
+**Launch (5 min).** Slides 1 and 2, in either deck.
 
-**Your class's steps (15 min).** Slide 3 for Scout; slides 4 and 5 for Ranger.
+**Your class's steps (15 min).** Scout deck: slide 3. Ranger deck: slides 3 and 4.
 
-**Lose and gain (8 min).** Slides 6 and 7.
+**Lose and gain (8 min).** Scout deck: slides 4 and 5. Ranger deck: slides 5 and 6.
 
-**Plan (10 min).** Slide 8.
+**Plan (10 min).** Scout deck: slide 6. Ranger deck: slide 7.
 
-**Exit ticket (2 min).** Slide 9.
+**Exit ticket (2 min).** Scout deck: slide 7. Ranger deck: slide 8.
 
 ## Task 3 by step
 

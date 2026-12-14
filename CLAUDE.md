@@ -134,6 +134,7 @@ and mains-adjacent power near teenagers is the real risk, not a syntax error.
 - No em or en dashes in original student-facing prose (not in code, not in
   adapted text, which keeps its source's own dashes).
 - Plain, direct, second person, short paragraphs. Why before how.
+- **Scout and Ranger get separate decks.** The three task summaries are split (`taskN-summary-scout-slides` and `taskN-summary-ranger-slides`), and a Ranger deck marks a step Scout also has with a blue **S** badge (the match is by step name, and the points can differ). R means Ranger only, S means Scout only on the lessons list; do not use R for "has a Ranger extra".
 - Slide decks support the arrow keys, space and **a left or right swipe** on a touch screen. The down arrow (the "More" slides) is for rare extras: use it sparingly, and not at all in a deck a class will run start to finish. Do not hide something a student needs behind it. Keep these behaviours when copying a deck.
 - Slides are one self-contained page: big type, few words, speaker notes
   hidden by default and in the `?outline=1` print view. Printables are US
