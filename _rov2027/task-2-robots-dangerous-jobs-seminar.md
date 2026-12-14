@@ -6,10 +6,13 @@ order: 7
 task: 2
 classes: [scout]
 subtitle: "One class period: when should a robot go instead of a person? A reading on robots outside the space station, three corners and a fishbowl."
+slides: /rov2027/seminar-slides/
+slides_label: "Slides"
 source: original
 ---
 
 <!-- DRAFT NOTES (delete before publishing)
+- Added 2026-12-14: a slide deck for projecting during the seminar (16 slides, no PAUSE bars). It carries the questions from the Facilitator section one at a time, the three corners, the photos and the video; facilitator cues stay in the speaker notes, not on the slides. The warm-up, the corners and the questions are yours from this page; the slide wording is mine. The video is the same one as on this page, not watched. No organizer: a seminar is a discussion and the handout already has the observer sheet and the exit ticket.
 - Moved here from the porttack.com draft post of the same name (2026-12-11). The Socratic Seminar Kit and the handout are still on porttack.com, so those links are absolute. They move when the kit does.
 - The reading is a paraphrase of the 2027 SCOUT Manual, Task 2, printed pp. 13 to 15 (not the PDF index, which is one higher). I did not check whether the 2027 RANGER Manual has the same section. The August 2026 antenna replacement is the manual's claim; it is not checked against NASA.
 - The reveal is a placeholder. Your opinion goes there.
@@ -59,6 +62,7 @@ The format lives in the [Socratic Seminar Kit](https://porttack.com/socratic-sem
 
 Specific to this seminar:
 
+- **Slides:** [sixteen slides]({{ '/rov2027/seminar-slides/' | relative_url }}) to project: the warm-up, the three corners, the questions one at a time, and the exit ticket. Add `?outline=1` for the notes.
 - **Handout:** [print the two-sided handout with this seminar's questions and three choices filled in](https://porttack.com/socratic-seminar-handout/?topic=Robots%20and%20Dangerous%20Jobs&a=A%20robot%2C%20always&b=A%20robot%20first%2C%20then%20a%20person&c=A%20trained%20person&entry=Name%20one%20job%20you%20would%20happily%20hand%20to%20a%20robot%20and%20one%20you%20would%20not.%20What%20makes%20the%20difference%3F&exit=Write%20one%20rule%20for%20when%20a%20person%20should%20go%20instead%20of%20a%20robot.&lite=1). The front is the entry ticket; the back is the observer organizer and the exit ticket.
 - **Reading and questions:** below. Students can also read the original, 2027 SCOUT Manual, pp. 13 to 15.
 
