@@ -19,6 +19,8 @@ software, and ocean science.
 {% assign cards = all | where_exp: "l", "l.unit != nil" %}
 {% assign units = cards | group_by: "unit" | sort: "name" %}
 
+How the SLV class runs (the rhythm, the sprint calendar, deliverables, the signoff sheet) is on [slvrov.porttack.com](https://slvrov.porttack.com/studio/).
+
 ### Start here
 
 <ul class="lesson-list">

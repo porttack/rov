@@ -25,7 +25,7 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 | [ROV Scout Journey](/rovmate/) | here | Eleven four-hour sessions for a first team, built on SeaMATE's AngelFish ROV kit | Sessions 1 to 4 drafted, 5 to 11 outlines, plus 23 MATE deck mirrors | Mirror and drafted, unproofread. |
 | [ROV 2027](/rov2027/) | here | Lessons for this year's tasks, with slides and printable sheets, and the Hurricane tools | 14 lessons, 13 slide pages, 8 worksheets, 1 organizer | Drafted; check before teaching. |
 | [ROV Pool simulator](https://rovsim.porttack.com/) | rovsim | A browser ROV simulator with missions for Scout and Ranger tasks, handouts, and ROS 2 setup | Built, runs in the browser | Landing page is a draft you have not reviewed. |
-| [SLV ROV](https://slvrov.porttack.com/) | slvrov | The program's calendar, newsletter, year view and middle school page | Built | Live. |
+| [SLV ROV](https://slvrov.porttack.com/) | slvrov | The program's calendar, newsletter, year view and middle school page, and how the class runs: [the studio pages](https://slvrov.porttack.com/studio/) and the [sprint calendar](https://slvrov.porttack.com/sprints/) | Built | Live. |
 | [ROV Robotics](/rovrobotics/) | here | The "run the class as an engineering company" program: sprints, lesson cards, studio pages | 40 cards plus 13 studio pages | You said it went unused. Two cards Ready, 38 Draft. Unit 4 (software) is flagged for a rewrite from scratch. |
 | [CS50 Profiling Float](https://learn.porttack.com/cs50-psets/float-profile/) | learn | A programming problem set based on the 2027 float task, with a real Argo data explorer | Two problem sets, a 17 slide deck | Built and published. The most finished ROV-adjacent thing here. |
 | [Pico projects](https://learn.porttack.com/pico/) | learn | MicroPython on a Raspberry Pi Pico, with the hardware project sequence | 12 chapters, 15 numbered projects, organizers, slides | Adapted book plus your own project pages. Foundation for sensors and servos. |
@@ -46,11 +46,11 @@ What the task is, how it is scored, and why it matters.
 
 ## 2. Run the team like a company
 
-Roles, rhythm, deliverables and how work gets signed off. This is the part of ROV Robotics (on learn) that is about *how the class runs*, not about physics or code.
+Roles, rhythm, deliverables and how work gets signed off. These pages are about *how the SLV class runs*, not about physics or code, so they now live on [slvrov.porttack.com](https://slvrov.porttack.com/studio/).
 
-- [Why This Class Runs This Way](/rovrobotics/why-this-class-runs-this-way/) (about 1,700 words), [How the Studio Works](/rovrobotics/how-the-studio-works/), [The Class and the Team](/rovrobotics/the-class-and-the-team/), [Independent Contractors](/rovrobotics/independent-contractors/).
-- Rhythm: [Daily Rhythm](/rovrobotics/daily-rhythm/), [Sprint Rhythm](/rovrobotics/sprint-rhythm/) (about 1,800 words), [Sprint Calendar 2026-27](https://slvrov.porttack.com/sprints/).
-- Deliverables: [Per-Sprint Deliverables](/rovrobotics/per-sprint-deliverables/), [Three-Week Status Report](/rovrobotics/sprint-status-report/), [Signoff Sheet](/rovrobotics/signoff-sheet/), [What Is a Lesson Card?](/rovrobotics/what-is-a-lesson-card/).
+- [Why This Class Runs This Way](https://slvrov.porttack.com/studio/why-this-class-runs-this-way/) (about 1,700 words), [How the Studio Works](https://slvrov.porttack.com/studio/how-the-studio-works/), [The Class and the Team](https://slvrov.porttack.com/studio/the-class-and-the-team/), [Independent Contractors](https://slvrov.porttack.com/studio/independent-contractors/).
+- Rhythm: [Daily Rhythm](https://slvrov.porttack.com/studio/daily-rhythm/), [Sprint Rhythm](https://slvrov.porttack.com/studio/sprint-rhythm/) (about 1,800 words), [Sprint Calendar 2026-27](https://slvrov.porttack.com/sprints/).
+- Deliverables: [Per-Sprint Deliverables](https://slvrov.porttack.com/studio/per-sprint-deliverables/), [Three-Week Status Report](https://slvrov.porttack.com/studio/sprint-status-report/), [Signoff Sheet](https://slvrov.porttack.com/studio/signoff-sheet/), [What Is a Lesson Card?](/rovrobotics/what-is-a-lesson-card/).
 - Method cards, Unit 0: [0.1 Socratic Seminar](/rovrobotics/card-0-1-how-a-socratic-seminar-works/), [0.2 Design Decision Record](/rovrobotics/card-0-2-writing-a-design-decision-record/) (**Ready**), [0.3 Sprint Planning](/rovrobotics/card-0-3-sprint-planning-and-estimation/), [0.5 BOMs and Purchase Requests](/rovrobotics/card-0-5-boms-and-purchase-requests/), [0.6 Running a Standup](/rovrobotics/card-0-6-running-a-standup/).
 - Process idea: [Waterfall and Agile](/rovrobotics/waterfall-and-agile/).
 - SeaMATE's version of team setup: [Team Started deck](/rovmate/decks/team-started/) and [Design Cycle deck](/rovmate/decks/design-cycle/), plus [Session 9, leadership and documentation](/rovmate/session-9-leadership-and-documentation/) (outline).

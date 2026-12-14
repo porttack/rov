@@ -11,8 +11,8 @@ pretending otherwise. It's a running list of what's missing or still rough, kept
 here so it's visible rather than living only in one teacher's head.
 
 Last swept: 2026-08-03, after splitting the rhythm page into
-[Daily Rhythm]({{ '/rovrobotics/daily-rhythm/' | relative_url }}),
-[Sprint Rhythm]({{ '/rovrobotics/sprint-rhythm/' | relative_url }}), and
+[Daily Rhythm](https://slvrov.porttack.com/studio/daily-rhythm/),
+[Sprint Rhythm](https://slvrov.porttack.com/studio/sprint-rhythm/), and
 [Sprint Calendar](https://slvrov.porttack.com/sprints/).
 
 ## Blocking, dated
@@ -53,7 +53,7 @@ human has actually taught from one and signed off on it.
 - [ ] **Card 4.2 (The Python Ladder) was removed** as a redundant summary of
       the real [Python Ladder]({{ '/rovrobotics/python-ladder/' | relative_url }})
       page, which is hidden from the pathway nav but still linked from
-      [How the Studio Works]({{ '/rovrobotics/how-the-studio-works/' | relative_url }}).
+      [How the Studio Works](https://slvrov.porttack.com/studio/how-the-studio-works/).
       Worth deciding whether that page should be un-hidden now that Unit 4's
       card list no longer has an entry pointing to it.
 - [ ] Decide whether every card needs the longer format, or whether that's
@@ -68,7 +68,7 @@ human has actually taught from one and signed off on it.
 - [ ] **Verification prompt bank needs expansion.** The 90-second oral checks
       draw on a bank of questions per card; only a subset of cards have one
       built out so far.
-- [ ] **Existing cards only describe teacher verification.** [Sprint Rhythm]({{ '/rovrobotics/sprint-rhythm/' | relative_url }})
+- [ ] **Existing cards only describe teacher verification.** [Sprint Rhythm](https://slvrov.porttack.com/studio/sprint-rhythm/)
       now splits clearing into peer-verified and teacher-verified, per card. No
       published card (e.g. Card 0.6) says which kind it is yet, and all of them
       still read as teacher-only ("Mr. B watched...").
@@ -79,7 +79,7 @@ human has actually taught from one and signed off on it.
       already promises this exists; it doesn't yet.
 - [ ] **CA CTE standards alignment table.**
 - [ ] **A way to track which cards and DDRs each student has cleared digitally.**
-      The paper mechanism is now fully specified: [About Your Lesson Card Signoff Sheet]({{ '/rovrobotics/signoff-sheet/' | relative_url }}),
+      The paper mechanism is now fully specified: [About Your Lesson Card Signoff Sheet](https://slvrov.porttack.com/studio/signoff-sheet/),
       forty rows in the student's folder, peer- or teacher-verified. Nothing
       digital exists yet, and it has to cost minutes a day, not minutes a
       student, or it won't survive the semester.
@@ -106,9 +106,9 @@ human has actually taught from one and signed off on it.
 - [ ] A full teacher read-through of the new [DDR card]({{ '/rovrobotics/card-0-2-writing-a-design-decision-record/' | relative_url }})
       and [Waterfall and Agile]({{ '/rovrobotics/waterfall-and-agile/' | relative_url }})
       page before they're used in class.
-- [ ] [Daily Rhythm]({{ '/rovrobotics/daily-rhythm/' | relative_url }}) ends with
+- [ ] [Daily Rhythm](https://slvrov.porttack.com/studio/daily-rhythm/) ends with
       "TBD - it might be 3 or 4" under The Two Habits. Draft placeholder left in
       on a live student page; resolve before Sprint 1.
-- [ ] [The Class and the Team]({{ '/rovrobotics/the-class-and-the-team/' | relative_url }})
+- [ ] [The Class and the Team](https://slvrov.porttack.com/studio/the-class-and-the-team/)
       lists the Robotics Team's meeting time as "TBD" in the comparison table.
       Needs a real time before this page goes in front of families.

@@ -29,7 +29,7 @@ it depends on an earlier one.
 ## Clearing a card
 
 Cards clear out loud, not on paper. Whoever runs your check signs your
-[signoff sheet]({{ '/rovrobotics/signoff-sheet/' | relative_url }})
+[signoff sheet](https://slvrov.porttack.com/studio/signoff-sheet/)
 for it, and any student who can run the check can sign it, your teacher does
 not have to be the one asking. A few cards are marked teacher-only, because a
 wrong answer near water or live wiring is dangerous. The card tells you when
@@ -47,4 +47,4 @@ system keeps running instead of quietly stalling out.
 
 For the full system these cards sit inside, sprints, pool days, status
 reports, DDRs, see
-[How the Studio Works]({{ '/rovrobotics/how-the-studio-works/' | relative_url }}).
+[How the Studio Works](https://slvrov.porttack.com/studio/how-the-studio-works/).

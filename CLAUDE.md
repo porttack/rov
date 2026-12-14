@@ -39,10 +39,12 @@ makes `rov2027/land.js` from Natural Earth data, and
 Navigator (`/ranger2027/`, its own section below), the inventory
 (`/resources/`) and ROV Robotics (`/rovrobotics/`, the unused studio program,
 kept as an archive; 40 lesson cards and 13 studio pages, mostly drafts). Its
-**sprint calendar went to `../slvrov`** (`/sprints/`), because it is the SLV
-class's own schedule. Other pages here that are about the SLV class rather than
-ROV in general (the daily rhythm, grading, the signoff sheet) may belong there
-too; the author has not decided. Keep `resources.md` current when something
+**sprint calendar and the pages about how the SLV class runs went to `../slvrov`**
+(`/sprints/` and `/studio/`: the class and the team, how the studio works, why the class
+runs this way, daily and sprint rhythm, deliverables, status report, signoff sheet,
+independent contractors), because they describe one class's schedule and rules. The
+lesson cards and the general pages (what a lesson card is, waterfall and agile, the
+Python ladder) stay here, and the old addresses here forward to slvrov. Keep `resources.md` current when something
 moves or a status changes.
 
 **Kept on learn, loaded from there.** The float lessons use learn's Argo data
