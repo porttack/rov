@@ -1,0 +1,117 @@
+---
+title: "Technical Difficulties"
+permalink: /rov2027/technical-difficulties-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Technical Difficulties</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.6em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+<div class="tools"><p>Page 1 is the points. Page 2 is the watchdog, buoyancy and a plan. The answer key is on the lesson page.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Technical Difficulties <small>Points</small></h1>
+  <div class="rule">The team cuts the vehicle's communications (not its power) while it waits on the bottom in the blue square. The vehicle must surface with nobody touching the controls. The points depend on how it does that. Add 5 for the protocol document and 5 for the signal if both are done.</div>
+  <h2>Part 1. Score the runs</h2>
+  <table class="tbl"><tr><th>Step</th><th>Points</th></tr><tr><td style="text-align:left">Protocol document</td><td>5</td></tr><tr><td style="text-align:left">Surface: fully autonomous</td><td>20</td></tr><tr><td style="text-align:left">Surface: initiate a program first</td><td>10</td></tr><tr><td style="text-align:left">Surface: buoyancy</td><td>5</td></tr><tr><td style="text-align:left">Signal to the station after surfacing</td><td>5</td></tr></table>
+  <div class="qs"><ol>
+    <li>Run A: document done. The vehicle notices the loss itself and thrusts up. It signals with lights that turn on after it surfaces. Score: <span class="blank w"></span></li>
+    <li>Run B: document done. The team starts a program, then cuts communications. The program waits and thrusts up. Signal done. Score: <span class="blank w"></span></li>
+    <li>Run C: document done. No program at all. The vehicle floats up. Signal done. Score: <span class="blank w"></span></li>
+    <li>Run D: as Run A, but the lights were on for the whole mission and were used as the signal. Score: <span class="blank w"></span></li>
+    <li>Run E: the team starts a program, cuts communications, and the vehicle thrusts up. The team says it was fully autonomous. What did it earn for surfacing? <span class="blank w"></span></li>
+    <li>The vehicle fails to surface. What must the team do before trying again?<div class="lines"><i></i><i></i></div></li>
+    <li>What is the most this task can earn? <span class="blank w"></span></li>
+  </ol></div>
+  <h2>Part 2. The same blue square</h2>
+  <div class="qs"><ol start="8"><li>Name another task that uses the same 1 m by 1 m blue square.<div class="lines"><i></i></div></li></ol></div>
+</div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Technical Difficulties <small>The watchdog, buoyancy and a plan</small></h1>
+  <h2>Part 3. The watchdog</h2>
+  <p class="small" style="margin:0 0 4px;">These numbers are made up for practice. Your own vehicle will be different.</p>
+  <div class="work">The surface sends a message every <b>0.5</b> s. The vehicle decides communications are lost if it hears nothing for <b>2</b> s. The last message arrives at <b>10.0</b> s.</div>
+  <div class="qs"><ol start="9">
+    <li>How many messages does it miss before it decides? <span class="blank w"></span></li>
+    <li>At what time does it decide? <span class="blank w"></span> s</li>
+    <li>The wait is changed to 1 s. At what time does it decide? <span class="blank w"></span> s</li>
+    <li>With a 0.5 s wait, one message arrives a little late. What goes wrong?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Buoyancy</h2>
+  <div class="work">The vehicle has a mass of <b>8.7 kg</b> and a volume of <b>9.0 L</b>, so it pushes aside 9.0 kg of water. It rises at <b>0.1 m</b> every second. The pool is <b>3 m</b> deep. One kilogram weighs about 9.8 N.</div>
+  <div class="qs"><ol start="13">
+    <li>Net lift in kilograms: <span class="blank w"></span> kg. In newtons: <span class="blank w"></span> N</li>
+    <li>How many seconds to rise 3 m? <span class="blank w"></span> s</li>
+    <li>A program waits 15 s, then thrusts up at 0.5 m/s. How many seconds in all? <span class="blank w"></span> s Which is faster, this or buoyancy? <span class="blank w"></span></li>
+  </ol></div>
+  <h2>Part 5. Make a plan</h2>
+  <p class="small" style="margin:0 0 4px;">Say which surfacing method you would start with, how the vehicle would signal, and what you would test first.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>
