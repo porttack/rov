@@ -1,0 +1,87 @@
+---
+title: "Deep Sea Relay: Organizer"
+permalink: /rov2027/deep-sea-relay-organizer/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep Sea Relay: Organizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.2em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+
+  .obox { border: 2px solid var(--ink); border-radius: 8px; padding: 5px 9px; font-size: 9.5pt; background: #fff; }
+  .obox b.t { display: block; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+  .flow { display: flex; align-items: stretch; gap: 6px; margin: 4px 0; }
+  .flow .obox { flex: 1 1 0; }
+  .flow .arr { flex: 0 0 auto; align-self: center; font-size: 16pt; }
+  .wordbank { border: 1.5px dashed var(--rule); border-radius: 6px; padding: 3px 9px; font-size: 9pt; margin: 4px 0; }
+  .org-t { width: 100%; border-collapse: collapse; font-size: 9.5pt; margin: 4px 0; }
+  .org-t th, .org-t td { border: 1.2px solid var(--ink); padding: 3px 7px; vertical-align: top; height: 0.34in; }
+  .org-t th { background: #f6f8fa; text-align: left; }
+</style>
+</head>
+<body>
+<div class="tools"><p>Two pages, front and back. Fill it in as the slides go by. The answers are in the lesson plan.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet"><div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div><h1>Deep Sea Relay <small>Graphic organizer</small></h1><div class="rule">Fill in each box as the slides go by. Short words and numbers are fine. Scout fills in the Scout column; Ranger fills in both.</div><h2>Part 1. Three pieces</h2><div class="flow"><div class="obox"><b class="t">The node</b>the <span class="blank"></span> on the <span class="blank"></span>. It shares <span class="blank"></span> and carries <span class="blank"></span>.</div><div class="arr">&rarr;</div><div class="obox"><b class="t">The connector</b><span class="blank"></span> the sensor into the node. On a <span class="blank"></span> m rope.</div><div class="arr">&rarr;</div><div class="obox"><b class="t">The sensor</b>measures <span class="blank"></span> and <span class="blank"></span></div></div><h2>Part 2. The props</h2><table class="org-t"><tr><th style="width:1.3in"></th><th>Scout</th><th>Ranger</th></tr><tr><th>Node</th><td>square color <span class="blank"></span><br>under <span class="blank"></span> N</td><td>a <span class="blank w"></span><br>under <span class="blank"></span> N</td></tr><tr><th>Sensor</th><td><span class="blank"></span> legs<br>under <span class="blank"></span> N</td><td><span class="blank"></span> legs and a bubble level<br>under <span class="blank"></span> N</td></tr><tr><th>Connector</th><td colspan="2">sits in a holder on a rope</td></tr></table><h2>Part 3. Where the points are</h2><table class="org-t"><tr><th>Step</th><th style="width:.9in">Scout</th><th style="width:.9in">Ranger</th></tr><tr><td>Install the node</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td>Remove the generator cover</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td>Install the power connector</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td>Install the sensor</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td>Connect the sensor to the node</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td>Level the sensor</td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td><b>Total</b></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr></table><div class="qs" style="font-size:10pt;">Installed means: no longer touching the <span class="blank"></span>, and completely inside the <span class="blank"></span> of its square. It must <span class="blank"></span> there for the whole run.</div></div>
+<div class="sheet"><div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div><h1>Deep Sea Relay <small>Graphic organizer, page 2</small></h1><h2>Part 4. Pressure and depth</h2><div class="qs" style="font-size:10pt;">Every meter of water adds about <span class="blank"></span> kPa.</div><table class="tbl"><tr><th>Depth (m)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>Pressure (kPa)</th><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr></table><div class="qs" style="font-size:10pt;">The sensor reads 20 kPa above the air, so it is about <span class="blank"></span> m deep. We subtract the <span class="blank"></span> pressure.</div><h2>Part 5. Leveling (Ranger)</h2><div class="qs" style="font-size:10pt;"><ol><li>The bubble must be completely inside the <span class="blank"></span> degree circle.</li><li>Each leg has a <span class="blank"></span>. Turning the <span class="blank"></span> on top raises or lowers the leg.</li><li>Level it on the <span class="blank"></span> of the pool.</li><li>One turn of a bolt with 16 threads to the inch moves it about <span class="blank"></span> mm.</li></ol></div><h2>Part 6. My plan</h2><div class="qs" style="font-size:10pt;">My plan, in order, and why:</div><div class="lines"><i></i><i></i><i></i></div><div class="qs" style="font-size:10pt;">One sentence: what does the node do for the sensor?</div><div class="lines"><i></i><i></i></div><footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer></div>
+</body>
+</html>

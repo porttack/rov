@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period: install a space-to-ground antenna in a port and keep it there. Scout earns 10 points. Ranger earns 10 and 5 more for connecting the power and communications link. Scoring, fit and slack arithmetic, and a plan. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/sgant-organizer/ }
   - { label: "Worksheet: scores, the slot, the cable (2 pages)", url: /rov2027/sgant-worksheet/ }
 ---
 
@@ -79,6 +80,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/sgant-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/sgant-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/sgant-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -126,6 +128,12 @@ Students can:
 14. Open. Either order can be argued; accept any reason that uses the cable length, the port position or the vehicle's view.
 
 **Part 4.** Open. Check that the plan says what holds the SGANT and how it is lined up with the slot.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. Props and points: 2 gallon, 5 gallon, 2, 1, corrugated, slot, 1 1/4, 10, 10, 5, 15, ROV, below, whole run
+- Part 2. How a slot locks it: slot, through, up
+- Part 3. Fit and slack: 0.9, 30
 
 </details>
 

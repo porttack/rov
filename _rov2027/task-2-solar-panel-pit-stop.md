@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period: Scout swaps a solar panel for 20 points. Ranger does seven steps in order, switching the power off first, for 45. Order, scoring and what a bump costs, then fitting and lifting arithmetic. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/solar-panel-organizer/ }
   - { label: "Worksheet: order, scores, fitting and lifting (2 pages)", url: /rov2027/solar-panel-worksheet/ }
 ---
 
@@ -69,6 +70,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/solar-panel-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -123,6 +125,14 @@ Students can:
 11. Open. The U-bolt is built to be a handle, so it will not bend, and the sheet could crease or slip off a tool.
 
 **Part 4.** Open. Check that the order is legal (the power off before the panel comes out, the new panel in before the power goes back on) and that the tool named could really hold a U-bolt.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. Why power off first: off, shocked
+- Part 2. The panel and the frame: U-bolt, 2 inch, 10, 1/2 inch, 3.5, 10, 10, 20, ROV, both
+- Part 3. Ranger: seven steps in order: tape, 5, 90, out, 5, out, 5, deck, 5, 15, on, 5, on, 5, 45
+- Part 4. The lights must stay on: on, 5, earn
+- Part 5. Carrying and fitting: U-bolt, 1, 6, 3.5, rests on top
 
 </details>
 

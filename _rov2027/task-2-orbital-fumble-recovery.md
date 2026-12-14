@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period, Ranger: park on the bottom, let a teammate throw a tool in, rise and catch it before it lands. Scoring, a made-up race between the tool and the vehicle, and a plan. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/fumble-organizer/ }
   - { label: "Worksheet: score the runs, the race, a plan (2 pages)", url: /rov2027/fumble-worksheet/ }
 ---
 
@@ -77,6 +78,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/fumble-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/fumble-slides/' | relative_url }}). Thirteen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/fumble-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -122,6 +124,12 @@ Students can:
 13. Open. It has to move sideways to the tool as well as rise, and it may have to judge where a flat sheet will glide.
 
 **Part 4.** Open. Check that the plan keeps the vehicle on the bottom until the tool hits the water, and that the catching part is something a vehicle could really carry.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. Why tools are tied on: fall, drifts, sinks
+- Part 2. Locate, throw, catch: bottom, blue, 1, 1, 5, water, 15, 5, deck, 5, 25
+- Part 3. A race to meet in the middle: 3, 0.8, 3.75, 1.125, 10
 
 </details>
 

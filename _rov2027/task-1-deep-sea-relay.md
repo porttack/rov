@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period: the seafloor node, a pressure and tilt sensor and the connector between them, with the Ranger additions (generator and leveling). Pressure and depth, and the arithmetic of turning a bolt. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/deep-sea-relay-organizer/ }
   - { label: "Worksheet: points, pressure and depth, leveling (2 pages)", url: /rov2027/deep-sea-relay-worksheet/ }
 ---
 
@@ -89,6 +90,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/deep-sea-relay-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/deep-sea-relay-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/deep-sea-relay-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -133,6 +135,14 @@ Exit ticket: open. Example: gives it power and carries its data.
 9. Open. A leg can only be raised so far, and moving two legs a little keeps the platform steadier.
 
 **Part 4.** Open. Check that the order is sensible, for example node before sensor, sensor before connector, leveling last.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. Three pieces: hub, bottom, power, data, plugs, 2, pressure, tilt
+- Part 2. The props: orange, 10, milk crate, 20, 4, 10, 3, 30
+- Part 3. Where the points are: 10, 10, none, 5, none, 5, 5, 5, 5, 5, none, 15, 20, 45, ROV, pipe, stay
+- Part 4. Pressure and depth: 10, 0, 10, 20, 30, 40, 2, air
+- Part 5. Leveling (Ranger): 2, bolt, tee, bottom, 1.6
 
 </details>
 

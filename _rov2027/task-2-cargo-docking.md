@@ -11,6 +11,7 @@ slides_label: "Slides"
 subtitle: "One period: carry a cargo payload into a docking bay. Scout gets 10 points. Ranger gets 10 by hand or 20 hands-off, guided by a camera in the bay and a printed tag. Scoring, camera rules, and a steering rule a program could follow. Two printable pages."
 source: original
 extra_links:
+  - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/cargo-docking-organizer/ }
   - { label: "Worksheet: scores, camera rules, steering by the tag (2 pages)", url: /rov2027/cargo-docking-worksheet/ }
 ---
 
@@ -81,6 +82,7 @@ Students can:
 
 ## Materials
 
+- [Graphic organizer]({{ '/rov2027/cargo-docking-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
 - [Slides]({{ '/rov2027/cargo-docking-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/cargo-docking-worksheet/' | relative_url }}). Two pages.
 - A calculator.
@@ -131,6 +133,13 @@ Students can:
 17. Open. Examples: stop, back up, or turn slowly to look for it. Accept any plan that does not blindly push forward.
 
 **Part 4.** Open. Check that the plan carries the payload by the U-bolt (Ranger) or rope (Scout) and says how the port will be seen.
+
+**Graphic organizer** (in the order of the blanks)
+
+- Part 1. Props and points: rope, bucket, U-bolt, tag, reducer, camera, 10, 10, 10, 20, regain
+- Part 2. The bay camera (Ranger): far, close, view
+- Part 3. Rules (Ranger): 4, 15, 60, 50, opaque, surface, surface
+- Part 4. Steering by the tag (Ranger): 320, right, 0.5
 
 </details>
 
