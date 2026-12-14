@@ -1,0 +1,120 @@
+---
+title: "Orbital Fumble Recovery"
+permalink: /rov2027/fumble-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Orbital Fumble Recovery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.6em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+<div class="tools"><p>Page 1 is the points. Page 2 is the race between the tool and the vehicle, and a plan. The answer key is on the lesson page.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Orbital Fumble Recovery <small>Points</small></h1>
+  <div class="rule">The vehicle waits on the bottom in a blue square. A teammate throws a tool into the pool. The vehicle rises and catches it before it lands, and brings it to the pool deck.</div>
+  <h2>Part 1. Score the runs</h2>
+  <table class="tbl"><tr><th>Step</th><th>Points</th></tr>
+  <tr><td style="text-align:left">Locate: on the bottom, in the blue square</td><td>5</td></tr>
+  <tr><td style="text-align:left">Catch the tool before it hits the bottom</td><td>15</td></tr>
+  <tr><td style="text-align:left">Catch the tool after it hits the bottom (instead)</td><td>5</td></tr>
+  <tr><td style="text-align:left">Return the tool to the pool deck</td><td>5</td></tr></table>
+  <div class="qs"><ol>
+    <li>Run A: located, caught before the bottom, returned to the deck. Score: <span class="blank w"></span></li>
+    <li>Run B: located, the tool landed on the bottom, the vehicle picked it up there and returned it. Score: <span class="blank w"></span></li>
+    <li>Run C: located, caught before the bottom, but dropped on the way back and never returned. Score: <span class="blank w"></span></li>
+    <li>Run D: located, the tool landed and was never picked up. Score: <span class="blank w"></span></li>
+    <li>What is the most a team can score in this task? <span class="blank w"></span> How much of that is the catch? <span class="blank w"></span></li>
+    <li>Why do you think a catch in the water is worth three times a catch on the bottom?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 2. A pit stop for the tool</h2>
+  <p class="small" style="margin:0 0 4px;">The vehicle must stay on the bottom, in the square, until the tool hits the water. What does the judge need to see before the tool is thrown?</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i></div>
+</div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Orbital Fumble Recovery <small>A race to meet in the middle</small></h1>
+  <h2>Part 3. When do they meet?</h2>
+  <p class="small" style="margin:0 0 4px;">These numbers are not from the manual. They are made up to give a clean problem. Measure your own in your own pool.</p>
+  <div class="work">The pool is <b>3 m</b> deep. The tool hits the top of the water and sinks at <b>0.3 m</b> every second. At that moment the vehicle starts to rise from the bottom at <b>0.5 m</b> every second.</div>
+  <div class="qs"><ol start="7">
+    <li>Together they close the gap by how many meters every second? <span class="blank w"></span> m</li>
+    <li>How many seconds until they meet? <span class="blank w"></span> s</li>
+    <li>How far has the tool sunk when they meet? <span class="blank w"></span> m</li>
+    <li>If nobody caught it, how many seconds until the tool reaches the bottom? <span class="blank w"></span> s</li>
+    <li>Did the vehicle meet the tool before it reached the bottom? How many seconds early? <span class="blank w"></span></li>
+    <li>The vehicle only rises at 0.2 m every second. How many seconds until they meet? <span class="blank w"></span> s Is that still before the bottom? <span class="blank w"></span></li>
+    <li>A teammate throws the tool near the edge of the pool, not over the vehicle. What else besides rising does the vehicle have to do?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Make a plan</h2>
+  <p class="small" style="margin:0 0 4px;">Say where your vehicle would wait, what part of it catches the tool, and how it would carry the tool to the deck without dropping it.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i></div>
+  <div class="qs"><ol start="13">
+    <li>What would you practice first? Why?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>

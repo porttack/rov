@@ -2,7 +2,7 @@
 code: "2"
 label: "Task 2: Zero-G Training Camp"
 title: "Robots and Dangerous Jobs: A Socratic Seminar on the Scout Manual"
-order: 3
+order: 4
 task: 2
 classes: [scout]
 subtitle: "One class period: when should a robot go instead of a person? A reading on robots outside the space station, three corners and a fishbowl."
