@@ -7,9 +7,21 @@ permalink: /rov2027/
 
 Lessons tied to the 2027 MATE ROV competition, **25 Years of Engineering for the Win: From the Deep Sea to Outer Space**. They are grouped by the competition's three tasks. A small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">R</sup> after a title means the lesson is for Ranger only, and a small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">S</sup> means Scout only. A lesson with no mark is for both. Printable sheets come with the lessons that need them.
 
-Lessons that would still make sense next year are in [ROV: Our Core Lessons]({{ '/' | relative_url }}). The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
+The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
 
 Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url }}) checks the eye reading, plots the data sheet with wind speeds and the Saffir-Simpson key, writes the AI prompt, and saves a file for Google Earth. For practice, [Hurricane Path Practice]({{ '/rov2027/hurricane-practice/' | relative_url }}) makes a fresh set for a storm anywhere in the world: hurricanes, typhoons and cyclones.
+
+<div class="sim-pair">
+  <figure>
+    <a href="https://rovsim.porttack.com/app/?mission=scout2027beta&labels=on"><img src="{{ '/assets/img/rov2027/sim-scout.jpg' | relative_url }}" alt="A white PVC frame ROV in a pool with colored squares, a fish and a crab on the floor"></a>
+    <figcaption>Scout: try the 2027 pool in the simulator.</figcaption>
+  </figure>
+  <figure>
+    <a href="https://rovsim.porttack.com/app/?mission=ranger2027beta&labels=on"><img src="{{ '/assets/img/rov2027/sim-ranger.jpg' | relative_url }}" alt="A six thruster ROV in a deep pool with task props on the floor"></a>
+    <figcaption>Ranger: a deeper pool and six thrusters.</figcaption>
+  </figure>
+</div>
+<p class="rov-sub">Pictures from the <a href="https://rovsim.porttack.com/">ROV Pool simulator</a>, a practice pool you can drive in your browser. The props and the pool layout are our best guess at the 2027 tasks.</p>
 
 {% assign lessons = site.rov2027 | where_exp: "l", "l.companion != true" | sort: "order" %}
 

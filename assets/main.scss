@@ -405,6 +405,18 @@ table.checkoff {
   border-radius: 4px;
 }
 
+.sim-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+  margin: 1.2em 0 0.4em;
+
+  figure { margin: 0; }
+  img { width: 100%; height: auto; border-radius: 6px; border: 1px solid #d0d7de; }
+  figcaption { font-size: 0.85em; margin-top: 0.3em; }
+}
+@media (max-width: 40em) { .sim-pair { grid-template-columns: 1fr; } }
+
 .visually-hidden {
   position: absolute;
   width: 1px;
