@@ -22,7 +22,7 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 | Section | Where | What it is | How much | State |
 |---|---|---|---|---|
 | [ROV Scout Journey](/rovmate/) | here | Eleven four-hour sessions for a first team, built on SeaMATE's AngelFish ROV kit | Sessions 1 to 4 drafted, 5 to 11 outlines, plus 23 MATE deck mirrors | Mirror and drafted, unproofread. |
-| [ROV 2027 Scout](/scout/) and [Ranger](/ranger/) | here | Lessons for this year's tasks, with slides and printable sheets, and the Hurricane tools | 14 lessons, 13 slide pages, 8 worksheets, 1 organizer | Drafted; check before teaching. |
+| [ROV 2027 Scout](/2027/scoutlessons/) and [Ranger](/2027/rangerlessons/) | here | Lessons for this year's tasks, with slides and printable sheets, and the Hurricane tools | 14 lessons, 13 slide pages, 8 worksheets, 1 organizer | Drafted; check before teaching. |
 | [ROV Pool simulator](https://rovsim.porttack.com/) | rovsim | A browser ROV simulator with missions for Scout and Ranger tasks, handouts, and ROS 2 setup | Built, runs in the browser | Landing page is a draft you have not reviewed. |
 | [SLV ROV](https://slvrov.porttack.com/) | slvrov | The program's calendar, newsletter, year view and middle school page, and how the class runs: [the studio pages](https://slvrov.porttack.com/studio/) and the [sprint calendar](https://slvrov.porttack.com/sprints/) | Built | Live. |
 | [ROV Robotics](/rovrobotics/) | here | The "run the class as an engineering company" program: sprints, lesson cards, studio pages | 40 cards plus 13 studio pages | You said it went unused. Two cards Ready, 38 Draft. Unit 4 (software) is flagged for a rewrite from scratch. |
@@ -105,7 +105,7 @@ This is where SeaMATE's materials are strong, and ROV Robotics has almost nothin
 
 ## 10. This year's tasks (2027)
 
-ROV 2027 has one list for [Scout](/scout/) and one for [Ranger](/ranger/), each organised by the competition's three tasks, with a fourth group for the whole scoreboard, documents, build and safety. Each lesson is listed under its own task number in that class's manual, with a lesson plan, slides and (for most) a student worksheet.
+ROV 2027 has one list for [Scout](/2027/scoutlessons/) and one for [Ranger](/2027/rangerlessons/), each organised by the competition's three tasks, with a fourth group for the whole scoreboard, documents, build and safety. Each lesson is listed under its own task number in that class's manual, with a lesson plan, slides and (for most) a student worksheet.
 
 - **Task 1:** seagrass light and clear water, the cloudy water lab, the European green crab, "midwater: you make the call", and a summary of where the points are.
 - **Task 2:** find the eye (reading a hurricane's position in degrees and minutes), the seminar on robots and dangerous jobs, and a summary.
