@@ -5,7 +5,7 @@ permalink: /rov2027/
 ---
 
 
-Lessons tied to the 2027 MATE ROV competition, **25 Years of Engineering for the Win: From the Deep Sea to Outer Space**. They are grouped by the competition's three tasks. A small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">R</sup> after a title means the lesson has a little extra for Ranger. Scouts can try it too. Printable sheets come with the lessons that need them.
+Lessons tied to the 2027 MATE ROV competition, **25 Years of Engineering for the Win: From the Deep Sea to Outer Space**. They are grouped by the competition's three tasks. A small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">R</sup> after a title means the lesson is for Ranger only, and a small <sup style="font-size:0.7em;color:#8a929c;font-weight:600;">S</sup> means Scout only. A lesson with no mark is for both. Printable sheets come with the lessons that need them.
 
 Lessons that would still make sense next year are in [ROV: Our Core Lessons]({{ '/' | relative_url }}). The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
 
@@ -18,7 +18,7 @@ Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url 
 {% if group.size == 0 %}<p class="rov-sub">Nothing here yet.</p>{% endif %}
 <ol class="rov-sessions">
 {% for l in group %}
-  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
+  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Ranger only.">R</sup>{% elsif l.classes contains 'scout' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Scout only.">S</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
 {% endfor %}
 </ol>
 
@@ -27,7 +27,7 @@ Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url 
 {% if group.size == 0 %}<p class="rov-sub">Nothing here yet.</p>{% endif %}
 <ol class="rov-sessions">
 {% for l in group %}
-  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
+  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Ranger only.">R</sup>{% elsif l.classes contains 'scout' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Scout only.">S</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
 {% endfor %}
 </ol>
 
@@ -36,7 +36,7 @@ Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url 
 {% if group.size == 0 %}<p class="rov-sub">Nothing here yet.</p>{% endif %}
 <ol class="rov-sessions">
 {% for l in group %}
-  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
+  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Ranger only.">R</sup>{% elsif l.classes contains 'scout' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Scout only.">S</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
 {% endfor %}
 </ol>
 
@@ -45,7 +45,7 @@ Tool for Task 2: the [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url 
 {% if group.size == 0 %}<p class="rov-sub">Nothing here yet.</p>{% endif %}
 <ol class="rov-sessions">
 {% for l in group %}
-  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
+  <li><span class="rov-num" aria-hidden="true">{{ l.order }}</span><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.slides %} <a class="lesson-companion-link" href="{{ l.slides | relative_url }}" aria-label="Slides: {{ l.title }}">&#9654; Slides</a>{% endif %}{% if l.classes contains 'ranger' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Ranger only.">R</sup>{% elsif l.classes contains 'scout' and l.classes.size == 1 %}<sup class="rsup" style="font-size:0.7em;color:#8a929c;font-weight:600;" title="For Scout only.">S</sup>{% endif %}<br><span class="rov-sub">{{ l.subtitle }}</span></li>
 {% endfor %}
 </ol>
 
