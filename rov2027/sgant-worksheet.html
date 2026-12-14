@@ -1,0 +1,115 @@
+---
+title: "Call in the Play"
+permalink: /rov2027/sgant-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Call in the Play</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.6em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+<div class="tools"><p>Page 1 is the points and the slot. Page 2 is the cable and a plan. Scouts do Part 1 (runs A and B), Part 2 and Part 4. The answer key is on the lesson page.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Call in the Play <small>Points and the slot</small></h1>
+  <div class="rule">The vehicle installs a new antenna (the SGANT) into a port and it must stay there for the whole run. Scout gets 10 points. Ranger gets 10, plus 5 for connecting the SGANT's power and communications link. If a piece comes out, its points are lost until it is put back.</div>
+  <h2>Part 1. Score the runs</h2>
+  <div class="qs"><ol>
+    <li>Run A (Scout): the SGANT is through the slot, below it, and the vehicle has let go. Score: <span class="blank w"></span></li>
+    <li>Run B (Scout): the SGANT is through the slot but the vehicle is still holding it. Score: <span class="blank w"></span></li>
+    <li>Run C (Ranger): the SGANT is installed. The link is never connected. Score: <span class="blank w"></span></li>
+    <li>Run D (Ranger): the SGANT is installed and the link is in its port. Score: <span class="blank w"></span></li>
+    <li>Run E (Ranger): as Run D, but the vehicle backs away, pulls the link out of its port, and never puts it back. Score: <span class="blank w"></span></li>
+    <li>Run F (Ranger): as Run D, but the SGANT is knocked out near the end, then installed again. Score: <span class="blank w"></span></li>
+    <li>What on a vehicle could knock an SGANT out as it backs away?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 2. Will it fit the slot?</h2>
+  <p class="small" style="margin:0 0 4px;">The slot size and the section length are made up. The outside width of 1/2 inch PVC pipe is the usual one, not from the manual. Measure the real pieces if you can.</p>
+  <div class="work">The slot is <b>3 cm</b> wide and <b>25 cm</b> long. The pipe section is <b>20 cm</b> long and <b>2.1 cm</b> across.</div>
+  <div class="qs"><ol start="8">
+    <li>With the pipe lined up along the slot, how much room is there across the slot? <span class="blank w"></span> cm</li>
+    <li>On each side of the pipe? <span class="blank w"></span> cm = <span class="blank w"></span> mm</li>
+    <li>Pushed straight through, then turned crosswise below the sheet, is the pipe longer than the slot is wide? <span class="blank w"></span> By how much? <span class="blank w"></span> cm</li>
+  </ol></div>
+</div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Call in the Play <small>Cable, order and a plan</small></h1>
+  <h2>Part 3. The link and its cable (Ranger)</h2>
+  <p class="small" style="margin:0 0 4px;">The cable is 1 m long. The distances below are made up.</p>
+  <div class="work">The link's port is on the base the SGANT goes into. The link is on a <b>1 m</b> cable from the SGANT.</div>
+  <div class="qs"><ol start="11">
+    <li>The link port is 70 cm from where the cable leaves the SGANT. How much cable is left over? <span class="blank w"></span> cm</li>
+    <li>The port is 1.2 m away instead. Can the link reach it? <span class="blank w"></span></li>
+    <li>The link is in its port with 30 cm of slack cable. The vehicle backs up and a thruster guard catches the cable. What could happen to the link? What would you change?<div class="lines"><i></i><i></i></div></li>
+    <li>Which job would you do first, the SGANT or the link? Say why.<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Make a plan (both classes)</h2>
+  <p class="small" style="margin:0 0 4px;">Say how your vehicle will hold the SGANT, how it will line it up with the slot, and what you will practice first.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i><i></i></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>
