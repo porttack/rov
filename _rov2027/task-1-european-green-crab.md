@@ -15,7 +15,7 @@ extra_links:
 - Written from a brief another Claude drafted (2026-12-13). I checked every task fact against the 2027 SCOUT Manual and the RANGER task data in ranger2027-src, and cited printed pages, not PDF indexes. I did not run tools/check_content.py on this page.
 - The brief said the state had removed "well over 400,000" green crabs. The 2027 SCOUT Manual, p. 11, says more than 2 million as of June 30, 2026. I used the manual.
 - Everything in the slides, worksheets and this page is Claude's wording and Claude's made-up numbers. None of the numbers are measurements. Please read the speaker notes and the answer key before you use them.
-- Going-further parts carry a small Ranger note on the page, the slides and the worksheets (page 2). They are written so Scout students can do them too; the Print page 1 only button is there for short sessions.
+- Going-further parts are plain sections, written so Scout students can do them too (the small R marks that used to flag them were removed 2026-12-14); the Print page 1 only button is there for short sessions.
 - Photos come from Wikimedia Commons and are licensed CC BY 4.0 (credits are in the captions and in the notes at the end of the page). The drawings of props and areas are ours, from the manual's words, and are not to scale; they do not copy the manual's figures.
 - NGSS and California CS standards are NOT on this page. The brief suggested codes; I did not verify any of them. Suggested, unverified: MS-LS2-2, MS-LS2-4 (Scout); HS-LS2-2, HS-LS2-7 (Ranger). Pull the verbatim text before anyone cites them.
 - Slides were viewed in headless Chrome (a few slides each). Worksheets were printed to PDF to check they are two pages. Nothing has been tried with students, and none of the lab steps were run.
@@ -54,7 +54,7 @@ You can do this lesson on your own.
 3. Open the answer key below to check your own work. Where the lab asks for your own measurements, the key tells you what pattern to expect, not exact numbers.
 4. Tell your teacher one thing that surprised you.
 
-You need a pencil and the worksheet. Allow about 25 minutes for page 1. Page 2 goes further: it needs a calculator or Python, and about 25 more minutes.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+You need a pencil and the worksheet. Allow about 25 minutes for page 1. Page 2 goes further: it needs a calculator or Python, and about 25 more minutes.
 
 ## Learning goals
 
@@ -65,13 +65,13 @@ Students can:
 3. Say why trapping is the main tool and why it has to be sustained.
 4. Name something that could go wrong in a trap swap and one thing the ROV can do about it.
 
-5. Run a simple growth-and-removal model and find the trapping rate that holds the population steady.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
-6. Say what the model leaves out.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+5. Run a simple growth-and-removal model and find the trapping rate that holds the population steady.
+6. Say what the model leaves out.
 
 ## Materials
 
-- [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Sixteen slides. Slides with a small Ranger note go a little further. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/crab-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>.
+- [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Sixteen slides. Slides 11 to 14 go a little further. Add `?outline=1` for the speaker notes.
+- [Worksheet]({{ '/rov2027/crab-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
 - Pencils. A calculator or spreadsheet for Ranger. Python for the last part of page 2.
 
 ## The period
@@ -86,7 +86,7 @@ Students can:
 
 **The trap swap (10 min).** Slides 7 to 10, then question 7 on the sheet. The mission, the trap, the area, and a design talk. Do not design it for them.
 
-**Going further (about 30 min).** Slides 11 to 14 and page 2. Scouts with some arithmetic can do it too.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Going further (about 30 min).** Slides 11 to 14 and page 2. Scouts with some arithmetic can do it too.
 
 **Points (2 min).** Slide 15. Where Into the Net's points are.
 
@@ -104,7 +104,7 @@ Students can:
 3. The small fish take two steps: crab to eelgrass, then eelgrass to fish.
 4. Open. Reasonable risks: the trap swings and tips over, it gets knocked out of the square, the mesh snags. Reasonable ROV answers: a hook or gripper that matches the U-bolt, approaching from above, a slow approach.
 
-**Worksheet, page 2**<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Worksheet, page 2**
 
 | Cycle | f = 0 | f = 0.2 | f = 0.4 |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Students can:
 
 ## Going further: the toy model
 
-The rule is next = now &times; (1 + r) &times; (1 - f). It is made up on purpose, so students can see the shape of the answer: growth is multiplied, so a trapping rate has to beat the growth rate, not just reduce the count. The tipping point is f = r / (1 + r). This is also a lesson in what a model can and cannot say. It says a fraction removed each cycle has a threshold. It does not say what real trapping effort that is.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+The rule is next = now &times; (1 + r) &times; (1 - f). It is made up on purpose, so students can see the shape of the answer: growth is multiplied, so a trapping rate has to beat the growth rate, not just reduce the count. The tipping point is f = r / (1 + r). This is also a lesson in what a model can and cannot say. It says a fraction removed each cycle has a threshold. It does not say what real trapping effort that is.
 
 ## Going further
 

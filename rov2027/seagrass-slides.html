@@ -389,7 +389,7 @@ const SLIDES = [
   "image": "/assets/img/rov2027/seagrass-meadow-fish.jpg",
   "alt": "A school of fish swimming above a seagrass meadow",
   "credit": "Photo: Karim saari, CC BY 4.0, via Wikimedia Commons. Posidonia seagrass in the Mediterranean.",
-  "notes": "About 50 minutes. No materials: paper, pencils and the slides. Hand out the worksheet face down. Slides with a small R at the end of the last line go a little further, for Ranger; Scout students can try them too. If you want a hands-on version, the Cloudy Water Lab is a separate lesson."
+  "notes": "About 50 minutes. No materials: paper, pencils and the slides. Hand out the worksheet face down. If you want a hands-on version, the Cloudy Water Lab is a separate lesson."
  },
  {
   "kind": "bullets",
@@ -452,7 +452,6 @@ const SLIDES = [
    "Less light at the bottom, less depth for the plant",
    {
     "text": "Ranger measures it, in NTU",
-    "r": true
    }
   ],
   "notes": "Turbidity is a measure of how cloudy water is. Tiny particles (silt, algae, plankton) hang in the water and scatter and absorb light, so less of it gets through. Clear water has low turbidity; murky water has high turbidity. The manual says an eelgrass hybrid may tolerate low light, a promising trait in turbid water, and that water-quality monitoring helps decide whether a site suits restoration (2027 SCOUT Manual, p. 10). Ranger teams must report a water sample's turbidity in NTU, Nephelometric Turbidity Units, and a level (2027 RANGER Manual, pp. 27 to 28); that is the R. Say the word out loud and have students say it back; put it on the board with its meaning."
@@ -593,7 +592,6 @@ const SLIDES = [
    "Everything has to stay in its square for the whole run",
    {
     "text": "Ranger also surveys the bed and measures turbidity",
-    "r": true
    }
   ],
   "notes": "Scout: 2027 SCOUT Manual, Task 1.1, pp. 20 to 21: two healthy samples in a 30 cm green square, 5 points each, and four seedlings to plant, two in each of two black 30 cm squares, 10 points. Ranger: one healthy sample, 5 points (2027 RANGER Manual, p. 26), and the planting squares are attached to the transect rope. Points are the manual's; check them before the event."
@@ -657,7 +655,6 @@ const SLIDES = [
    "Yellow: crab trap",
    {
     "text": "Ranger: on a rope",
-    "r": true
    }
   ],
   "notes": "The green and black squares are 30 cm; the yellow one is 40 cm and belongs to the crab trap swap (another lesson). The manual does not say how the squares are laid out in a pool, and it can change by venue, so this layout is ours. For Ranger the two black planting squares are attached to the transect rope (2027 RANGER Manual, p. 26); that is the R. Use the picture to talk about order of work: what comes first, what blocks what."
@@ -679,7 +676,6 @@ const SLIDES = [
  },
  {
   "kind": "bullets",
-  "ranger": true,
   "pause": 15,
   "kicker": "Going further",
   "title": "Compare two years of a bed",
@@ -811,7 +807,7 @@ function renderBullets(bullets, ranger) {
   return (
     <ul>
       {bullets.map((b, i) => (
-        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}{((ranger && i === bullets.length - 1) || (typeof b !== "string" && b.r)) && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</li>
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
       ))}
     </ul>
   );
@@ -978,7 +974,7 @@ function bulletsToText(bullets) {
 function OutlineCard({ slide, heading }) {
   return (
     <div className="outline-slide">
-      <h2>{heading}{slide.ranger && <span className="outline-tag">R: a little extra for Ranger</span>}</h2>
+      <h2>{heading}</h2>
       {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
       {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
       <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
@@ -1058,7 +1054,7 @@ function App() {
         </div>
         <div className="outline">
           <h1>{DECK_TITLE}</h1>
-          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen. Slides with a small Ranger note go a little further; Scout students can do them too.</p>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
           {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
         </div>
       </div>

@@ -426,7 +426,7 @@ function renderBullets(bullets, ranger) {
   return (
     <ul>
       {bullets.map((b, i) => (
-        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}{((ranger && i === bullets.length - 1) || (typeof b !== "string" && b.r)) && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</li>
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
       ))}
     </ul>
   );
@@ -873,7 +873,7 @@ function Stage({ slide, aspect }) {
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <Comp key={slide.title} />
-        {slide.line && <p className="rline">{slide.line}{slide.ranger && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</p>}
+        {slide.line && <p className="rline">{slide.line}</p>}
       </div>
     );
   }

@@ -381,349 +381,343 @@ permalink: /rov2027/crab-slides/
 const DECK_TITLE = "European Green Crab";
 const LESSON_HREF = "/rov2027/task-1-european-green-crab/";
 const SLIDES = [
- {
-  "kind": "title",
-  "kicker": "MATE ROV 2027, Task 1",
-  "title": "European Green Crab",
-  "subtitle": "An invader, an eelgrass bed and a trap swap",
-  "image": "/assets/img/rov2027/green-crab.jpg",
-  "alt": "A green crab seen from above on wet sand",
-  "credit": "Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons.",
-  "notes": "About 50 minutes. Worksheet page 1 for everyone; page 2 goes a little further. Slides with a small Ranger note are extras that Scout students can do too."
- },
- {
-  "kind": "bullets",
-  "kicker": "Warm-up",
-  "title": "A new animal arrives. Nothing here eats it.",
-  "bullets": [
-   "What happens next?",
-   "Talk to your partner"
-  ],
-  "notes": "Let them reach for rabbits in Australia or similar examples. The point is that growth with no limit is fast, and that is what the model in the going-further part makes visible."
- },
- {
-  "kind": "image",
-  "kicker": "The invader",
-  "title": "The European green crab",
-  "image": "/assets/img/rov2027/green-crab.jpg",
-  "alt": "A green crab seen from above on wet sand",
-  "credit": "Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons.",
-  "bullets": [
-   "Eats young clams and other shellfish",
-   "Digs in the bed and damages eelgrass",
-   "Changes the whole food web"
-  ],
-  "notes": "Paraphrase of the 2027 SCOUT Manual, p. 11: its burrowing and foraging disturb sediments and damage or uproot eelgrass, and its predation on native invertebrates can change coastal food webs. The shell is not always green; they range from green to brown to orange."
- },
- {
-  "kind": "bullets",
-  "pause": 15,
-  "kicker": "Worksheet, page 1",
-  "title": "Draw the food web",
-  "bullets": [
-   "Plankton, young clams, eelgrass, small fish",
-   "Draw the four arrows the sheet describes",
-   "Then add the green crab"
-  ],
-  "notes": "Walk around. Common slip: the arrow pointing from the eater to the food. The sheet says the arrow points the way the food goes. Do not show the next slide until the timer ends."
- },
- {
-  "kind": "bullets",
-  "kicker": "Predict",
-  "title": "Now triple the crabs",
-  "bullets": [
-   "What happens to the young clams?",
-   "What happens to the eelgrass?",
-   "What happens to the small fish?",
-   "Follow the arrows"
-  ],
-  "notes": "Clams go down (more eaten), eelgrass goes down (more digging), small fish go down because they hide in eelgrass. The last one is the second-step effect, and it is the one worth waiting for."
- },
- {
-  "kind": "bullets",
-  "kicker": "The response",
-  "title": "Trap them and take them out",
-  "bullets": [
-   "Washington Fish and Wildlife works with more than 50 partners",
-   "Traps on the coast and in the Salish Sea",
-   "More than 2 million crabs removed as of June 30, 2026",
-   "It has to keep going"
-  ],
-  "notes": "2027 SCOUT Manual, p. 11. The partners include tribes, Washington Sea Grant, the U.S. Fish and Wildlife Service and NOAA. The figure is the manual's own."
- },
- {
-  "kind": "bullets",
-  "kicker": "The mission",
-  "title": "Into the Net",
-  "bullets": [
-   "Deploy the new trap upright inside the yellow square: 5 points",
-   "Bring the old trap to the pool deck: 5 points",
-   "Each trap weighs under 10 N in water"
-  ],
-  "notes": "Scout: 2027 SCOUT Manual, pp. 21 to 22. Ranger: the same two items, 2027 RANGER Manual, p. 28. The yellow square is 40 cm. The new trap must be upright, no longer touching the ROV, completely inside the square, and stay there."
- },
- {
-  "kind": "image",
-  "kicker": "The prop",
-  "title": "What the trap looks like",
-  "image": "/assets/img/rov2027/prop-crab-trap.svg",
-  "alt": "A crab trap: a pipe frame covered in green mesh with a U-bolt on top",
-  "credit": "Our drawing, from the manual's description. Not to scale.",
-  "bullets": [
-   "A frame of 1/2 inch PVC",
-   "Green plastic mesh on every face",
-   "A U-bolt on top, in the center",
-   "The old and the new trap are identical"
-  ],
-  "notes": "From the manual's description (2027 SCOUT Manual, p. 21): both traps are 1/2 inch PVC with green plastic mesh covering all surfaces, with a #386 U-bolt at the top center as the carrying mechanism. The manual does not give the size in this section; our drawing does not claim one."
- },
- {
-  "kind": "image",
-  "kicker": "The area",
-  "title": "Old out, new in",
-  "image": "/assets/img/rov2027/layout-task-1-1.svg",
-  "alt": "Top-down sketch of the pool deck and the squares on the bottom, with the yellow square holding the old crab trap",
-  "credit": "Our sketch from the manual's text. Squares to scale with each other; their positions in the pool are not.",
-  "bullets": [
-   "The new trap starts on the surface",
-   "The old trap sits in the yellow square",
-   "Take the old one out, put the new one in"
-  ],
-  "notes": "The manual does not fix where the squares sit in a pool, so this layout is ours. The yellow square is 40 cm. Ask: which goes first, the old trap out or the new trap in? What would the ROV do with the old trap while it handles the new one?"
- },
- {
-  "kind": "bullets",
-  "pause": 5,
-  "kicker": "Design talk",
-  "title": "How do you swap a trap without dropping it?",
-  "bullets": [
-   "What does the U-bolt on top let you do?",
-   "What could knock the trap over?",
-   "Talk with your partner"
-  ],
-  "notes": "Five minutes of talk, no handout. Do not design the vehicle for them. Looking for: a hook or gripper that matches the U-bolt, approach from above, and what the thrusters do to a light object. Write their ideas on the board."
- },
- {
-  "kind": "bullets",
-  "ranger": true,
-  "kicker": "Going further",
-  "title": "Growth, then trapping",
-  "bullets": [
-   "Each cycle the crabs grow by a fraction r",
-   "Then trapping removes a fraction f",
-   "Next = Now × (1 + r) × (1 − f)",
-   "Start with 100 crabs and r = 0.5"
-  ],
-  "notes": "Ranger note. The numbers are made up for the model; they are not data about real crabs. Write the rule on the board and run one row by hand: 100 × 1.5 = 150, then with f = 0.2, 150 × 0.8 = 120. Scouts with some arithmetic can do this too."
- },
- {
-  "kind": "bullets",
-  "ranger": true,
-  "pause": 15,
-  "kicker": "Going further",
-  "title": "Fill in the table",
-  "bullets": [
-   "Three columns: f = 0, 0.2, 0.4",
-   "Five cycles each",
-   "Which one keeps the population from growing?"
-  ],
-  "notes": "Worksheet page 2. Calculators or a spreadsheet are fine. Then the Python on the sheet does the same thing. Answers are on the lesson page."
- },
- {
-  "kind": "chart",
-  "ranger": true,
-  "compact": true,
-  "kicker": "Going further",
-  "title": "Three trapping efforts",
-  "chart": {
-   "w": 460,
-   "h": 420,
-   "xmin": 0,
-   "xmax": 8,
-   "ymin": 0,
-   "ymax": 550,
-   "xticks": [
-    0,
-    2,
-    4,
-    6,
-    8
-   ],
-   "yticks": [
-    0,
-    100,
-    200,
-    300,
-    400,
-    500
-   ],
-   "xlabel": "Trapping cycle",
-   "ylabel": "Crabs",
-   "invertY": false,
-   "series": [
-    {
-     "name": "no trapping",
-     "color": "#c0392b",
-     "pts": [
-      [
-       0,
-       100
-      ],
-      [
-       1,
-       150
-      ],
-      [
-       2,
-       225
-      ],
-      [
-       3,
-       338
-      ],
-      [
-       3.96,
-       500
-      ]
-     ]
-    },
-    {
-     "name": "20% trapped",
-     "color": "#b8860b",
-     "pts": [
-      [
-       0,
-       100
-      ],
-      [
-       1,
-       120
-      ],
-      [
-       2,
-       144
-      ],
-      [
-       3,
-       173
-      ],
-      [
-       4,
-       207
-      ],
-      [
-       5,
-       249
-      ],
-      [
-       6,
-       299
-      ],
-      [
-       7,
-       358
-      ],
-      [
-       8,
-       430
-      ]
-     ]
-    },
-    {
-     "name": "40% trapped",
-     "color": "#2a7ae2",
-     "pts": [
-      [
-       0,
-       100
-      ],
-      [
-       1,
-       90
-      ],
-      [
-       2,
-       81
-      ],
-      [
-       3,
-       73
-      ],
-      [
-       4,
-       66
-      ],
-      [
-       5,
-       59
-      ],
-      [
-       6,
-       53
-      ],
-      [
-       7,
-       48
-      ],
-      [
-       8,
-       43
-      ]
-     ]
-    }
-   ]
+  {
+    "kind": "title",
+    "kicker": "MATE ROV 2027, Task 1",
+    "title": "European Green Crab",
+    "subtitle": "An invader, an eelgrass bed and a trap swap",
+    "image": "/assets/img/rov2027/green-crab.jpg",
+    "alt": "A green crab seen from above on wet sand",
+    "credit": "Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons.",
+    "notes": "About 50 minutes. Worksheet page 1 for everyone; page 2 goes a little further."
   },
-  "bullets": [
-   "No trapping: it explodes",
-   "20 percent: still grows",
-   "40 percent: it shrinks",
-   "Where is the line between?"
-  ],
-  "notes": "Show after the table is done. The curve for no trapping leaves the top of the chart during cycle 4 (506 crabs) and reaches 2563 by cycle 8. The exact line is f = r / (1 + r) = 1/3 when r = 0.5. At 1/3 the population holds steady at 100."
- },
- {
-  "kind": "bullets",
-  "ranger": true,
-  "kicker": "Going further",
-  "title": "What the model leaves out",
-  "bullets": [
-   "Real crabs do not all grow at the same rate",
-   "Traps catch some places more than others",
-   "Crabs arrive from outside the trapped area",
-   "Trapping effort costs time and money"
-  ],
-  "notes": "Ask what they would add first. A model is useful because it is wrong in ways you can name. The manual says sustained monitoring and population control remain necessary (2027 SCOUT Manual, p. 11)."
- },
- {
-  "kind": "points",
-  "kicker": "Task 1.1: The Seagrass Field Championship",
-  "title": "Where the points are",
-  "col0": "What to do",
-  "rows": [
-   {
-    "item": "Into the Net: deploy the new crab trap into the yellow square",
-    "scout": "5",
-    "ranger": "5"
-   },
-   {
-    "item": "Into the Net: return the old crab trap to the pool deck",
-    "scout": "5",
-    "ranger": "5"
-   }
-  ],
-  "source": "Into the Net is worth up to 10 points in both classes.",
-  "notes": "Into the Net: European Green crab mitigation efforts in the Pacific Northwest, up to 10 points: 5 for deploying the new trap in the designated location and 5 for returning the old trap to the surface side of the pool (2027 SCOUT Manual, Task 1, p. 20; 2027 RANGER Manual, Task 1, pp. 24 to 25). The same items are worth the same points in both classes. Check the points before the event."
- },
- {
-  "kind": "bullets",
-  "kicker": "Exit ticket",
-  "title": "One sentence",
-  "bullets": [
-   "Name one thing the green crab changes in the bed",
-   "Name one thing your ROV must do to swap a trap"
-  ],
-  "notes": "Collect the worksheets or read the lines aloud."
- }
+  {
+    "kind": "bullets",
+    "kicker": "Warm-up",
+    "title": "A new animal arrives. Nothing here eats it.",
+    "bullets": [
+      "What happens next?",
+      "Talk to your partner"
+    ],
+    "notes": "Let them reach for rabbits in Australia or similar examples. The point is that growth with no limit is fast, and that is what the model in the going-further part makes visible."
+  },
+  {
+    "kind": "image",
+    "kicker": "The invader",
+    "title": "The European green crab",
+    "image": "/assets/img/rov2027/green-crab.jpg",
+    "alt": "A green crab seen from above on wet sand",
+    "credit": "Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons.",
+    "bullets": [
+      "Eats young clams and other shellfish",
+      "Digs in the bed and damages eelgrass",
+      "Changes the whole food web"
+    ],
+    "notes": "Paraphrase of the 2027 SCOUT Manual, p. 11: its burrowing and foraging disturb sediments and damage or uproot eelgrass, and its predation on native invertebrates can change coastal food webs. The shell is not always green; they range from green to brown to orange."
+  },
+  {
+    "kind": "bullets",
+    "pause": 15,
+    "kicker": "Worksheet, page 1",
+    "title": "Draw the food web",
+    "bullets": [
+      "Plankton, young clams, eelgrass, small fish",
+      "Draw the four arrows the sheet describes",
+      "Then add the green crab"
+    ],
+    "notes": "Walk around. Common slip: the arrow pointing from the eater to the food. The sheet says the arrow points the way the food goes. Do not show the next slide until the timer ends."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Predict",
+    "title": "Now triple the crabs",
+    "bullets": [
+      "What happens to the young clams?",
+      "What happens to the eelgrass?",
+      "What happens to the small fish?",
+      "Follow the arrows"
+    ],
+    "notes": "Clams go down (more eaten), eelgrass goes down (more digging), small fish go down because they hide in eelgrass. The last one is the second-step effect, and it is the one worth waiting for."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "The response",
+    "title": "Trap them and take them out",
+    "bullets": [
+      "Washington Fish and Wildlife works with more than 50 partners",
+      "Traps on the coast and in the Salish Sea",
+      "More than 2 million crabs removed as of June 30, 2026",
+      "It has to keep going"
+    ],
+    "notes": "2027 SCOUT Manual, p. 11. The partners include tribes, Washington Sea Grant, the U.S. Fish and Wildlife Service and NOAA. The figure is the manual's own."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "The mission",
+    "title": "Into the Net",
+    "bullets": [
+      "Deploy the new trap upright inside the yellow square: 5 points",
+      "Bring the old trap to the pool deck: 5 points",
+      "Each trap weighs under 10 N in water"
+    ],
+    "notes": "Scout: 2027 SCOUT Manual, pp. 21 to 22. Ranger: the same two items, 2027 RANGER Manual, p. 28. The yellow square is 40 cm. The new trap must be upright, no longer touching the ROV, completely inside the square, and stay there."
+  },
+  {
+    "kind": "image",
+    "kicker": "The prop",
+    "title": "What the trap looks like",
+    "image": "/assets/img/rov2027/prop-crab-trap.svg",
+    "alt": "A crab trap: a pipe frame covered in green mesh with a U-bolt on top",
+    "credit": "Our drawing, from the manual's description. Not to scale.",
+    "bullets": [
+      "A frame of 1/2 inch PVC",
+      "Green plastic mesh on every face",
+      "A U-bolt on top, in the center",
+      "The old and the new trap are identical"
+    ],
+    "notes": "From the manual's description (2027 SCOUT Manual, p. 21): both traps are 1/2 inch PVC with green plastic mesh covering all surfaces, with a #386 U-bolt at the top center as the carrying mechanism. The manual does not give the size in this section; our drawing does not claim one."
+  },
+  {
+    "kind": "image",
+    "kicker": "The area",
+    "title": "Old out, new in",
+    "image": "/assets/img/rov2027/layout-task-1-1.svg",
+    "alt": "Top-down sketch of the pool deck and the squares on the bottom, with the yellow square holding the old crab trap",
+    "credit": "Our sketch from the manual's text. Squares to scale with each other; their positions in the pool are not.",
+    "bullets": [
+      "The new trap starts on the surface",
+      "The old trap sits in the yellow square",
+      "Take the old one out, put the new one in"
+    ],
+    "notes": "The manual does not fix where the squares sit in a pool, so this layout is ours. The yellow square is 40 cm. Ask: which goes first, the old trap out or the new trap in? What would the ROV do with the old trap while it handles the new one?"
+  },
+  {
+    "kind": "bullets",
+    "pause": 5,
+    "kicker": "Design talk",
+    "title": "How do you swap a trap without dropping it?",
+    "bullets": [
+      "What does the U-bolt on top let you do?",
+      "What could knock the trap over?",
+      "Talk with your partner"
+    ],
+    "notes": "Five minutes of talk, no handout. Do not design the vehicle for them. Looking for: a hook or gripper that matches the U-bolt, approach from above, and what the thrusters do to a light object. Write their ideas on the board."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Going further",
+    "title": "Growth, then trapping",
+    "bullets": [
+      "Each cycle the crabs grow by a fraction r",
+      "Then trapping removes a fraction f",
+      "Next = Now × (1 + r) × (1 − f)",
+      "Start with 100 crabs and r = 0.5"
+    ],
+    "notes": "Going further. The numbers are made up for the model; they are not data about real crabs. Write the rule on the board and run one row by hand: 100 × 1.5 = 150, then with f = 0.2, 150 × 0.8 = 120. Scouts with some arithmetic can do this too."
+  },
+  {
+    "kind": "bullets",
+    "pause": 15,
+    "kicker": "Going further",
+    "title": "Fill in the table",
+    "bullets": [
+      "Three columns: f = 0, 0.2, 0.4",
+      "Five cycles each",
+      "Which one keeps the population from growing?"
+    ],
+    "notes": "Worksheet page 2. Calculators or a spreadsheet are fine. Then the Python on the sheet does the same thing. Answers are on the lesson page."
+  },
+  {
+    "kind": "chart",
+    "compact": true,
+    "kicker": "Going further",
+    "title": "Three trapping efforts",
+    "chart": {
+      "w": 460,
+      "h": 420,
+      "xmin": 0,
+      "xmax": 8,
+      "ymin": 0,
+      "ymax": 550,
+      "xticks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "yticks": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500
+      ],
+      "xlabel": "Trapping cycle",
+      "ylabel": "Crabs",
+      "invertY": false,
+      "series": [
+        {
+          "name": "no trapping",
+          "color": "#c0392b",
+          "pts": [
+            [
+              0,
+              100
+            ],
+            [
+              1,
+              150
+            ],
+            [
+              2,
+              225
+            ],
+            [
+              3,
+              338
+            ],
+            [
+              3.96,
+              500
+            ]
+          ]
+        },
+        {
+          "name": "20% trapped",
+          "color": "#b8860b",
+          "pts": [
+            [
+              0,
+              100
+            ],
+            [
+              1,
+              120
+            ],
+            [
+              2,
+              144
+            ],
+            [
+              3,
+              173
+            ],
+            [
+              4,
+              207
+            ],
+            [
+              5,
+              249
+            ],
+            [
+              6,
+              299
+            ],
+            [
+              7,
+              358
+            ],
+            [
+              8,
+              430
+            ]
+          ]
+        },
+        {
+          "name": "40% trapped",
+          "color": "#2a7ae2",
+          "pts": [
+            [
+              0,
+              100
+            ],
+            [
+              1,
+              90
+            ],
+            [
+              2,
+              81
+            ],
+            [
+              3,
+              73
+            ],
+            [
+              4,
+              66
+            ],
+            [
+              5,
+              59
+            ],
+            [
+              6,
+              53
+            ],
+            [
+              7,
+              48
+            ],
+            [
+              8,
+              43
+            ]
+          ]
+        }
+      ]
+    },
+    "bullets": [
+      "No trapping: it explodes",
+      "20 percent: still grows",
+      "40 percent: it shrinks",
+      "Where is the line between?"
+    ],
+    "notes": "Show after the table is done. The curve for no trapping leaves the top of the chart during cycle 4 (506 crabs) and reaches 2563 by cycle 8. The exact line is f = r / (1 + r) = 1/3 when r = 0.5. At 1/3 the population holds steady at 100."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Going further",
+    "title": "What the model leaves out",
+    "bullets": [
+      "Real crabs do not all grow at the same rate",
+      "Traps catch some places more than others",
+      "Crabs arrive from outside the trapped area",
+      "Trapping effort costs time and money"
+    ],
+    "notes": "Ask what they would add first. A model is useful because it is wrong in ways you can name. The manual says sustained monitoring and population control remain necessary (2027 SCOUT Manual, p. 11)."
+  },
+  {
+    "kind": "points",
+    "kicker": "Task 1.1: The Seagrass Field Championship",
+    "title": "Where the points are",
+    "col0": "What to do",
+    "rows": [
+      {
+        "item": "Into the Net: deploy the new crab trap into the yellow square",
+        "scout": "5"
+      },
+      {
+        "item": "Into the Net: return the old crab trap to the pool deck",
+        "scout": "5"
+      }
+    ],
+    "source": "Into the Net is worth up to 10 points in both classes.",
+    "notes": "Into the Net: European Green crab mitigation efforts in the Pacific Northwest, up to 10 points: 5 for deploying the new trap in the designated location and 5 for returning the old trap to the surface side of the pool (2027 SCOUT Manual, Task 1, p. 20; 2027 RANGER Manual, Task 1, pp. 24 to 25). The same items are worth the same points in both classes. Check the points before the event."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "Name one thing the green crab changes in the bed",
+      "Name one thing your ROV must do to swap a trap"
+    ],
+    "notes": "Collect the worksheets or read the lines aloud."
+  }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
 
@@ -799,7 +793,7 @@ function renderBullets(bullets, ranger) {
   return (
     <ul>
       {bullets.map((b, i) => (
-        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}{((ranger && i === bullets.length - 1) || (typeof b !== "string" && b.r)) && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</li>
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
       ))}
     </ul>
   );
@@ -966,7 +960,7 @@ function bulletsToText(bullets) {
 function OutlineCard({ slide, heading }) {
   return (
     <div className="outline-slide">
-      <h2>{heading}{slide.ranger && <span className="outline-tag">R: a little extra for Ranger</span>}</h2>
+      <h2>{heading}</h2>
       {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
       {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
       <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
@@ -1046,7 +1040,7 @@ function App() {
         </div>
         <div className="outline">
           <h1>{DECK_TITLE}</h1>
-          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen. Slides with a small Ranger note go a little further; Scout students can do them too.</p>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
           {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
         </div>
       </div>

@@ -15,7 +15,7 @@ extra_links:
 - Written from a brief another Claude drafted (2026-12-13). I checked every task fact against the 2027 SCOUT Manual and the RANGER task data in ranger2027-src, and cited printed pages, not PDF indexes. I did not run tools/check_content.py on this page.
 - The brief said the state had removed "well over 400,000" green crabs. The 2027 SCOUT Manual, p. 11, says more than 2 million as of June 30, 2026. I used the manual.
 - Everything in the slides, worksheets and this page is Claude's wording and Claude's made-up numbers. None of the numbers are measurements. Please read the speaker notes and the answer key before you use them.
-- Going-further parts carry a small Ranger note on the page, the slides and the worksheets (page 2). They are written so Scout students can do them too; the Print page 1 only button is there for short sessions.
+- Going-further parts are plain sections, written so Scout students can do them too (the small R marks that used to flag them were removed 2026-12-14); the Print page 1 only button is there for short sessions.
 - Photos come from Wikimedia Commons and are licensed CC BY 4.0 (credits are in the captions and in the notes at the end of the page). The drawings of props and areas are ours, from the manual's words, and are not to scale; they do not copy the manual's figures.
 - NGSS and California CS standards are NOT on this page. The brief suggested codes; I did not verify any of them. Suggested, unverified: MS-ESS2-6, MS-ETS1-1 (Scout); HS-ESS2-4 (Ranger); CA CS data standards for the Ranger extension (codes not looked up). Pull the verbatim text before anyone cites them.
 - Slides were viewed in headless Chrome (a few slides each). Worksheets were printed to PDF to check they are two pages. Nothing has been tried with students, and none of the lab steps were run.
@@ -29,8 +29,6 @@ extra_links:
 
 Floats are the Task 3 story. Before students build or code anything, they should know what a profiling float is for and why a robot with no propeller is the answer. This lesson is that story, taken from the Profiling Float slides, plus a graphic organizer to fill in as the slides go by. It needs no coding.
 
-<small>R marks a little extra for Ranger. Scouts can try it too.</small>
-
 <figure>
   <img src="https://learn.porttack.com/assets/img/cs50psets/argo-float-aranda.jpg" alt="A float on the deck of a research ship before it goes over the side" style="max-width: 100%; max-height: 420px; width: auto; height: auto;">
   <figcaption>An Argo float on a research ship before it goes over the side. Photo: Antti Leppanen, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/">via Wikimedia Commons</a>.</figcaption>
@@ -40,7 +38,7 @@ Floats are the Task 3 story. Before students build or code anything, they should
 
 **Scout.** The float completes two vertical profiles (surface to the bottom and back up) and records nine temperatures. How it moves does not change the points: a buoyancy engine or something else, such as motors and propellers. It can be autonomous (a program) or manual (a person on the deck), tethered to the surface either way, at most 50 cm tall and 18 cm across. ([2027 SCOUT Manual, Task 3, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27).)
 
-**Ranger also.** No airline or line to the surface, under 60 cm tall and 18 cm across. It checks in with the station, holds 2.0 m for 30 seconds, then reports pressure, temperature and light every 0.5 m on the way up. ([2027 RANGER Manual, Task 3, pp. 49 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=50).)<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Ranger also.** No airline or line to the surface, under 60 cm tall and 18 cm across. It checks in with the station, holds 2.0 m for 30 seconds, then reports pressure, temperature and light every 0.5 m on the way up. ([2027 RANGER Manual, Task 3, pp. 49 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=50).)
 
 ## If you were not in class
 
@@ -62,7 +60,7 @@ Students can:
 3. Describe one trip of a real float, from sinking to sending its data.
 4. Read a map, a growth chart and a comparison of two oceans, and say what each does and does not prove.
 5. Compare a real float with the float they will build.
-6. Write the float's code and a judge for its data in Python.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+6. Write the float's code and a judge for its data in Python.
 
 ## Materials
 
@@ -84,7 +82,7 @@ Students can:
 
 **Points (2 min).** Slide 16. Where Task 3's points are, for Scout and Ranger.
 
-**Going further (about 10 min).** Slides 17 and 18. Three simulated floats, and a link to the Python problem. Scouts can watch the simulation.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Going further (about 10 min).** Slides 17 and 18. Three simulated floats, and a link to the Python problem. Scouts can watch the simulation.
 
 **Exit ticket (3 min).** Slide 19.
 
@@ -104,7 +102,7 @@ Students can:
 
 1. Part 4: about 4,000 floats. The empty patches are whatever students see on the map; I did not check which they are. In 1997 there were about 15 floats and now about 4,000, and after about 2015 the number levels off. The deep Atlantic has a lot of oxygen and the deep North Pacific very little; the Pacific has more nitrate.
 2. Question 7: no. One float in each ocean is an example, not proof. Check with many more floats.
-3. Part 5, a real Argo float: changes depth with oil in a rubber bladder; steered by nobody; about 2 m long; measures temperature and salinity (some also oxygen, nitrate and chlorophyll); sends its data to a satellite. Our float (Scout): its design decides, a buoyancy engine or something else; steered by a program or by a person on the deck; at most 50 cm tall and 18 cm across; measures temperature; the data goes to the station and the judge. The Ranger row<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>: no tether, under 60 cm tall, also light, sends data packets to a station.
+3. Part 5, a real Argo float: changes depth with oil in a rubber bladder; steered by nobody; about 2 m long; measures temperature and salinity (some also oxygen, nitrate and chlorophyll); sends its data to a satellite. Our float (Scout): its design decides, a buoyancy engine or something else; steered by a program or by a person on the deck; at most 50 cm tall and 18 cm across; measures temperature; the data goes to the station and the judge. The Ranger row: no tether, under 60 cm tall, also light, sends data packets to a station.
 4. Words: 8 salinity; 9 vertical profile; 10 buoyancy engine; 11 data packet.
 5. Exit ticket: changing its volume, not its weight.
 
@@ -113,7 +111,7 @@ Students can:
 ## Going further
 
 - Do the [Reading the Water Column]({{ '/rov2027/task-3-reading-the-water-column/' | relative_url }}) lesson, which works out when a float sinks or rises, then the [Float Lab]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }}).
-- Open the [Profiling Float problem](https://learn.porttack.com/cs50-psets/float-profile/) and write the float's code and the judge in Python.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- Open the [Profiling Float problem](https://learn.porttack.com/cs50-psets/float-profile/) and write the float's code and the judge in Python.
 - Ask how many floats it would take to know whether the two-oceans difference is typical.
 
 Sources: [2027 SCOUT Manual, MATE ROV Competition, Task 3, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27). [2027 RANGER Manual, Task 3, pp. 49 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=50). Paraphrased. Slides adapted from the Profiling Float slides in the CS50 problem sets. Argo float photo: Antti Leppanen, CC BY 4.0, via Wikimedia Commons. Ocean currents video: NASA/Goddard Space Flight Center Scientific Visualization Studio. Float data: Argo, via Argovis.

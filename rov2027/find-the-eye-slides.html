@@ -728,7 +728,7 @@ function Stage({ slide, aspect, index }) {
   if (slide.kind === "points") {
     return (
       <div className={"stage compact points-stage " + arClass}>
-        <p className="kicker">{slide.kicker}{slide.ranger && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</p>
+        <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <PointsTable slide={slide} />
       </div>
@@ -737,7 +737,7 @@ function Stage({ slide, aspect, index }) {
   if (slide.kind === "embed") {
     return (
       <div className={"stage compact " + arClass}>
-        <p className="kicker">{slide.kicker}{slide.ranger && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</p>
+        <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <iframe className="embed-frame" src={slide.src} title={slide.title} style={{ height: slide.height || 470 }}></iframe>
       </div>
@@ -746,7 +746,7 @@ function Stage({ slide, aspect, index }) {
   if (slide.kind === "diagram") {
     return (
       <div className={"stage compact " + arClass}>
-        <p className="kicker">{slide.kicker}{slide.ranger && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</p>
+        <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <div className="diagram-row">
           <Diagram d={slide.diagram} />
@@ -758,7 +758,7 @@ function Stage({ slide, aspect, index }) {
   return (
     <div className={"stage " + arClass}>
       {slide.pause && <PauseBar minutes={slide.pause} slideKey={index} />}
-      <p className="kicker">{slide.kicker}{slide.ranger && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</p>
+      <p className="kicker">{slide.kicker}</p>
       <h1 className="slide-title">{slide.title}</h1>
       <div className="slide-body">{renderBullets(slide.bullets)}</div>
     </div>

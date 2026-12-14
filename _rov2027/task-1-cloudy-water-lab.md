@@ -15,7 +15,7 @@ extra_links:
 - Written from a brief another Claude drafted (2026-12-13). I checked every task fact against the 2027 SCOUT Manual and the RANGER task data in ranger2027-src, and cited printed pages, not PDF indexes. I did not run tools/check_content.py on this page.
 - The brief said the state had removed "well over 400,000" green crabs. The 2027 SCOUT Manual, p. 11, says more than 2 million as of June 30, 2026. I used the manual.
 - Everything in the slides, worksheets and this page is Claude's wording and Claude's made-up numbers. None of the numbers are measurements. Please read the speaker notes and the answer key before you use them.
-- Going-further parts carry a small Ranger note on the page, the slides and the worksheets (page 2). They are written so Scout students can do them too; the Print page 1 only button is there for short sessions.
+- Going-further parts are plain sections, written so Scout students can do them too (the small R marks that used to flag them were removed 2026-12-14); the Print page 1 only button is there for short sessions.
 - Photos come from Wikimedia Commons and are licensed CC BY 4.0 (credits are in the captions and in the notes at the end of the page). The drawings of props and areas are ours, from the manual's words, and are not to scale; they do not copy the manual's figures.
 - NGSS and California CS standards are NOT on this page. The brief suggested codes; I did not verify any of them. Suggested, unverified: MS-LS2-1, MS-LS1-6 (Scout); HS-LS2-5 (Ranger). Pull the verbatim text before anyone cites them.
 - Slides were viewed in headless Chrome (a few slides each). Worksheets were printed to PDF to check they are two pages. Nothing has been tried with students, and none of the lab steps were run.
@@ -26,13 +26,11 @@ extra_links:
 
 This is the hands-on companion to [Seagrass: Light and Clear Water]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}). The main lesson needs no materials; this one needs a glass and some milk. Oceanographers measure how clear water is by lowering a black and white disk until it vanishes. Here you turn that around: fix the thickness of water and change how cloudy it is.
 
-<small>R marks a little extra for Ranger. Scouts can try it too.</small>
-
 ## Key words
 
 - **Turbidity:** how cloudy water is. Tiny bits of silt or algae (here, milk) hang in it and scatter and block light, so less light gets through.
 - **Secchi disk:** a black and white disk lowered on a rope until the pattern vanishes. The depth where it vanishes is the **Secchi depth**.
-- **NTU:** Nephelometric Turbidity Units, the unit turbidity is reported in.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- **NTU:** Nephelometric Turbidity Units, the unit turbidity is reported in.
 
 ## If you were not in class
 
@@ -43,7 +41,7 @@ You can do this lesson on your own.
 3. Open the answer key below to check your own work. Where the lab asks for your own measurements, the key tells you what pattern to expect, not exact numbers.
 4. Tell your teacher one thing that surprised you.
 
-You need a clear straight-sided glass, a measuring cup, milk, a teaspoon, a ruler and a printer (print the worksheet at 100 percent so the target is the right size). Allow about 30 minutes for page 1. Page 2 needs a Pico and a light sensor.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+You need a clear straight-sided glass, a measuring cup, milk, a teaspoon, a ruler and a printer (print the worksheet at 100 percent so the target is the right size). Allow about 30 minutes for page 1. Page 2 needs a Pico and a light sensor.
 
 ## Learning goals
 
@@ -51,15 +49,15 @@ Students can:
 
 1. Measure how much cloudy water it takes to hide a pattern, and describe how that changes with the amount of milk, with numbers.
 2. Explain why cloudy water limits the light that reaches a plant on the bottom.
-3. Calibrate a light sensor against cups they know and read an unknown.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+3. Calibrate a light sensor against cups they know and read an unknown.
 
 ## Materials
 
 - [Slides]({{ '/rov2027/seagrass-lab-slides/' | relative_url }}). Nine slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/seagrass-lab-worksheet/' | relative_url }}). Page 1 is the lab. Page 2 is the sensor.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- [Worksheet]({{ '/rov2027/seagrass-lab-worksheet/' | relative_url }}). Page 1 is the lab. Page 2 is the sensor.
 - Per group or student: a clear straight-sided glass or jar (taller is better), a measuring cup, milk, a teaspoon, a ruler, and the printed target on worksheet page 1 (print at 100 percent).
 - For the real instrument, if you have a deep tank or a pool: a Secchi disk, which is a jar lid painted in black and white quarters, a washer or two underneath and a string marked every 5 cm.
-- For the sensor part: a Raspberry Pi Pico, an LED and a 330 ohm resistor, a photoresistor and a 10 kilohm resistor, a clear cup.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- For the sensor part: a Raspberry Pi Pico, an LED and a 330 ohm resistor, a photoresistor and a 10 kilohm resistor, a clear cup.
 
 ## The lab
 
@@ -78,7 +76,7 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 
 **What to expect and say it (10 min).** Slides 5 and 6.
 
-**Going further (about 20 min).** Slide 7 and worksheet page 2.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Going further (about 20 min).** Slide 7 and worksheet page 2.
 
 **Points (2 min).** Slide 8. The Ranger turbidity items; Scout has none.
 
@@ -91,7 +89,7 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 
 **Worksheet, page 1.** The numbers are the students' own, and I have not run this lab, so these are the expected pattern and not measured values. The more milk in the cup, the less water it takes to hide the pattern, so the height falls as the milk goes up. Doubling the milk should roughly halve the height, which makes milk times height come out about the same on each row (expect scatter of a third or so). That is light being absorbed and scattered as it passes through cloudy water. A good claim: the height dropped as the water got cloudier. Good evidence quotes two readings. Good reasoning says cloudy water blocks and scatters light, a plant on the bottom gets less of it, and it can only grow where enough light arrives.
 
-**Worksheet, page 2.** Student data. The reading should fall as milk rises, because milk scatters and absorbs the light before it reaches the sensor. Calibrating against known cups gives a scale to read an unknown against. For the NTU question: with a cup of known NTU, add it as a calibration point and draw a line, or a table, from reading to NTU.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Worksheet, page 2.** Student data. The reading should fall as milk rises, because milk scatters and absorbs the light before it reaches the sensor. Calibrating against known cups gives a scale to read an unknown against. For the NTU question: with a cup of known NTU, add it as a calibration point and draw a line, or a table, from reading to NTU.
 
 </details>
 
@@ -103,7 +101,7 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 
 ## A light sensor on a Pico
 
-The turbidity task asks for NTU and a level. At the competition the sample is water mixed with salt and milk ([2027 RANGER Manual, p. 27](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=28)). A cheap way to understand the idea is an LED on one side of a clear cup and a light sensor on the other. Milk blocks and scatters light, so the sensor reading falls as the water gets cloudier.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup> Wire the LED with its resistor from GP15 to ground, and a photoresistor from 3V3 to GP26 with a 10 kilohm resistor from GP26 to ground. This sketch is untested; it averages 20 readings:
+The turbidity task asks for NTU and a level. At the competition the sample is water mixed with salt and milk ([2027 RANGER Manual, p. 27](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=28)). A cheap way to understand the idea is an LED on one side of a clear cup and a light sensor on the other. Milk blocks and scatters light, so the sensor reading falls as the water gets cloudier. Wire the LED with its resistor from GP15 to ground, and a photoresistor from 3V3 to GP26 with a 10 kilohm resistor from GP26 to ground. This sketch is untested; it averages 20 readings:
 
 ```python
 from machine import ADC, Pin

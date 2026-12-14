@@ -16,7 +16,7 @@ extra_links:
 - Written from a brief another Claude drafted (2026-12-13). I checked every task fact against the 2027 SCOUT Manual and the RANGER task data in ranger2027-src, and cited printed pages, not PDF indexes. I did not run tools/check_content.py on this page.
 - The brief said the state had removed "well over 400,000" green crabs. The 2027 SCOUT Manual, p. 11, says more than 2 million as of June 30, 2026. I used the manual.
 - Everything in the slides, worksheets and this page is Claude's wording and Claude's made-up numbers. None of the numbers are measurements. Please read the speaker notes and the answer key before you use them.
-- Going-further parts carry a small Ranger note on the page, the slides and the worksheets (page 2). They are written so Scout students can do them too; the Print page 1 only button is there for short sessions.
+- Going-further parts are plain sections, written so Scout students can do them too (the small R marks that used to flag them were removed 2026-12-14); the Print page 1 only button is there for short sessions.
 - Photos come from Wikimedia Commons and are licensed CC BY 4.0 (credits are in the captions and in the notes at the end of the page). The drawings of props and areas are ours, from the manual's words, and are not to scale; they do not copy the manual's figures.
 - NGSS and California CS standards are NOT on this page. The brief suggested codes; I did not verify any of them. Suggested, unverified: MS-LS2-1, MS-LS2-5, MS-LS1-6 (Scout); HS-LS2-5, HS-LS2-7, HS-ETS1-3 (Ranger). Pull the verbatim text before anyone cites them.
 - Slides were viewed in headless Chrome (a few slides each). Worksheets were printed to PDF to check they are two pages. Nothing has been tried with students, and none of the lab steps were run.
@@ -29,9 +29,7 @@ extra_links:
 - The manual bans lasers in 2027 (from my notes on the 2027 changes). I did not re-check the page.
 -->
 
-Seagrass is the first thing in Task 1. The competition wants a team to collect seagrass and plant seedlings, and Ranger also surveys and measures the bed.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup> This lesson is the science behind all of it, and a first look at the design problem. Seagrass is a plant, so it needs light, and cloudy water takes the light away. It needs no materials. If you want a hands-on version, use the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}).
-
-<small>R marks a little extra for Ranger. Scouts can try it too.</small>
+Seagrass is the first thing in Task 1. The competition wants a team to collect seagrass and plant seedlings, and Ranger also surveys and measures the bed. This lesson is the science behind all of it, and a first look at the design problem. Seagrass is a plant, so it needs light, and cloudy water takes the light away. It needs no materials. If you want a hands-on version, use the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}).
 
 <figure>
   <img src="{{ '/assets/img/rov2027/eelgrass-quadrat.jpg' | relative_url }}" alt="A diver holding an orange frame over a bed of eelgrass on the seafloor" style="max-width: 100%; height: auto;">
@@ -43,13 +41,13 @@ Seagrass is the first thing in Task 1. The competition wants a team to collect s
 - **Turbidity:** how cloudy water is. Tiny bits of silt or algae hang in it and scatter and block light, so less light gets through. Clear water has low turbidity.
 - **Secchi disk:** a black and white disk lowered on a rope until you cannot see the pattern. The depth where it vanishes is the **Secchi depth**: deep in clear water, shallow in cloudy water.
 - **Eelgrass:** the seagrass of the Pacific Northwest, a flowering plant that grows in shallow water and needs light.
-- **NTU:** Nephelometric Turbidity Units, the unit turbidity is reported in. A bigger number is cloudier water.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- **NTU:** Nephelometric Turbidity Units, the unit turbidity is reported in. A bigger number is cloudier water.
 
 ## The task in the manual
 
 **Scout.** Collect two healthy seagrasses from a 30 cm green square, 5 points each. Plant two seedlings in each of two black 30 cm squares, 10 points. The seedlings are painted PVC tees and have to sit completely inside the square for the whole run. ([2027 SCOUT Manual, Task 1.1, pp. 20 to 21](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21).)
 
-**Ranger** collects one healthy seagrass (5 points) and plants the same four seedlings, in two squares attached to the transect rope. ([2027 RANGER Manual, Task 1.1, p. 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).) Ranger also surveys along an 8 m transect rope and shows the judge ten numbers (10 points), tells the judge the net change in green squares between last year's 10 by 10 grid and the grid on the bottom (5), takes off the turbidity cover (5) and reports the sample's turbidity in NTU and its level (5). ([2027 RANGER Manual, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).)<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Ranger** collects one healthy seagrass (5 points) and plants the same four seedlings, in two squares attached to the transect rope. ([2027 RANGER Manual, Task 1.1, p. 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).) Ranger also surveys along an 8 m transect rope and shows the judge ten numbers (10 points), tells the judge the net change in green squares between last year's 10 by 10 grid and the grid on the bottom (5), takes off the turbidity cover (5) and reports the sample's turbidity in NTU and its level (5). ([2027 RANGER Manual, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).)
 
 ## The props and the areas
 
@@ -98,12 +96,12 @@ Students can:
 2. Explain why a plant needs light, and why cloudy water limits how deep it can grow.
 3. Plot made-up survey data, draw a line by eye, and predict inside and beyond the data.
 4. Say what has to end up where (inside the black square, and staying there), and propose where a gripper would hold a seedling and why.
-5. Count green squares in two grids and say how much a bed recovered.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+5. Count green squares in two grids and say how much a bed recovered.
 
 ## Materials
 
 - [Slides]({{ '/rov2027/seagrass-slides/' | relative_url }}). Nineteen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/seagrass-worksheet/' | relative_url }}). Page 1 is the data and the evidence. Page 2 is the design question and a going-further part.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- [Worksheet]({{ '/rov2027/seagrass-worksheet/' | relative_url }}). Page 1 is the data and the evidence. Page 2 is the design question and a going-further part.
 - Pencils. Nothing else.
 
 ## The period
@@ -116,7 +114,7 @@ Students can:
 
 **The mission and the design question (12 min).** Slides 11 to 16: the points, a photo of real collecting, the props, where to grab a seedling, the colored squares and the rule that a seedling must be completely inside. Do not give them a design.
 
-**Going further (about 10 min).** Slide 17 and the bottom of worksheet page 2. Scouts can do it too if there is time.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Going further (about 10 min).** Slide 17 and the bottom of worksheet page 2. Scouts can do it too if there is time.
 
 **Points (2 min).** Slide 18. Where the Task 1.1 seagrass points are, for Scout and Ranger.
 
@@ -139,9 +137,9 @@ Students can:
 **Worksheet, page 2**
 
 1. and 2. Open. See the section above on grabbing a seedling. A good answer names a part, says why it is a good place (stiff, easy to reach, not covered in pipe cleaners) and names a real risk at release.
-3. Green squares last year: 34.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
-4. Green squares now: 52.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
-5. Net change: +18 (22 squares gained, 4 lost). The competition reports it as "seagrass recovery of 18 squares".<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+3. Green squares last year: 34.
+4. Green squares now: 52.
+5. Net change: +18 (22 squares gained, 4 lost). The competition reports it as "seagrass recovery of 18 squares".
 
 </details>
 
@@ -149,7 +147,7 @@ Students can:
 
 - Do the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}) to measure how cloudiness changes how far light gets through.
 - Sketch a gripper for one of the grab points. Which of the three squares' rules does it make hardest?
-- Ranger: the transect rope has ten numbers a camera must read. What would you need on the vehicle to read all ten?<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+- Ranger: the transect rope has ten numbers a camera must read. What would you need on the vehicle to read all ten?
 
 Sources: [2027 SCOUT Manual, MATE ROV Competition, Task 1.1, pp. 10 and 20 to 21](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=11). [2027 RANGER Manual, Task 1.1, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27). Paraphrased. Photos: Olivier Dugornay / Ifremer and Karim saari, CC BY 4.0, via Wikimedia Commons. Video: Washington State Department of Natural Resources, on YouTube.
 

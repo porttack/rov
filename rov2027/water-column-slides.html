@@ -389,7 +389,7 @@ const SLIDES = [
   "image": "/assets/img/rov2027/argo-float-deploy.jpg",
   "alt": "An Argo profiling float underwater with a diver beside it",
   "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons. An Argo profiling float during a deployment dive.",
-  "notes": "About 50 minutes. No materials: paper, pencils, a calculator and the slides. Hand out the worksheet face down. Slides with a small R at the end of the last line go a little further, for Ranger; Scout students can try them too. The hands-on version (a Cartesian diver and a layered tank) is a separate lesson. This goes with Why We Float: that one covers why floats exist, this one covers the data. The photo is an Argo float from Ifremer, the French ocean institute; the antenna on top is how a real float reports by satellite."
+  "notes": "About 50 minutes. No materials: paper, pencils, a calculator and the slides. Hand out the worksheet face down. The hands-on version (a Cartesian diver and a layered tank) is a separate lesson. This goes with Why We Float: that one covers why floats exist, this one covers the data. The photo is an Argo float from Ifremer, the French ocean institute; the antenna on top is how a real float reports by satellite."
  },
  {
   "kind": "bullets",
@@ -412,7 +412,6 @@ const SLIDES = [
    "Autonomous: 15 points per profile. Manual: 10",
    {
     "text": "Ranger also holds a depth and reports light",
-    "r": true
    }
   ],
   "notes": "Scout: 2027 SCOUT Manual, pp. 26 and 29. Nine temperatures are recorded at the surface, midwater on the way down, the bottom and midwater on the way up, for each profile, with the surface readings between them, within 4 degrees C of the station's sensor. Check the manual's points before telling students."
@@ -559,7 +558,6 @@ const SLIDES = [
  },
  {
   "kind": "chart",
-  "ranger": true,
   "compact": true,
   "kicker": "Going further",
   "title": "Light fades with depth",
@@ -640,7 +638,6 @@ const SLIDES = [
  },
  {
   "kind": "bullets",
-  "ranger": true,
   "pause": 15,
   "kicker": "Going further",
   "title": "Find the attenuation",
@@ -653,7 +650,6 @@ const SLIDES = [
  },
  {
   "kind": "bullets",
-  "ranger": true,
   "kicker": "Going further",
   "title": "Holding a depth",
   "bullets": [
@@ -726,7 +722,6 @@ const SLIDES = [
    {
     "text": "Write a float's brain and its judge in Python",
     "href": "https://learn.porttack.com/cs50-psets/float-profile/",
-    "r": true
    }
   ],
   "notes": "These are the Profiling Float slides and problem from the CS50 problem sets. The first ten slides are the story of real floats: a NASA video of ocean currents, a photo and cutaway of an Argo float, a map of about 4,000 floats, a growth chart, a chemistry and biology video, two floats compared, and the MATE Floats task. They are fine for Scout students to watch. Slides 11 to 15 and the problem page are Python: the float's decide function and a judge that scores the packets. That is the R part. Open the slides at slide 1 and let the first video play without talking."
@@ -816,7 +811,7 @@ function renderBullets(bullets, ranger) {
   return (
     <ul>
       {bullets.map((b, i) => (
-        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}{((ranger && i === bullets.length - 1) || (typeof b !== "string" && b.r)) && <sup className="rsup" title="A little extra for Ranger. Scouts can try it too.">R</sup>}</li>
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
       ))}
     </ul>
   );
@@ -983,7 +978,7 @@ function bulletsToText(bullets) {
 function OutlineCard({ slide, heading }) {
   return (
     <div className="outline-slide">
-      <h2>{heading}{slide.ranger && <span className="outline-tag">R: a little extra for Ranger</span>}</h2>
+      <h2>{heading}</h2>
       {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
       {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
       <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
@@ -1063,7 +1058,7 @@ function App() {
         </div>
         <div className="outline">
           <h1>{DECK_TITLE}</h1>
-          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen. Slides with a small Ranger note go a little further; Scout students can do them too.</p>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
           {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
         </div>
       </div>
