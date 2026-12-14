@@ -60,7 +60,7 @@ slvrov.porttack.com for as long as those links circulate.
 
 ## Layout, styles and standards
 
-- ROV 2027 lessons are the `rov2027` collection (`_rov2027/`, address `/rov2027/<name>/`, layout `lesson`).
+- ROV 2027 lessons are the `rov2027` collection (`_rov2027/`, address `/rov2027/<name>/`, layout `lesson`). There is no `/rov2027/` index (removed 2026-12-14, the user: a launch page makes the site deep). The lists are `/scout/` and `/ranger/` (`scout/index.md`, `ranger/index.md`), both built by `_includes/class-lessons.html` from a lesson's `classes:` front matter. `code: "2.3 / 2.4"` means Scout 2.3 and Ranger 2.4 (Scout first); a plain code is the same in both. Each entry shows Teach (lesson plan, slides) and Students (worksheet); a Ranger page uses `slides_ranger` when a lesson has one.
   Slides and other self-contained pages are plain files with a `permalink`. The old "Why We Float" lesson was
   retired on 2026-12-13 (its addresses under `/lessons/` forward to the 2027 float lesson); there is no
   "core lessons" collection now. If one returns, add a collection and a `pathways.yml` entry.

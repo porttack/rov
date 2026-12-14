@@ -1,0 +1,4 @@
+<nav class="class-tabs" aria-label="Choose your class">
+  <a href="{{ '/scout/' | relative_url }}"{% if include.cls == "scout" %} class="on" aria-current="page"{% endif %}>Scout</a>
+  <a href="{{ '/ranger/' | relative_url }}"{% if include.cls == "ranger" %} class="on" aria-current="page"{% endif %}>Ranger</a>
+</nav>

@@ -8,9 +8,9 @@
   item_label: "Session"
 
 - id: rov2027
-  title: "ROV 2027: This Year's Competition"
+  title: "ROV 2027"
   collection: rov2027
-  url: /rov2027/
+  url: /scout/
   item_label: "Lesson"
   nav: none
 

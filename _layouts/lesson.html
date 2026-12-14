@@ -13,7 +13,8 @@ layout: default
 {% if next_index < pathway_pages.size %}{% assign next_page = pathway_pages[next_index] %}{% endif %}
 
 <article class="lesson">
-  {% if pathway_meta %}<p class="pathway-back"><a href="{{ pathway_meta.url | relative_url }}">&larr; {{ pathway_meta.title }}</a></p>{% endif %}
+  {% if page.pathway == "rov2027" %}<p class="pathway-back">{% if page.classes contains "scout" %}<a href="{{ '/scout/' | relative_url }}">&larr; Scout lessons</a>{% endif %}{% if page.classes contains "scout" and page.classes contains "ranger" %} &nbsp;&middot;&nbsp; {% endif %}{% if page.classes contains "ranger" %}<a href="{{ '/ranger/' | relative_url }}">&larr; Ranger lessons</a>{% endif %}</p>
+  {% elsif pathway_meta %}<p class="pathway-back"><a href="{{ pathway_meta.url | relative_url }}">&larr; {{ pathway_meta.title }}</a></p>{% endif %}
   <p class="lesson-label">{% if page.label %}{{ page.label }}{% else %}{{ pathway_meta.item_label | default: "Lesson" }} {{ page.order }}{% endif %}</p>
   <h1>{{ page.title }}</h1>
   {% if page.draft %}<p class="draft-flag"><strong>Draft.</strong> This lesson is still being worked on and may change.</p>{% endif %}
