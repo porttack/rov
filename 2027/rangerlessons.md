@@ -12,9 +12,6 @@ Lessons for the Ranger class of the 2027 MATE ROV competition, **25 Years of Eng
 <div class="sim-pair" style="grid-template-columns: minmax(0, 32em);">
   <figure>
     <a href="https://rovsim.porttack.com/app/?mission=ranger2027beta&labels=on"><img src="{{ '/assets/img/rov2027/sim-ranger.jpg' | relative_url }}" alt="A six thruster ROV in a deep pool with task props on the floor"></a>
-    <figcaption>Ranger: a deeper pool and six thrusters.</figcaption>
   </figure>
 </div>
-<p class="rov-sub">Picture from the <a href="https://rovsim.porttack.com/">ROV Pool simulator</a>, a practice pool you can drive in your browser. The props and the pool layout are our best guess at the 2027 tasks.</p>
-
 {% include class-lessons.html cls="ranger" %}
