@@ -74,19 +74,19 @@ Students can:
 
 **Launch (8 min).** Slides 1 to 3. The NASA video of ocean currents, then "How do you measure something this big?" Part 1 of the organizer.
 
-**Meet the float (8 min).** Slides 4 and 5. A robot with no propeller, then the cutaway (down arrow). PAUSE: Parts 1 and 2.
+**Meet the float (8 min).** Slides 4 to 6. A robot with no propeller, then the cutaway, then PAUSE: Parts 1 and 2.
 
-**One trip (6 min).** Slides 6 and 7. The animation, then PAUSE: Part 3.
+**One trip (6 min).** Slides 7 and 8. The animation, then PAUSE: Part 3.
 
-**The data (14 min).** Slides 8 to 12. The map of about 4,000 floats, the growth chart, the chemistry and biology video, two oceans, then PAUSE: Part 4.
+**The data (14 min).** Slides 9 to 13. The map of about 4,000 floats, the growth chart, the chemistry and biology video, two oceans, then PAUSE: Part 4.
 
-**Our float (10 min).** Slides 13 and 14. The competition, then PAUSE: Part 5 and the words.
+**Our float (10 min).** Slides 14 and 15. The competition, then PAUSE: Part 5 and the words.
 
-**Points (2 min).** Slide 15. Where Task 3's points are, for Scout and Ranger.
+**Points (2 min).** Slide 16. Where Task 3's points are, for Scout and Ranger.
 
-**Going further (about 10 min).** Slides 16 and 17. Three simulated floats, and a link to the Python problem. Scouts can watch the simulation.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
+**Going further (about 10 min).** Slides 17 and 18. Three simulated floats, and a link to the Python problem. Scouts can watch the simulation.<sup style="font-size:0.7em;color:#8a929c;font-weight:600;" title="A little extra for Ranger. Scouts can try it too.">R</sup>
 
-**Exit ticket (3 min).** Slide 18.
+**Exit ticket (3 min).** Slide 19.
 
 ## Answer key
 

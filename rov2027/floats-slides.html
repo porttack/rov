@@ -234,18 +234,16 @@ const SLIDES = [
       "More volume: it rises. Less: it sinks",
       "Nobody steers it"
     ],
-    notes: "The photo is a real float on a research ship before it goes over the side. The key idea to plant: the float cannot swim. It only changes how heavy it is for its size, which is the same buoyancy idea as in our Reading the Water Column lesson. Press the down arrow for the cutaway: antenna at the top, and near the bottom a pump that moves oil in and out of a rubber bladder. Public domain cutaway from Wikimedia Commons. This is the diagram students label in Part 2.",
-    down: [
-      {
-        kind: "gallery",
-        kicker: "Inside",
-        title: "Where the buoyancy engine is",
-        images: [
-          { src: "https://learn.porttack.com/assets/img/cs50psets/argo-cutaway.png", caption: "A cutaway: antenna at the top. Near the bottom, a pump moves oil in and out of a rubber bladder. Public domain, via Wikimedia Commons." }
-        ],
-        notes: "Point at the pump and the bladder near the bottom. The MATE float is much smaller: under 18 cm across for both classes, and under 50 cm tall for Scout or 60 cm for Ranger."
-      }
-    ]
+    notes: "The photo is a real float on a research ship before it goes over the side. The key idea to plant: the float cannot swim. It only changes how heavy it is for its size, which is the same buoyancy idea as in our Reading the Water Column lesson. Next slide is the cutaway: antenna at the top, and near the bottom a pump that moves oil in and out of a rubber bladder. It is the diagram students label in Part 2.",
+  },
+  {
+    kind: "gallery",
+    kicker: "Inside",
+    title: "Where the buoyancy engine is",
+    images: [
+      { src: "https://learn.porttack.com/assets/img/cs50psets/argo-cutaway.png", caption: "A cutaway: antenna at the top. Near the bottom, a pump moves oil in and out of a rubber bladder. Public domain, via Wikimedia Commons." }
+    ],
+    notes: "Point at the pump and the bladder near the bottom. The MATE float is much smaller: under 18 cm across for both classes, and under 50 cm tall for Scout or 60 cm for Ranger."
   },
   {
     kind: "bullets",
@@ -297,26 +295,6 @@ const SLIDES = [
     videoId: "lXzwQOFJZ1w",
     caption: "A global array of robotic floats (GO-BGC). Muted. Click the video for sound.",
     notes: "These floats add oxygen, nitrate, chlorophyll and more. GO-BGC is the project the 2027 MATE Floats task is based on. If you only have time for one video after the opening, this is the one. Let it play a short while, then move on.",
-    down: [
-      {
-        kind: "video",
-        dark: true,
-        kicker: "A fun detail",
-        title: "A float that avoids icebergs",
-        videoId: "yYC2OPiu1Gw",
-        caption: "How a SOCCOM float detects ice. Muted. Click the video for sound.",
-        notes: "Short animation. Good for a curious class: a float rising under sea ice can hit the ice, so it checks the temperature on the way up and stays down when it senses ice above."
-      },
-      {
-        kind: "video",
-        dark: true,
-        kicker: "The Southern Ocean",
-        title: "SOCCOM: a fleet around Antarctica",
-        videoId: "30XfCTb6ja0",
-        caption: "SOCCOM brings a fleet of robotic floats to the Southern Ocean. Muted. Click the video for sound.",
-        notes: "SOCCOM put chemistry and biology floats around Antarctica, where ships rarely go. Only play this if there is time and interest."
-      }
-    ]
   },
   {
     kind: "compare",
@@ -1053,8 +1031,29 @@ function App() {
       else if (e.key === "f" || e.key === "F") toggleFullscreen();
       else if (e.key === "o" || e.key === "O") setMode("outline");
     }
+    // Touch: swipe left for the next slide, right for the previous. Swipes
+    // that start on a link, button, video or form field are left alone.
+    let touchStart = null;
+    function onTouchStart(e) {
+      if (mode !== "deck" || e.touches.length !== 1 || e.target.closest("a, button, iframe, input, textarea, select")) { touchStart = null; return; }
+      touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    }
+    function onTouchEnd(e) {
+      if (!touchStart) return;
+      const dx = e.changedTouches[0].clientX - touchStart.x;
+      const dy = e.changedTouches[0].clientY - touchStart.y;
+      touchStart = null;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+      if (dx < 0) next(); else prev();
+    }
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchend", onTouchEnd);
+    };
   }, [mode, next, prev, goDown, goUp]);
   function toggleFullscreen() {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
