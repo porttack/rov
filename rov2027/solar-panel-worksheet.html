@@ -1,0 +1,117 @@
+---
+title: "Solar Panel Pit Stop"
+permalink: /rov2027/solar-panel-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solar Panel Pit Stop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.6em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+<div class="tools"><p>Page 1 is the order and the scores. Page 2 is carrying and fitting, and a plan. Scouts do parts 1a, 1b and 3. The answer key is on the lesson page.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Solar Panel Pit Stop <small>Order and scores</small></h1>
+  <div class="rule">Scout swaps a damaged solar panel for a new one. Ranger switches the power off first, swaps the panel, then switches the power back on. The steps must go in this order.</div>
+  <h2>Part 1a. Scout: count the points</h2>
+  <div class="qs"><ol>
+    <li>Remove the damaged panel: <span class="blank w"></span> points. Install the new panel: <span class="blank w"></span> points. Total: <span class="blank w"></span></li>
+    <li>When is the new panel "installed"? Finish: no longer touching the ROV, and between <span class="blank ww"></span></li>
+  </ol></div>
+  <h2>Part 1b. Ranger: put the steps in order</h2>
+  <p class="small" style="margin:0 0 4px;">These seven steps are mixed up. Write 1 to 7 in the first column to show the order, then write the points for each step from the manual.</p>
+  <table class="tbl"><tr><th>Step</th><th>Order</th><th>Points</th></tr><tr><td style="text-align:left">Plug the power back in</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Turn the breaker handle 90 degrees</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Install the new panel</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Find the damaged area</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Pull the power plug</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Turn the handle back</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left">Remove the damaged panel</td><td><span class="blank" style="min-width:.4in"></span></td><td><span class="blank" style="min-width:.4in"></span></td></tr><tr><td style="text-align:left"><b>Total</b></td><td></td><td><span class="blank" style="min-width:.4in"></span></td></tr></table>
+  <h2>Part 2. What if it bumps? (Ranger)</h2>
+  <div class="rule">After you plug the power in and turn the handle back, both lights must stay on. If one goes out, you lose the 5 points for turning it on. You can earn them again by turning it back on.</div>
+  <div class="qs"><ol start="3">
+    <li>A team finishes all seven steps, then bumps the handle and the blue light goes out. Their score is <span class="blank w"></span></li>
+    <li>They turn the handle back and the light comes on. Now their score is <span class="blank w"></span></li>
+    <li>A different team does steps 1 to 5 only, then runs out of time. Their score is <span class="blank w"></span></li>
+  </ol></div>
+</div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Solar Panel Pit Stop <small>Carrying and fitting</small></h1>
+  <h2>Part 3. Will it fit? Can you lift it?</h2>
+  <p class="small" style="margin:0 0 4px;">The pipe sizes below are the usual outside sizes for PVC, not numbers from the manual. Measure the real pipe if you can.</p>
+  <div class="work">The two frame pipes are about <b>3.5 cm</b> apart. The panel's 2 inch pipe is about <b>6 cm</b> across. A panel weighs less than <b>10 N</b> in water. One kilogram weighs about 9.8 N.</div>
+  <div class="qs"><ol start="6">
+    <li>The panel's corrugated sheet is thin. Does it fit between the frame pipes? <span class="blank ww"></span></li>
+    <li>Does the 2 inch pipe fit between them? <span class="blank w"></span> What does it do instead?<div class="lines"><i></i><i></i></div></li>
+    <li>How many centimeters wider than the gap is the 2 inch pipe? <span class="blank w"></span> cm</li>
+    <li>10 N is about how many kilograms? <span class="blank w"></span> kg</li>
+    <li>Your vehicle can pull up with 25 N. Can it lift one panel? <span class="blank w"></span> About how much force is left over? <span class="blank w"></span> N</li>
+    <li>Why might you carry the panel by the U-bolt and not by the sheet?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Make a plan (both classes)</h2>
+  <p class="small" style="margin:0 0 4px;">Write the order your team would do the jobs of your class, and why. Say what tool on your vehicle holds the U-bolt.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i></div>
+  <div class="qs"><ol start="12">
+    <li>Which step would you practice first? Why?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>

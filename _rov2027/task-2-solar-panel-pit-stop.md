@@ -1,0 +1,134 @@
+---
+code: "2.1"
+label: "Task 2.1: Solar Panel Pit Stop"
+subtask: "Task 2.1: Solar Panel Pit Stop"
+title: "Solar Panel Pit Stop: Swap the Panel, Switch the Power"
+order: 1
+task: 2
+classes: [scout, ranger]
+slides: /rov2027/solar-panel-slides/
+slides_label: "Slides"
+subtitle: "One period: Scout swaps a solar panel for 20 points. Ranger does seven steps in order, switching the power off first, for 45. Order, scoring and what a bump costs, then fitting and lifting arithmetic. Two printable pages."
+source: original
+extra_links:
+  - { label: "Worksheet: order, scores, fitting and lifting (2 pages)", url: /rov2027/solar-panel-worksheet/ }
+---
+
+<!-- DRAFT NOTES (delete before publishing)
+- Written by Claude 2026-12-14. Task facts are from my reading of the 2027 SCOUT Manual (Task 2.1, printed pp. 23 to 24) and the 2027 RANGER Manual (Task 2.1, printed pp. 34 to 36; the points and the LED rule on p. 36). Paraphrased; no quote is over 25 words. I did not run tools/check_content.py.
+- The manual says both the breaker and the main power must be disconnected before the panel comes out, and both reconnected after, but it does not say which of each pair comes first. The sheet accepts either order for steps 2 and 3 and for steps 6 and 7.
+- Not from the manual: the outside sizes of PVC (about 6 cm for 2 inch, about 2.1 cm for 1/2 inch), and 1 kg = 9.8 N. The sheet says so on its face. Check real pipe.
+- The drawings (panel and frame, the seven steps, the breaker and plug) are ours. Which way the handle starts, and every shape and size, are guesses.
+- There is no photo and no video on this one. I did not look for any. A photo of a real damaged solar array on a spacecraft, and a video of a breaker or an ROV handling a plug, would help; the user decides.
+- Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
+-->
+
+In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop for a spacecraft's solar panel. A damaged panel comes out and a new one goes in. For Scout that is two jobs. For Ranger the power must be switched off first and on again afterward, so it is seven jobs that go in a set order.
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-solar-panel.svg' | relative_url }}" alt="A solar panel with a 2 inch pipe and a U-bolt on top, and a frame of two parallel pipes it fits between" style="max-width: 100%; height: auto;">
+  <figcaption>The panel and its frame. Our drawing from the manual's description; shapes and sizes are guesses.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/solar-pit-stop-order.svg' | relative_url }}" alt="Seven numbered boxes: find the damage, turn the breaker handle, pull the power plug, remove old panel, install new panel, plug power back in, turn the handle back" style="max-width: 100%; height: auto;">
+  <figcaption>The Ranger steps in order. Our drawing; the steps and points are from the manual.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/solar-breaker-plug.svg' | relative_url }}" alt="A breaker handle up with a blue light on and turned with the light off, and a plug in a socket with a green light on and out with the light off" style="max-width: 100%; height: auto;">
+  <figcaption>The breaker and the power plug, Ranger only. Our sketch; shapes and sizes are guesses.</figcaption>
+</figure>
+
+## The task in the manual
+
+Scout removes the damaged panel and carries it to the pool deck (10 points), then installs the new panel between two parallel pipes with its 2 inch pipe touching both (10 points). ([2027 SCOUT Manual, Task 2.1, pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24).)
+
+Ranger does these in order: find the damaged area, shown to the judge as black tape on a video screen (5); turn the breaker handle 90 degrees so a blue light goes out (5); pull the power plug so a green light goes out (5); remove the damaged panel (5); install the new panel (15); plug the power back in (5); turn the handle back so the blue light comes on (5). Both lights must stay on for the rest of the run, or the points for turning one on are lost until it is turned back on. A team may stop part way, do other tasks and return, as long as the order holds. ([2027 RANGER Manual, Task 2.1, pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35).)
+
+## If you were not in class
+
+You can do this lesson on your own.
+
+1. Click through the slides. Press N to see the speaker notes.
+2. Print the worksheet. Scouts do parts 1a, 1b and 3. Ranger students do all of it.
+3. Open the answer key below to check your work.
+4. Tell your teacher one thing that surprised you.
+
+You need a pencil and a calculator. Allow about 30 minutes.
+
+## Learning goals
+
+Students can:
+
+1. Say what each class does in Task 2.1 and what each step is worth.
+2. Put the Ranger steps in an order that follows the manual, and say why the power goes off first.
+3. Work out a score when a light is bumped off and turned back on.
+4. Say why the panel stops in its frame, and turn a force in newtons into kilograms.
+5. Choose which step to practice first and say why.
+
+## Materials
+
+- [Slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Worksheet]({{ '/rov2027/solar-panel-worksheet/' | relative_url }}). Two pages.
+- A calculator.
+
+## The period
+
+**Launch (10 min).** Slides 1 to 3. Why do you switch the power off before you fix something? Then the panel and its frame.
+
+**The jobs and the points (12 min).** Slides 4 to 7. Scout's two jobs, the Ranger order, the breaker and the plug, and the points table.
+
+**Order and scores (8 min).** Slide 8, PAUSE HERE, worksheet Part 1.
+
+**The lights must stay on (8 min).** Slides 9 and 10, PAUSE HERE, Part 2 (Ranger).
+
+**Carrying and fitting (8 min).** Slides 11 and 12, PAUSE HERE, Part 3.
+
+**Plan and exit (5 min).** Slides 13 and 14 and Part 4.
+
+## Answer key
+
+<details markdown="1">
+<summary>Show the answer key (check your own work first)</summary>
+
+**Part 1a.** 10 and 10, total 20. Installed means no longer touching the ROV and between the two parallel pipes (with the panel's 2 inch pipe touching both).
+
+**Part 1b.** Order and points:
+
+| Step | Order | Points |
+|---|---|---|
+| Find the damaged area | 1 | 5 |
+| Turn the breaker handle 90 degrees | 2 or 3 | 5 |
+| Pull the power plug | 3 or 2 | 5 |
+| Remove the damaged panel | 4 | 5 |
+| Install the new panel | 5 | 15 |
+| Plug the power back in | 6 or 7 | 5 |
+| Turn the handle back | 7 or 6 | 5 |
+| **Total** | | **45** |
+
+**Part 2.**
+
+3. 40. The bump costs the 5 points for turning the blue light on.
+4. 45. Turning the light back on earns them again.
+5. 35 (5 + 5 + 5 + 5 + 15).
+
+**Part 3.**
+
+6. Yes.
+7. No. The 2 inch pipe is about 6 cm across and the gap is about 3.5 cm, so it rests on top of the frame pipes, touching both. That is what the manual calls installed.
+8. About 2.5 cm.
+9. About 1 kg (10 / 9.8 = 1.02).
+10. Yes. 15 N is left over at least, since a panel weighs less than 10 N.
+11. Open. The U-bolt is built to be a handle, so it will not bend, and the sheet could crease or slip off a tool.
+
+**Part 4.** Open. Check that the order is legal (the power off before the panel comes out, the new panel in before the power goes back on) and that the tool named could really hold a U-bolt.
+
+</details>
+
+## Going further
+
+- Cut a strip of cardboard to model the panel and two dowels 3.5 cm apart to model the frame. Try to install the panel with a hook on your vehicle's arm.
+- Time each of the seven steps in a pool. Which two are the slowest? Is the install worth three times a normal step in time?
+
+Sources: [2027 SCOUT Manual, Task 2.1, pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24); [2027 RANGER Manual, Task 2.1, pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35). Paraphrased.
