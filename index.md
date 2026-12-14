@@ -2,29 +2,33 @@
 layout: home
 title: ROV
 ---
+<!--
+DRAFT NOTES, delete before publishing
+- Reorganized by Claude, 2026-12-13, at your direction: two curricula, the simulator, the competition links, and everything else under Elsewhere. The wording is mine; rewrite it in your own voice.
+- Checked today: both materovcompetition.org class pages load, and the two manual PDFs answer 200. The PDFs are direct links to MATE's file host, which can change; if one breaks, the class pages still list the current manuals.
+- The sentence about each class page listing more documents is from the two pages as they were today (Floats preview mission, competition briefing, scoring rubrics).
+-->
 
-Material for running an ROV program that is the same from one MATE competition
-year to the next. This site is being filled in.
+Material for running an ROV program, for the MATE ROV Competition.
 
-## ROV 2027: this year's competition
+## Curriculum
 
-[Lessons by task](/rov2027/) for the 2027 competition, with slides and printable worksheets, the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+- **[ROV 2027: lessons by task](/rov2027/).** Lessons for this year's competition, with slides and printable worksheets, plus the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+- **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks as text outlines, each with a link to the original slides. The [ROV Scout Journey](/rovmate/) is eleven sessions for a first team that use them, and [what to order](/rovmate/materials/) lists the kit.
 
-[RANGER 2027 Manual Navigator](/ranger2027/): a study aid for the 2027 Ranger manual, by topic, in our own words with page citations. It never shows the manual's text.
+## Practice
 
-## ROV Scout Journey
+- **[ROV Pool simulator](https://rovsim.porttack.com/).** Drive a practice ROV in your browser with the keyboard or a micro:bit or Pico, with missions for the Scout and Ranger tasks.
 
-[Eleven sessions for a first MATE ROV team](/rovmate/): build an AngelFish ROV from SeaMATE's kit, test it in the pool, then add a float, props, company roles and a final presentation. The teacher's plan, with [the library of MATE's slide decks](/rovmate/library/) and [what to order](/rovmate/materials/).
+## The competition
 
-## ROV Robotics (archive)
-
-[The studio program](/rovrobotics/): sprints, pool days, design decision records and 40 lesson cards on water physics, electricity, control, software and ocean science. It went unused and most of it is a rough draft, so it is kept here as an archive.
-
-## For the teacher
-
-[Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, by what a team has to do, with how finished each piece is.
+- **[RANGER 2027 Manual Navigator](/ranger2027/).** The Ranger manual by topic, in our own words with page citations. It never shows the manual's text.
+- **MATE's class pages:** [Scout](https://materovcompetition.org/scout) and [Ranger](https://materovcompetition.org/ranger). Each lists the manual, the Floats preview mission, the competition briefing and the scoring rubrics.
+- **The 2027 manuals (PDF, from MATE):** [Scout](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf) and [Ranger](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf). We link to them and do not copy them.
 
 ## Elsewhere
 
-- [SLV ROV: calendar, newsletter and year view](https://slvrov.porttack.com/)
-- [Learn: computer science and robotics pathways, and the standards alignment](https://learn.porttack.com/)
+- [SLV ROV](https://slvrov.porttack.com/): the program's calendar, newsletter and year view, and how the class runs.
+- [Learn](https://learn.porttack.com/): computer science and robotics pathways, and the standards alignment.
+- [ROV Robotics](/rovrobotics/) (archive): sprints, pool days, design decision records and 40 lesson cards. It went unused and most of it is a rough draft.
+- [Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, with how finished each piece is.
