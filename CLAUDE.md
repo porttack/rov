@@ -91,6 +91,14 @@ A static study aid at `/ranger2027/` for the MATE ROV Competition 2027 RANGER cl
 - Dev server port **4013** (`npm run dev`), verification server **4015** for this repo, never 4000. `puppeteer-core` is for scratch testing only and is not a dependency.
 - **Not done yet:** the real MATE PDF addresses in `config/pdfs.json` (still TODO, so citations are plain text, not links), the pair-projects slide deck (waits on the user's review of `PROJECTS-REVIEW.md`), and the open questions for MATE listed in `REVIEW.md` (Task 1 stated 125 points but its items add to 120; marketing display 60 vs 50; the float Game Plan points).
 
+## Privacy
+
+`privacy.md` (`/privacy/`) says what this site loads and stores: nothing stored in the browser, no cookies, forms or
+analytics, React and Babel from unpkg.com on the slide pages, and some files from learn.porttack.com. **Change that page
+first** before adding a form, analytics, a video embed, browser storage or a new outside host. It was written from an
+audit on 2026-12-13; re-run the check (every `<script src>`, `<link href>`, `<iframe>`, `fetch(` and `localStorage`) when
+a new kind of page arrives. The FERPA and children's wording is a legal claim copied from learn; the author owns it.
+
 ## Licensing, the part that is expensive to unwind
 
 - **Never mix sources on one page.** A page is entirely original or entirely
