@@ -1,0 +1,117 @@
+---
+title: "Cargo Docking"
+permalink: /rov2027/cargo-docking-worksheet/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cargo Docking</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1b1f23; --rule: #9aa0a6; --muted: #57606a; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .tools {
+    max-width: 8.5in; margin: 16px auto; padding: 12px 18px; background: #fff;
+    border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px;
+  }
+  .tools p { margin: 0 0 8px; color: var(--muted); }
+  .tools button {
+    padding: 8px 16px; font-size: 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff;
+  }
+  .sheet {
+    width: 8.5in; height: 11in; margin: 16px auto; background: #fff;
+    padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden;
+    page-break-after: always; break-after: page;
+  }
+  .namebar { display: flex; gap: 18px; margin: 0 0 6px; }
+  .fld { flex: 1 1 auto; border-bottom: 1.5px solid var(--ink); min-height: 0.32in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; }
+  .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 17pt; margin: 4px 0 4px; }
+  h1 small { font-size: 11pt; font-weight: 400; color: var(--muted); }
+  .rule { border: 2px solid var(--ink); border-radius: 6px; padding: 6px 10px; margin: 0 0 8px; font-size: 10.5pt; background: #f6f8fa; }
+  .rule b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .cols { display: flex; gap: 0.2in; align-items: flex-start; }
+  .cols .qs { flex: 1 1 auto; font-size: 10pt; }
+  .qs ol { margin: 0; padding-left: 1.6em; }
+  .qs li { margin: 0 0 7px; }
+  .blank { display: inline-block; border-bottom: 1px solid var(--ink); min-width: 0.5in; height: 1em; vertical-align: baseline; }
+  .blank.w { min-width: 1.2in; }
+  .blank.ww { min-width: 2in; }
+  .lines i { display: block; border-bottom: 1px solid var(--rule); height: 0.3in; }
+  .grid { display: block; flex: 0 0 auto; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .work { border: 1px dashed var(--rule); border-radius: 6px; padding: 5px 9px; margin: 4px 0 6px; font-size: 10pt; }
+
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    @page { size: letter; margin: 0.5in; }
+    .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; }
+  }
+
+  .tbl { border-collapse: collapse; margin: 4px 0 8px; font-size: 10pt; }
+  .tbl th, .tbl td { border: 1.2px solid var(--ink); padding: 3px 9px; min-width: 0.6in; height: 0.27in; text-align: center; }
+  .tbl th { background: #f6f8fa; }
+  .rg { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.05em; vertical-align: super; margin-left: 6px; color: #57606a; text-transform: uppercase; }
+  h2 { font-size: 12pt; margin: 8px 0 3px; }
+  body.p1only .sheet.ranger { display: none; }
+  @media print { body.p1only .sheet.ranger { display: none; } }
+</style>
+</head>
+<body>
+<div class="tools"><p>Page 1 is the points and the camera rules. Page 2 is steering by the tag, and a plan. Scouts do Part 1 (runs A and B) and Part 4. The answer key is on the lesson page.</p><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Cargo Docking <small>Points and the camera rules</small></h1>
+  <div class="rule">The vehicle carries a cargo payload to a docking bay and puts it in. Scout gets 10 points. Ranger gets 10 points by hand, or 20 if the program does it with the pilot's hands off. The payload must stay in. If it comes out the points are lost, and a team may put it back to get them again.</div>
+  <h2>Part 1. Score the runs</h2>
+  <div class="qs"><ol>
+    <li>Run A (Scout): the payload is carried into the port and released. Score: <span class="blank w"></span></li>
+    <li>Run B (Scout): the vehicle carries it to the port but it never goes in. Score: <span class="blank w"></span></li>
+    <li>Run C (Ranger): the pilot flies the payload into the bay by hand. Score: <span class="blank w"></span></li>
+    <li>Run D (Ranger): the pilot starts the program and takes hands off. The program puts the payload in. Score: <span class="blank w"></span></li>
+    <li>Run E (Ranger): as Run D, but the pilot touches the controls before the payload is in, and then flies it in by hand. Score: <span class="blank w"></span></li>
+    <li>Run F (Ranger): as Run D, but the payload bumps out near the end of the run and is never put back. Score: <span class="blank w"></span></li>
+    <li>Why is the program's run worth twice the pilot's?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 2. The camera rules (Ranger)</h2>
+  <p class="small" style="margin:0 0 4px;">A team may bring its own camera and bay. The pipe may be at most 4 inches across, the camera at least 15 cm inside it, the whole bay under 60 cm tall, and the base no more than 25 cm from the center of the pipe.</p>
+  <div class="qs"><ol start="8">
+    <li>The base is at most 25 cm from the center in every direction. How wide can it be across? <span class="blank w"></span> cm</li>
+    <li>The bay is 55 cm tall and the camera is 15 cm inside the top of the pipe. How far is the camera from the bottom of the bay? <span class="blank w"></span> cm</li>
+    <li>Why must the pipe be opaque, so the camera sees only through the port?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+</div>
+<div class="sheet">
+  <div class="namebar"><div class="fld">Name</div><div class="fld period">Period</div><div class="fld date">Date</div></div>
+  <h1>Cargo Docking <small>Steer by the tag</small></h1>
+  <h2>Part 3. Where is the tag? (Ranger)</h2>
+  <p class="small" style="margin:0 0 4px;">The numbers are made up for practice. Your own camera and tag will be different.</p>
+  <div class="work">The picture is <b>640</b> pixels wide, so the center is at x = <b>320</b>. A tag at x = 400 is 80 pixels to the right of the center. The program steers by <b>(tag x - 320) / 320</b>: positive means steer right, negative means steer left. A tag that is <b>40</b> pixels wide is 1 m away. Half the distance makes it twice as wide.</div>
+  <div class="qs"><ol start="11">
+    <li>The tag is at x = 400. Which way, and what is the steering number? <span class="blank w"></span> <span class="blank w"></span></li>
+    <li>The tag is at x = 250. Which way, and what is the steering number? <span class="blank w"></span> <span class="blank w"></span></li>
+    <li>The tag is at x = 320. What should the vehicle do about steering? <span class="blank w"></span></li>
+    <li>The tag is 80 pixels wide. How far away is it? <span class="blank w"></span> m</li>
+    <li>The tag is 20 pixels wide. How far away is it? <span class="blank w"></span> m</li>
+    <li>Write the program in plain words: what does it do when the tag is off to one side, and what does it do when the tag is centered but small?<div class="lines"><i></i><i></i><i></i></div></li>
+    <li>What should the program do if the tag goes out of the picture?<div class="lines"><i></i><i></i></div></li>
+  </ol></div>
+  <h2>Part 4. Make a plan (both classes)</h2>
+  <p class="small" style="margin:0 0 4px;">Say how your vehicle will carry the payload, how you will see the port, and what you will practice first.</p>
+  <div class="lines" style="margin:4px 0 8px;"><i></i><i></i><i></i><i></i></div>
+  <footer class="license-notice" style="margin: 2em 0 1em; padding-top: 0.7em; border-top: 1px solid rgba(128,128,128,.35); font-size: 0.9em; color: #57606a;"><p style="margin: 0;">By <a href="https://learn.porttack.com/">Eric Brown</a>. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p></footer>
+</div>
+</body>
+</html>
