@@ -343,7 +343,7 @@ table.checkoff {
 .rov-phase p { margin: 0 0 .5rem; color: #57606a; }
 .rov-sessions { list-style: none; margin: 0; padding: 0; }
 .rov-sessions li { margin: .25rem 0; }
-.rov-sessions .rov-num { display: inline-block; width: 1.9rem; height: 1.9rem; line-height: 1.9rem; margin-right: .5rem; text-align: center; border-radius: 50%; background: var(--c, #3a86c8); color: #fff; font-weight: 700; font-size: .85rem; }
+.rov-sessions .rov-num { display: inline-block; min-width: 1.9rem; height: 1.9rem; line-height: 1.9rem; padding: 0 .45rem; box-sizing: border-box; margin-right: .5rem; text-align: center; border-radius: 1rem; background: var(--c, #3a86c8); color: #fff; font-weight: 700; font-size: .85rem; }
 .rov-sessions .rov-sub { color: #57606a; font-size: .9rem; }
 .rov-back { margin: 0 0 1rem; }
 .rov-clock { width: 100%; border-collapse: collapse; margin: .5rem 0 1.2rem; font-size: .92rem; }
@@ -416,6 +416,20 @@ table.checkoff {
   figcaption { font-size: 0.85em; margin-top: 0.3em; }
 }
 @media (max-width: 40em) { .sim-pair { grid-template-columns: 1fr; } }
+
+h3.rov-sub-h { font-size: 1.05rem; font-weight: 600; margin: 1.2em 0 0.2em; color: #24292f; }
+
+.fig-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.8em;
+  margin: 1.2em 0;
+
+  figure { margin: 0; }
+  img { width: 100%; height: auto; }
+}
+
+.video-fig iframe { display: block; margin: 0 auto; border: 0; max-width: 100%; aspect-ratio: 16 / 9; height: auto; }
 
 .visually-hidden {
   position: absolute;

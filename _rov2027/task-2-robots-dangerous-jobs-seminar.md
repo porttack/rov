@@ -1,4 +1,6 @@
 ---
+code: "2"
+label: "Task 2: Zero-G Training Camp"
 title: "Robots and Dangerous Jobs: A Socratic Seminar on the Scout Manual"
 order: 2
 task: 2

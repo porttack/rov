@@ -1,4 +1,6 @@
 ---
+code: "3"
+label: "Task 3: The Vertical Game"
 title: "Float Lab: A Cartesian Diver and a Layered Tank"
 order: 3
 task: 3

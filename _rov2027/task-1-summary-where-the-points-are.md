@@ -1,4 +1,6 @@
 ---
+code: "1"
+label: "Task 1: every step and its points"
 title: "Task 1 Summary: Where the Points Are"
 order: 5
 task: 1

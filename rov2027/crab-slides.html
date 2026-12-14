@@ -416,6 +416,35 @@ const SLIDES = [
     "notes": "Paraphrase of the 2027 SCOUT Manual, p. 11: its burrowing and foraging disturb sediments and damage or uproot eelgrass, and its predation on native invertebrates can change coastal food webs. The shell is not always green; they range from green to brown to orange."
   },
   {
+    "kind": "gallery",
+    "kicker": "The invader",
+    "title": "Big and small",
+    "images": [
+      {
+        "src": "/assets/img/rov2027/crab-adult-hillewaert.jpg",
+        "caption": "An adult from the Belgian coast. Photo: Hans Hillewaert, CC BY-SA 4.0, via Wikimedia Commons."
+      },
+      {
+        "src": "/assets/img/rov2027/crab-juvenile-hand.jpg",
+        "caption": "A small one on someone's skin. Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons."
+      }
+    ],
+    "notes": "Two photos from Wikimedia Commons; the licences were read from Commons on 2026-12-14. The adult is a studio-style photo on black, so you can see the whole animal: the notched shell and the claws. The second photo is a small crab on a person's skin, so students can see how small they can be. The shell can be green, brown or orange. Ask: which one would a trap catch, and which one could slip through the mesh? (That is a question, not a fact from the manual.)"
+  },
+  {
+    "kind": "youtube",
+    "kicker": "In the field",
+    "title": "Green crabs and eelgrass",
+    "youtube": "LV-ZeeZad4w",
+    "credit": "Video: CBC News Newfoundland and Labrador, on YouTube. If it does not load, skip it.",
+    "bullets": [
+      "Look at the eelgrass",
+      "Look at the crabs",
+      "What do you think the crabs are doing there?"
+    ],
+    "notes": "A short news video titled \"What is eelgrass, and why is it crawling with green crabs?\" from CBC News NL, embedded from YouTube (youtube-nocookie). It is probably about Newfoundland and Labrador, not the Pacific Northwest. I have not watched it myself, only checked that it can be embedded, so watch it before class. If YouTube is blocked at school or the video will not load, skip it; nothing later depends on it. Ask students what they notice before telling them anything."
+  },
+  {
     "kind": "bullets",
     "pause": 15,
     "kicker": "Worksheet, page 1",
@@ -490,6 +519,52 @@ const SLIDES = [
       "Take the old one out, put the new one in"
     ],
     "notes": "The manual does not fix where the squares sit in a pool, so this layout is ours. The yellow square is 40 cm. Ask: which goes first, the old trap out or the new trap in? What would the ROV do with the old trap while it handles the new one?"
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "The trap swap",
+    "title": "One way to swap the traps",
+    "image": "/assets/img/rov2027/crab-trap-swap.svg",
+    "alt": "Three side views: the old trap sits in the yellow square on the bottom; the ROV lifts it to the pool deck; the ROV sets the new trap upright in the square",
+    "credit": "Our drawing, from the manual's description. One way to do it, not the only way. Not to scale.",
+    "bullets": [
+      "The old trap starts in the yellow square",
+      "Lift it out and put it on the pool deck: 5 points",
+      "Set the new one upright in the square: 5 points"
+    ],
+    "notes": "The manual gives the two tasks and what counts; it does not say how the ROV should carry the trap, so the drawing is only one picture of how it could go (2027 SCOUT Manual, Task 1, p. 21). The traps are identical, with a U-bolt at the top center as the carrying point. The sequence is a way to think about it, not a rule: the manual does not require the old trap to come out first."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "The trap swap",
+    "title": "What counts as deployed",
+    "image": "/assets/img/rov2027/crab-trap-placement.svg",
+    "alt": "Three top-down views of the yellow square: a trap completely inside counts; a trap over the pipe does not; a trap still touching the ROV does not",
+    "credit": "Our drawing, from the manual's definition. Not to scale.",
+    "bullets": [
+      "Upright",
+      "No longer touching the ROV",
+      "Completely inside the yellow pipe",
+      "And it stays there for the whole run"
+    ],
+    "notes": "From the manual's definition of a successful deployment: the new trap is no longer in contact with the ROV, completely inside the yellow PVC pipe of the designated location, and upright; it must stay in the area for the whole run, and if it comes out the points are lost but can be regained by putting it back (2027 SCOUT Manual, Task 1, p. 21). The drawing is ours."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "Try it",
+    "title": "The same area in our simulator",
+    "image": "/assets/img/rov2027/sim-task-1-1.jpg",
+    "alt": "A view into a practice pool: a white PVC frame ROV, colored squares on the floor, and a small dark trap in a pale square",
+    "credit": "Screenshot of our ROV Pool simulator (rovsim.porttack.com). The layout and the props are our guesses.",
+    "bullets": [
+      "The small dark can in the pale square is the simulator's old trap",
+      "The real trap is a mesh box with a U-bolt",
+      "The manual does not fix where things sit in the pool"
+    ],
+    "notes": "A screenshot from the Scout 2027 beta mission in the practice simulator. The simulator's crab trap is a plain can in a square, not the mesh box in the manual's description, and the pool layout is a floor plan we made up, because the manual gives sizes and colors but no layout. Open the simulator link on the lessons page to let students try the swap."
   },
   {
     "kind": "bullets",
@@ -870,6 +945,22 @@ function Stage({ slide, aspect, index }) {
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <PointsTable slide={slide} />
+      </div>
+    );
+  }
+  if (slide.kind === "gallery") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="slide-gallery-row">
+          {slide.images.map((im, i) => (
+            <div className="slide-gallery-item" key={i}>
+              <img src={im.src} alt="" />
+              <p className="caption">{im.caption}</p>
+            </div>
+          ))}
+        </div>
       </div>
     );
   }

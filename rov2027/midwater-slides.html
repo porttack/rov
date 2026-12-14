@@ -381,157 +381,235 @@ permalink: /rov2027/midwater-slides/
 const DECK_TITLE = "You Make the Call: Midwater Species";
 const LESSON_HREF = "/rov2027/task-1-midwater-you-make-the-call/";
 const SLIDES = [
- {
-  "kind": "title",
-  "kicker": "MATE ROV 2027, Task 1.2",
-  "title": "You Make the Call",
-  "subtitle": "Finding species in midwater video, by hand and by program",
-  "image": "/assets/img/rov2027/midwater-jelly.jpg",
-  "alt": "A transparent jellyfish with long tentacles in dark blue water",
-  "credit": "Photo: NOAA Office of Ocean Exploration and Research, public domain. A jellyfish (Halitrephes maasi) at about 1,200 m.",
-  "notes": "The task is a Ranger one, but the table and the checking idea are data skills Scout students can learn too. About 55 minutes. Nothing here uses MATE's video; their practice videos are on the Ranger class page, linked from the lesson. Worksheet page 1 is the table, page 2 is the program check."
- },
- {
-  "kind": "bullets",
-  "kicker": "Warm-up",
-  "title": "How would you count animals in a video of open water?",
-  "bullets": [
-   "Where would you look?",
-   "What would you write down?",
-   "Talk to your partner"
-  ],
-  "notes": "Let them describe their own method. Most will invent a list of times. That is the table the task wants."
- },
- {
-  "kind": "bullets",
-  "kicker": "The job",
-  "title": "Mark every species of interest",
-  "bullets": [
-   "A 45 second video",
-   "Make a table: first and last time each is seen",
-   "Program does it: 20 points. By hand: 10",
-   "Explain your program in writing: 5"
-  ],
-  "notes": "2027 RANGER Manual, Task 1.2, pp. 29 to 30. The program explanation is submitted before the event and a printed copy goes to the station. Check the exact wording of what counts as an autonomous run before the team decides how to build it."
- },
- {
-  "kind": "bullets",
-  "kicker": "The table",
-  "title": "First seen, last seen",
-  "bullets": [
-   "One row for each species",
-   "The first second you see it",
-   "The last second you see it"
-  ],
-  "notes": "Show a row on the board: Species A, first 4 s, last 33 s. Ask what you do if the animal leaves and comes back. The sheet's answer treats the first and the last time overall. Check the manual's exact rule."
- },
- {
-  "kind": "bullets",
-  "pause": 15,
-  "kicker": "Worksheet, page 1",
-  "title": "Build the table from a log",
-  "bullets": [
-   "A made-up log of sightings by second",
-   "Two species",
-   "Fill in first seen and last seen"
-  ],
-  "notes": "Answer: Species A first 4 s, last 33 s. Species B first 12 s, last 42 s."
- },
- {
-  "kind": "bullets",
-  "kicker": "Program or by hand",
-  "title": "A program decides with rules",
-  "bullets": [
-   "Brightness, size, color, movement",
-   "If a rule fits, call it a species",
-   "A rule you can explain is a classifier"
-  ],
-  "notes": "Start from rules students can say aloud. A rule such as bright, round and bigger than a threshold is a classifier. A trained model is also a classifier but it is harder to explain, which matters because the team must explain its program in writing."
- },
- {
-  "kind": "bullets",
-  "kicker": "Checking a program",
-  "title": "Four ways to be right or wrong",
-  "bullets": [
-   "True positive: both say yes",
-   "False positive: only the program says yes",
-   "False negative: only the person says yes",
-   "True negative: both say no"
-  ],
-  "notes": "The person's call is the reference. Define each with a clip: the program says there is an animal and the person agrees. Precision is true positives over all program yeses. Recall is true positives over all person yeses."
- },
- {
-  "kind": "bullets",
-  "pause": 15,
-  "kicker": "Worksheet, page 2",
-  "title": "Grade the program",
-  "bullets": [
-   "12 clips",
-   "Human call and program call for each",
-   "Mark TP, FP, FN or TN",
-   "Count, then work out precision and recall"
-  ],
-  "notes": "Answers: TP 5, FP 2, FN 1, TN 4. Precision 5 of 7, about 0.71. Recall 5 of 6, about 0.83. Accuracy 9 of 12, 0.75."
- },
- {
-  "kind": "bullets",
-  "kicker": "Which mistake costs more?",
-  "title": "Missed one, or called one that was not there",
-  "bullets": [
-   "The table wants every species of interest",
-   "A false positive adds a row that is wrong",
-   "A false negative leaves a row out",
-   "Which would you fix first?"
-  ],
-  "notes": "There is no single answer. Ask them to decide from the scoring: the points are for marking every species of interest, so missing one hurts, and so does a wrong extra row if the judge checks the table. Check the manual's wording on how the table is judged."
- },
- {
-  "kind": "bullets",
-  "kicker": "Write it down",
-  "title": "Explain your program",
-  "bullets": [
-   "What goes in: the video",
-   "What rule decides",
-   "How you tested it",
-   "What it gets wrong"
-  ],
-  "notes": "The written explanation is worth 5 points, 2027 RANGER Manual, p. 29. This outline is the same as the four things the worksheet exercised. The manual has a note about AI; read it with the team before anyone uses a trained model."
- },
- {
-  "kind": "points",
-  "kicker": "Task 1.2: Mid-water play by play (Ranger)",
-  "title": "Where the points are",
-  "col0": "What to do",
-  "rows": [
-   {
-    "item": "Mid-water Play by Play: develop the program",
-    "scout": "none",
-    "ranger": "5"
-   },
-   {
-    "item": "You Make the Call: identify the species with your program",
-    "scout": "none",
-    "ranger": "20"
-   },
-   {
-    "item": "You Make the Call: identify the species by hand",
-    "scout": "none",
-    "ranger": "10"
-   }
-  ],
-  "source": "Task 1.2 is a Ranger task. The Scout list for Task 1 has no mid-water item.",
-  "notes": "Task 1.2 Mid-water play by play: 5 points for developing the program, and up to 20 for identifying species in the transect, 20 if done autonomously and 10 if done manually (2027 RANGER Manual, Task 1, pp. 24 to 25). The Scout manual's Task 1 has no mid-water step (2027 SCOUT Manual, Task 1, p. 20). Check the points before the event."
- },
- {
-  "kind": "bullets",
-  "kicker": "Exit ticket",
-  "title": "One sentence",
-  "bullets": [
-   "What does your program get wrong first?",
-   "How would you find out?"
-  ],
-  "notes": "Collect the worksheets or read the lines aloud."
- }
+  {
+    "kind": "title",
+    "kicker": "MATE ROV 2027, Task 1.2",
+    "title": "You Make the Call",
+    "subtitle": "Finding species in midwater video, by hand and by program",
+    "image": "/assets/img/rov2027/midwater-jelly.jpg",
+    "alt": "A transparent jellyfish with long tentacles in dark blue water",
+    "credit": "Photo: NOAA Office of Ocean Exploration and Research, public domain. A jellyfish (Halitrephes maasi) at about 1,200 m.",
+    "notes": "The task is a Ranger one, but the table and the checking idea are data skills Scout students can learn too. About 55 minutes. Nothing here uses MATE's video; their practice videos are on the Ranger class page, linked from the lesson. Worksheet page 1 is the table, page 2 is the program check."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Warm-up",
+    "title": "How would you count animals in a video of open water?",
+    "bullets": [
+      "Where would you look?",
+      "What would you write down?",
+      "Talk to your partner"
+    ],
+    "notes": "Let them describe their own method. Most will invent a list of times. That is the table the task wants."
+  },
+  {
+    "kind": "youtube",
+    "dark": true,
+    "kicker": "The midwater",
+    "title": "The remarkable animals of the deep midwater",
+    "youtube": "Aqyk30L3E1A",
+    "credit": "Video: MBARI (Monterey Bay Aquarium Research Institute), on YouTube. If it does not load, skip it.",
+    "bullets": [
+      "The midwater is the open ocean, away from the surface and the bottom",
+      "Look for animals that are not marine snow"
+    ],
+    "notes": "An MBARI video, embedded from YouTube (youtube-nocookie). The manual describes the midwater as the vast volume of open ocean that is the largest habitat on Earth. I have not watched the video myself, only checked that it can be embedded, so watch it before class. If YouTube is blocked at school or it will not load, skip it; nothing later depends on it."
+  },
+  {
+    "kind": "gallery",
+    "kicker": "What the camera might see",
+    "title": "Three midwater animals",
+    "images": [
+      {
+        "src": "/assets/img/rov2027/midwater-vampire-squid.jpg",
+        "caption": "A young vampire squid among white particles. Monterey Bay National Marine Sanctuary, public domain, via Wikimedia Commons."
+      },
+      {
+        "src": "/assets/img/rov2027/midwater-siphonophore.jpg",
+        "caption": "A siphonophore eating a lanternfish. Photo: C. Anela Choy, Steven H. D. Haddock and Bruce H. Robison, CC BY-SA 4.0, via Wikimedia Commons."
+      },
+      {
+        "src": "/assets/img/rov2027/midwater-jelly.jpg",
+        "caption": "A jellyfish (Halitrephes maasi) at about 1,200 m. NOAA Office of Ocean Exploration and Research, public domain."
+      }
+    ],
+    "notes": "Three real midwater animals, as a way into the question: what counts as a species of interest? The manual's definition is any organism that is not marine snow, and the program does not have to name the species. Ask: what would a program have to notice to box each of these? Licences were read from Wikimedia Commons on 2026-12-14. These are not frames from MATE's video, which students get at the event."
+  },
+  {
+    "kind": "image",
+    "kicker": "What does not count",
+    "title": "Marine snow is not a species",
+    "image": "/assets/img/rov2027/marine-snow-noaa.jpg",
+    "alt": "Blue water with many small white streaks, which are particles of marine snow drifting past a moving camera",
+    "credit": "Photo: NOAA National Ocean Service, public domain, via Wikimedia Commons.",
+    "bullets": [
+      "White specks drifting by",
+      "Bits of dead matter and waste, sinking",
+      "The manual: no box around marine snow",
+      "Something that moves like an animal might be one"
+    ],
+    "notes": "Marine snow is made of biological material that has clumped together and sinks through the water. The streaks in this photo are the particles seen while the camera moves. The manual says the program should put a box around any species of interest but should not identify marine snow, and its example shows something that looks like marine snow but was called a possible species because of how it moved (2027 RANGER Manual, Task 1.2, pp. 28 to 29)."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "The job",
+    "title": "Mark every species of interest",
+    "bullets": [
+      "A 45 second video",
+      "Make a table: first and last time each is seen",
+      "Program does it: 20 points. By hand: 10",
+      "Explain your program in writing: 5"
+    ],
+    "notes": "2027 RANGER Manual, Task 1.2, pp. 29 to 30. The program explanation is submitted before the event and a printed copy goes to the station. Check the exact wording of what counts as an autonomous run before the team decides how to build it."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "The table",
+    "title": "First seen, last seen",
+    "bullets": [
+      "One row for each species",
+      "The first second you see it",
+      "The last second you see it"
+    ],
+    "notes": "Show a row on the board: Species A, first 4 s, last 33 s. Ask what you do if the animal leaves and comes back. The sheet's answer treats the first and the last time overall. Check the manual's exact rule."
+  },
+  {
+    "kind": "image",
+    "wide": true,
+    "kicker": "The task",
+    "title": "The screen and the table",
+    "image": "/assets/img/rov2027/midwater-screen-and-table.svg",
+    "alt": "A mock video screen with white specks of marine snow, two animals in green boxes and one possible animal in a yellow box, next to a table of first and last seen times",
+    "credit": "Our drawing. Only the 16 to 23 second example comes from the manual; the other numbers are made up.",
+    "bullets": [
+      "Green box: an animal for sure",
+      "Yellow box: maybe",
+      "No box on marine snow",
+      "The table: first seen, last seen"
+    ],
+    "notes": "The manual says the program should put a bounding box around each species of interest, may use different colors for definite and possible ones, and should output a table with the time each was shown. Its own example is a species first seen at 16 seconds and gone at 23 seconds, annotated in the definite column (2027 RANGER Manual, Task 1.2, pp. 28 to 29). The rest of the drawing is invented."
+  },
+  {
+    "kind": "bullets",
+    "pause": 15,
+    "kicker": "Worksheet, page 1",
+    "title": "Build the table from a log",
+    "bullets": [
+      "A made-up log of sightings by second",
+      "Two species",
+      "Fill in first seen and last seen"
+    ],
+    "notes": "Answer: Species A first 4 s, last 33 s. Species B first 12 s, last 42 s."
+  },
+  {
+    "kind": "youtube",
+    "dark": true,
+    "kicker": "People and programs",
+    "title": "Automating a 20-year survey of deep-sea animals",
+    "youtube": "jwt_JU3lhSo",
+    "credit": "Video: MBARI (Monterey Bay Aquarium Research Institute), on YouTube. If it does not load, skip it.",
+    "bullets": [
+      "A 20 year survey of deep-sea animals",
+      "The title says automating: what would a program do for the scientists?",
+      "Would its calls always match a person's?"
+    ],
+    "notes": "An MBARI video, embedded from YouTube (youtube-nocookie). Going by its title it is about automating the survey of deep-sea animals; I have not watched it myself, only checked that it can be embedded, so watch it before class and adjust the questions. If YouTube is blocked at school or it will not load, skip it. It is a good bridge to the next slide, where a program decides with rules."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Program or by hand",
+    "title": "A program decides with rules",
+    "bullets": [
+      "Brightness, size, color, movement",
+      "If a rule fits, call it a species",
+      "A rule you can explain is a classifier"
+    ],
+    "notes": "Start from rules students can say aloud. A rule such as bright, round and bigger than a threshold is a classifier. A trained model is also a classifier but it is harder to explain, which matters because the team must explain its program in writing."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Checking a program",
+    "title": "Four ways to be right or wrong",
+    "bullets": [
+      "True positive: both say yes",
+      "False positive: only the program says yes",
+      "False negative: only the person says yes",
+      "True negative: both say no"
+    ],
+    "notes": "The person's call is the reference. Define each with a clip: the program says there is an animal and the person agrees. Precision is true positives over all program yeses. Recall is true positives over all person yeses."
+  },
+  {
+    "kind": "bullets",
+    "pause": 15,
+    "kicker": "Worksheet, page 2",
+    "title": "Grade the program",
+    "bullets": [
+      "12 clips",
+      "Human call and program call for each",
+      "Mark TP, FP, FN or TN",
+      "Count, then work out precision and recall"
+    ],
+    "notes": "Answers: TP 5, FP 2, FN 1, TN 4. Precision 5 of 7, about 0.71. Recall 5 of 6, about 0.83. Accuracy 9 of 12, 0.75."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Which mistake costs more?",
+    "title": "Missed one, or called one that was not there",
+    "bullets": [
+      "The table wants every species of interest",
+      "A false positive adds a row that is wrong",
+      "A false negative leaves a row out",
+      "Which would you fix first?"
+    ],
+    "notes": "There is no single answer. Ask them to decide from the scoring: the points are for marking every species of interest, so missing one hurts, and so does a wrong extra row if the judge checks the table. Check the manual's wording on how the table is judged."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Write it down",
+    "title": "Explain your program",
+    "bullets": [
+      "What goes in: the video",
+      "What rule decides",
+      "How you tested it",
+      "What it gets wrong"
+    ],
+    "notes": "The written explanation is worth 5 points, 2027 RANGER Manual, p. 29. This outline is the same as the four things the worksheet exercised. The manual has a note about AI; read it with the team before anyone uses a trained model."
+  },
+  {
+    "kind": "points",
+    "kicker": "Task 1.2: Mid-water play by play (Ranger)",
+    "title": "Where the points are",
+    "col0": "What to do",
+    "rows": [
+      {
+        "item": "Mid-water Play by Play: develop the program",
+        "scout": "none",
+        "ranger": "5"
+      },
+      {
+        "item": "You Make the Call: identify the species with your program",
+        "scout": "none",
+        "ranger": "20"
+      },
+      {
+        "item": "You Make the Call: identify the species by hand",
+        "scout": "none",
+        "ranger": "10"
+      }
+    ],
+    "source": "Task 1.2 is a Ranger task. The Scout list for Task 1 has no mid-water item.",
+    "notes": "Task 1.2 Mid-water play by play: 5 points for developing the program, and up to 20 for identifying species in the transect, 20 if done autonomously and 10 if done manually (2027 RANGER Manual, Task 1, pp. 24 to 25). The Scout manual's Task 1 has no mid-water step (2027 SCOUT Manual, Task 1, p. 20). Check the points before the event."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "What does your program get wrong first?",
+      "How would you find out?"
+    ],
+    "notes": "Collect the worksheets or read the lines aloud."
+  }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
 
@@ -684,6 +762,22 @@ function Stage({ slide, aspect, index }) {
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <PointsTable slide={slide} />
+      </div>
+    );
+  }
+  if (slide.kind === "gallery") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="slide-gallery-row">
+          {slide.images.map((im, i) => (
+            <div className="slide-gallery-item" key={i}>
+              <img src={im.src} alt="" />
+              <p className="caption">{im.caption}</p>
+            </div>
+          ))}
+        </div>
       </div>
     );
   }

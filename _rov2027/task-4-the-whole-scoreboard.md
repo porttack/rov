@@ -1,4 +1,6 @@
 ---
+code: "all"
+label: "After the tasks"
 title: "The Whole Scoreboard: Where All the Points Are"
 order: 1
 task: 4

@@ -1,4 +1,7 @@
 ---
+code: "1.2"
+label: "Task 1.2 (Ranger): Mid-water Play by Play"
+subtask: "Task 1.2 (Ranger): Mid-water Play by Play"
 title: "You Make the Call: Finding Species in Midwater Video"
 order: 4
 task: 1
@@ -23,9 +26,45 @@ extra_links:
 - The log, the species and the 12 clips are made up. Species A and B are invented. I do not have MATE's video; their practice videos are on the Ranger class page (materovcompetition.org/ranger), so link there, do not copy.
 - I did not check how the manual wants a species that leaves and returns to be tabled. The sheet treats first and last seen overall. Check p. 30.
 - The manual has a note about AI. I did not re-read it for this lesson. Check it before anyone uses a trained model in the species program. The district filter blocks AI tools on student devices; do not plan a workaround. Rule-based programs are fine to start with and are easier to explain in the 5 point write-up.
+- Added 2026-12-14: pictures (vampire squid, siphonophore, marine snow; Wikimedia Commons, licences read from Commons that day), two MBARI videos from YouTube (not watched by me, only checked that they can be embedded; the second is chosen from its title), and a drawing of the screen and table (ours; only the 16 to 23 second example is the manual's). The deck went from 12 to 17 slides and the times grew by about 7 minutes, so the slide numbers and times below changed.
 -->
 
 The midwater task is the one place in Task 1 where the program matters more than the vehicle. Ranger teams mark every species of interest in a 45 second video and make a table of the first and last time each is seen. A program that does it autonomously scores 20 points, a person doing it by hand 10, and a written explanation of the program is worth 5. This lesson is about how you would know if your program is any good.
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Aqyk30L3E1A?rel=0" title="The remarkable animals of the deep midwater (MBARI)" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>The midwater, from MBARI (Monterey Bay Aquarium Research Institute), embedded from YouTube. If it does not load, skip it.</figcaption>
+</figure>
+
+<div class="fig-row">
+<figure>
+  <img src="{{ '/assets/img/rov2027/midwater-vampire-squid.jpg' | relative_url }}" alt="A young vampire squid in dark blue water with small white particles around it" style="max-width: 100%; height: auto;">
+  <figcaption>A young vampire squid among white particles. Monterey Bay National Marine Sanctuary, public domain, <a href="https://commons.wikimedia.org/wiki/File:MBNMS_juvenile_vampire_squid_(49041024167).jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/midwater-siphonophore.jpg' | relative_url }}" alt="An orange siphonophore with a long fringed body in black water" style="max-width: 100%; height: auto;">
+  <figcaption>A siphonophore eating a lanternfish. Photo: C. Anela Choy, Steven H. D. Haddock and Bruce H. Robison, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Physonect_siphonophore_feeding_on_a_lanternfish.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/midwater-jelly.jpg' | relative_url }}" alt="A transparent jellyfish with long tentacles in dark blue water" style="max-width: 100%; height: auto;">
+  <figcaption>A jellyfish (<em>Halitrephes maasi</em>) at about 1,200 m. NOAA Office of Ocean Exploration and Research, public domain.</figcaption>
+</figure>
+</div>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/marine-snow-noaa.jpg' | relative_url }}" alt="Blue water with many small white streaks, which are particles of marine snow drifting past a moving camera" style="max-width: 100%; height: auto;">
+  <figcaption>Marine snow, the white specks: bits of dead matter that sink through the water. The manual says not to box them. Photo: NOAA National Ocean Service, public domain, <a href="https://commons.wikimedia.org/wiki/File:Marinesnow-splash.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/midwater-screen-and-table.svg' | relative_url }}" alt="A mock video screen with white specks of marine snow, two animals in green boxes and one possible animal in a yellow box, next to a table of first and last seen times" style="max-width: 100%; height: auto;">
+  <figcaption>What the video and the table might look like. Our drawing; only the 16 to 23 second example comes from the manual. Not MATE's video.</figcaption>
+</figure>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jwt_JU3lhSo?rel=0" title="Automating a 20-year survey of deep-sea animals (MBARI)" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>Another MBARI video, embedded from YouTube, about automating a survey of deep-sea animals. If it does not load, skip it.</figcaption>
+</figure>
 
 ## The task in the manual
 
@@ -54,26 +93,26 @@ Students can:
 
 ## Materials
 
-- [Slides]({{ '/rov2027/midwater-slides/' | relative_url }}). Twelve slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Slides]({{ '/rov2027/midwater-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/midwater-worksheet/' | relative_url }}). Two pages.
 - A calculator.
 - MATE's midwater practice videos on the [Ranger class page](https://materovcompetition.org/ranger) (link, do not copy). Use one to let the class try the human version for a few minutes if there is time.
 
 ## The period
 
-**Launch (5 min).** How would you count animals in a video of open water? Let them invent the table.
+**Launch (8 min).** Slides 1 to 3. How would you count animals in a video of open water? Let them invent the table, then play the MBARI video.
 
-**The task (5 min).** Slides 3 and 4.
+**The task (8 min).** Slides 4 to 7: three midwater animals, marine snow, then marking every species of interest and first seen, last seen.
 
-**Table from a log (15 min).** Slide 5 and worksheet page 1.
+**Table from a log (15 min).** Slides 8 and 9 and worksheet page 1. Slide 8 shows the screen and the table.
 
-**Rules and classifiers (10 min).** Slide 6. A program decides with rules.
+**Rules and classifiers (12 min).** Slides 10 and 11. The second video, then a program decides with rules.
 
-**Grading a program (15 min).** Slides 7 and 8 and page 2.
+**Grading a program (15 min).** Slides 12 and 13 and page 2.
 
-**Which mistake costs more (5 min).** Slide 9.
+**Which mistake costs more (5 min).** Slide 14.
 
-**The write-up, points and exit ticket (7 min).** Slides 10 to 12. Slide 11 shows where Task 1.2's points are.
+**The write-up, points and exit ticket (7 min).** Slides 15 to 17. Slide 16 shows where Task 1.2's points are.
 
 ## Answer key
 

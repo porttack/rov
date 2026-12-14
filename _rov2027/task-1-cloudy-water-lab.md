@@ -1,4 +1,7 @@
 ---
+code: "1.1"
+label: "Task 1.1: The Seagrass Field Championship"
+subtask: "Task 1.1: The Seagrass Field Championship"
 title: "Cloudy Water Lab: How Much Cloudy Water Hides a Pattern?"
 order: 2
 task: 1

@@ -1,4 +1,6 @@
 ---
+code: "3"
+label: "Task 3: The Vertical Game"
 title: "Reading the Water Column: Density, Temperature and a Float"
 order: 2
 task: 3

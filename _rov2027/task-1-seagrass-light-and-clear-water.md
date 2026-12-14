@@ -1,4 +1,7 @@
 ---
+code: "1.1"
+label: "Task 1.1: The Seagrass Field Championship"
+subtask: "Task 1.1: The Seagrass Field Championship"
 title: "Seagrass: Light and Clear Water"
 order: 1
 task: 1

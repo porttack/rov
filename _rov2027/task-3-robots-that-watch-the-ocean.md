@@ -1,4 +1,6 @@
 ---
+code: "3"
+label: "Task 3: The Vertical Game"
 title: "Robots That Watch the Ocean: Real Floats and Ours"
 order: 1
 task: 3

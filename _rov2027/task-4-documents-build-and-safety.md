@@ -1,4 +1,6 @@
 ---
+code: "all"
+label: "After the tasks"
 title: "Documents, Build and Safety: Points You Can Earn or Lose"
 order: 2
 task: 4

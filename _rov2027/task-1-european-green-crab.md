@@ -1,4 +1,7 @@
 ---
+code: "1.1"
+label: "Task 1.1: The Seagrass Field Championship"
+subtask: "Task 1.1: The Seagrass Field Championship"
 title: "European Green Crab: Food Webs and Traps"
 order: 3
 task: 1
@@ -22,6 +25,7 @@ extra_links:
 - Sources: 2027 SCOUT Manual, Task 1.1 (Into the Net), printed pp. 21 to 22, background p. 11. 2027 RANGER Manual, Task 1.1, p. 28.
 - The food web is simplified on purpose. I did not check it against a source for a Puget Sound bed; the arrows are the ones the manual's background supports (crabs eat native invertebrates and damage eelgrass) plus ordinary ecology (clams filter plankton, small fish shelter in eelgrass). Check them with a biologist if a judge might ask.
 - The model in the Ranger section uses made-up numbers (r = 0.5, 100 crabs). It is not about real crabs.
+- Added 2026-12-14: two more crab photos (Wikimedia Commons; licences read from Commons that day), a YouTube video (CBC News NL; not watched by me, only checked that it can be embedded), and three drawings of the trap swap and what counts (ours, from the manual's description, not to scale), plus a simulator screenshot (the simulator's trap is a guess). The trap weight in the trap drawing now says 10 N for Scout and 15 N for Ranger, which is what the two manuals say. The deck went from 16 to 21 slides, so the slide numbers below changed.
 -->
 
 The invasive European green crab is why Task 1 has a crab trap in it. It eats young shellfish and damages eelgrass, so it links straight back to the seagrass lesson.
@@ -29,6 +33,22 @@ The invasive European green crab is why Task 1 has a crab trap in it. It eats yo
 <figure>
   <img src="{{ '/assets/img/rov2027/green-crab.jpg' | relative_url }}" alt="A green crab seen from above on wet sand" style="max-width: 100%; height: auto;">
   <figcaption>A European green crab (<em>Carcinus maenas</em>). Photo: Ian Manning, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Carcinus_maenas_117608202.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<div class="fig-row">
+<figure>
+  <img src="{{ '/assets/img/rov2027/crab-adult-hillewaert.jpg' | relative_url }}" alt="An adult green crab on a black background, seen from above, with one claw raised" style="max-width: 100%; height: auto;">
+  <figcaption>An adult, from the Belgian coast. Photo: Hans Hillewaert, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/crab-juvenile-hand.jpg' | relative_url }}" alt="A small crab on a fingertip, seen from above" style="max-width: 100%; height: auto;">
+  <figcaption>A small one on someone's skin. Photo: Ian Manning, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Carcinus_maenas_174344087.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+</div>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LV-ZeeZad4w?rel=0" title="Green crabs and eelgrass (CBC News Newfoundland and Labrador)" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>A news video from CBC News Newfoundland and Labrador about eelgrass and green crabs, embedded from YouTube. It is probably about Newfoundland, not the Pacific Northwest. If it does not load, skip it.</figcaption>
 </figure>
 
 <figure>
@@ -39,6 +59,21 @@ The invasive European green crab is why Task 1 has a crab trap in it. It eats yo
 <figure>
   <img src="{{ '/assets/img/rov2027/layout-task-1-1.svg' | relative_url }}" alt="Top-down sketch of the pool deck and the squares on the bottom, with the yellow square holding the old crab trap" style="max-width: 100%; height: auto;">
   <figcaption>The area, as a top-down sketch. The squares are to scale with each other; where they sit in the pool is not.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/crab-trap-swap.svg' | relative_url }}" alt="Three side views: the old trap sits in the yellow square on the bottom; the ROV lifts it to the pool deck; the ROV sets the new trap upright in the square" style="max-width: 100%; height: auto;">
+  <figcaption>One way to swap the traps. Our drawing from the manual's description; the manual does not say how to carry the trap. Not to scale.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/crab-trap-placement.svg' | relative_url }}" alt="Three top-down views of the yellow square: a trap completely inside counts; a trap over the pipe does not; a trap still touching the ROV does not" style="max-width: 100%; height: auto;">
+  <figcaption>What counts as deployed, from the manual's definition: upright, completely inside the yellow pipe, and no longer touching the ROV. Our drawing, not to scale.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/sim-task-1-1.jpg' | relative_url }}" alt="A view into a practice pool: a white PVC frame ROV, colored squares on the floor, and a small dark trap in a pale square" style="max-width: 100%; height: auto;">
+  <figcaption>The same area in our <a href="https://rovsim.porttack.com/app/?mission=scout2027beta&amp;labels=on">practice simulator</a>. The simulator's trap is a plain can, not the mesh box, and the layout is our guess.</figcaption>
 </figure>
 
 ## The task in the manual
@@ -70,7 +105,7 @@ Students can:
 
 ## Materials
 
-- [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Sixteen slides. Slides 11 to 14 go a little further. Add `?outline=1` for the speaker notes.
+- [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Twenty-one slides. Slides 16 to 19 go a little further. Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/crab-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
 - Pencils. A calculator or spreadsheet for Ranger. Python for the last part of page 2.
 
@@ -78,19 +113,19 @@ Students can:
 
 **Launch (5 min).** Slides 1 and 2. A new animal arrives and nothing eats it. What happens?
 
-**The crab (5 min).** Slide 3. Paraphrase the manual: its digging and feeding disturb the bottom and damage or uproot eelgrass, and its eating of native invertebrates can change the food web.
+**The crab (8 min).** Slides 3 to 5: the photo, a big one and a small one, and a short video. Paraphrase the manual: its digging and feeding disturb the bottom and damage or uproot eelgrass, and its eating of native invertebrates can change the food web.
 
-**Food web (15 min).** Slides 4 and 5 and worksheet page 1, parts 1 to 6. The arrow points the way the food goes. The common slip is the opposite direction.
+**Food web (15 min).** Slides 6 and 7 and worksheet page 1, parts 1 to 6. The arrow points the way the food goes. The common slip is the opposite direction.
 
-**The response (5 min).** Slide 6. More than 50 partners, traps on the coast and in the Salish Sea, and more than 2 million crabs removed as of June 30, 2026 ([2027 SCOUT Manual, p. 11](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=12)).
+**The response (5 min).** Slide 8. More than 50 partners, traps on the coast and in the Salish Sea, and more than 2 million crabs removed as of June 30, 2026 ([2027 SCOUT Manual, p. 11](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=12)).
 
-**The trap swap (10 min).** Slides 7 to 10, then question 7 on the sheet. The mission, the trap, the area, and a design talk. Do not design it for them.
+**The trap swap (15 min).** Slides 9 to 15, then question 7 on the sheet. The mission, the trap, the area, one way to swap the traps, what counts as deployed, our simulator, and a design talk. Do not design it for them.
 
-**Going further (about 30 min).** Slides 11 to 14 and page 2. Scouts with some arithmetic can do it too.
+**Going further (about 30 min).** Slides 16 to 19 and page 2. Scouts with some arithmetic can do it too.
 
-**Points (2 min).** Slide 15. Where Into the Net's points are.
+**Points (2 min).** Slide 20. Where Into the Net's points are.
 
-**Exit ticket (3 min).** Slide 16.
+**Exit ticket (3 min).** Slide 21.
 
 ## Answer key
 

@@ -1,4 +1,7 @@
 ---
+code: "2.2 / 2.3"
+label: "Task 2.2 (Scout) and 2.3 (Ranger): Video Review"
+subtask: "Task 2.2 (Scout) and 2.3 (Ranger): Video Review"
 title: "Find the Eye: From x and y to Latitude and Longitude"
 order: 1
 task: 2
