@@ -20,9 +20,27 @@ source: original
 - Not run with students.
 - Scout has Tasks 2.1 to 2.4 (50 points); Ranger has 2.1 to 2.6 (155 points). The numbers do not line up: Scout 2.2 Video Review is Ranger 2.3.
 - The 2.6 autonomous tiers are summarized from the task list and the navigator data; read the full description before the team relies on them.
+- Added 2026-12-14: three prop drawings (the solar panel and its frame, the cargo payload and the docking bay, the SGANT and its port) and a slide for each in both decks. They follow the 2027 SCOUT Manual's descriptions (pp. 23 to 26). I did not read the Ranger-only Task 2 props (the breaker and LEDs, the dropped tool, the loss-of-communications task), so they are not drawn. Which end of the payload goes into the bay, and the exact shapes, are guesses.
 -->
 
 This is the summary of Task 2, Zero-G Training Camp: From Sea to Space. It names every step the way the manual does, with its points. Scout and Ranger have separate slides and tables.
+
+## The props
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-solar-panel.svg' | relative_url }}" alt="A solar panel with a 2 inch pipe and a U-bolt on top, and a frame of two parallel pipes it fits between" style="max-width: 100%; height: auto;">
+  <figcaption>Task 2.1: the solar panel and its frame. Our drawing from the manual's description; shapes and sizes are guesses.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-cargo-docking.svg' | relative_url }}" alt="A cargo payload made of a thick pipe and a thin pipe with a rope, and a docking bay: a 2 inch pipe with a funnel at the top" style="max-width: 100%; height: auto;">
+  <figcaption>Catch the Pass (Scout 2.3, Ranger 2.4): the cargo payload and the docking bay. Our drawing; which end goes in is a guess.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-sgant.svg' | relative_url }}" alt="An antenna made of a bucket lid on a thin pipe, and a port made of corrugated plastic sheet with a slot that its base goes through" style="max-width: 100%; height: auto;">
+  <figcaption>Call in the Play (Scout 2.4, Ranger 2.5): the SGANT and its port. Our drawing from the manual's description; shapes and sizes are guesses.</figcaption>
+</figure>
 
 ## Learning goals
 
@@ -44,11 +62,13 @@ Students can:
 
 **Your class's steps (15 min).** Scout deck: slide 3. Ranger deck: slides 3 to 5.
 
-**Lose and gain (8 min).** Scout deck: slides 4 and 5. Ranger deck: slides 6 and 7.
+**The props (7 min).** Scout deck: slides 4 to 6. Ranger deck: slides 6 to 8. The solar panel and its frame, the cargo payload and the docking bay, and the SGANT and its port. The drawings are our guesses from the manual's words.
 
-**Plan (10 min).** Scout deck: slide 6. Ranger deck: slide 8.
+**Lose and gain (8 min).** Scout deck: slides 7 and 8. Ranger deck: slides 9 and 10.
 
-**Exit ticket (2 min).** Scout deck: slide 7. Ranger deck: slide 9.
+**Plan (10 min).** Scout deck: slide 9. Ranger deck: slide 11.
+
+**Exit ticket (2 min).** Scout deck: slide 10. Ranger deck: slide 12.
 
 ## Task 2 by step
 

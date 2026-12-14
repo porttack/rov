@@ -15,11 +15,28 @@ source: original
 - The reveal is a placeholder. Your opinion goes there.
 - The standards line is from memory (grade 7 Common Core ELA). The carrier file in this repo's _standards/carriers has no entry for this lesson yet.
 - Not viewed in a browser.
+- Added 2026-12-14: two NASA photos (Canadarm2 with Dextre; Robonaut 2 and an astronaut; both public domain, licences read from Wikimedia Commons that day) and a YouTube video (not watched by me, only checked that it can be embedded). They are illustrations of robots working where people can not easily go; the reading itself is unchanged. I looked for a photo of a bomb disposal robot and did not use it.
 -->
 
 
 
 The 2027 Scout manual makes a pitch to the students building its ROVs. The small underwater robots they build, it says, are a model for robots that could work outside the space station, so astronauts don't have to take the spacewalk. Before I say anything about it, my students read a short summary of that section and argue about when a robot should go instead of a person. This class doesn't know each other well yet, so we start with a warm-up that costs nobody anything.
+
+<div class="fig-row">
+<figure>
+  <img src="{{ '/assets/img/rov2027/iss-canadarm2-dextre.jpg' | relative_url }}" alt="The white Canadarm2 robot arm and the Dextre robot with two arms, working outside the space station in front of a solar array" style="max-width: 100%; height: auto;">
+  <figcaption>The Canadarm2 arm with the Dextre robot attached, outside the International Space Station. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:ISS-66_The_Canadarm2_robotic_arm_with_Dextre_attached.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/robonaut-and-astronaut.jpg' | relative_url }}" alt="A white humanoid robot with a gold helmet standing next to an astronaut in a white spacesuit" style="max-width: 100%; height: auto;">
+  <figcaption>Robonaut 2 next to an astronaut in a spacesuit. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:Robonaut_and_astronaut.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
+</div>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ipyaOQ3Jg-k?rel=0" title="Space station robotic handyman to replace Canadarm2 camera" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>A robot doing a repair outside the space station, on YouTube (channel: VideoFromSpace; it looks like re-uploaded space agency footage, and the picture shows a Canadian Space Agency web address; I did not confirm who made it). If it does not load, skip it.</figcaption>
+</figure>
 
 The format is in the [Socratic Seminar Kit](https://porttack.com/socratic-seminar-kit/?topic=Robots%20and%20Dangerous%20Jobs&a=A%20robot%2C%20always&b=A%20robot%20first%2C%20then%20a%20person&c=A%20trained%20person&entry=Name%20one%20job%20you%20would%20happily%20hand%20to%20a%20robot%20and%20one%20you%20would%20not.%20What%20makes%20the%20difference%3F&exit=Write%20one%20rule%20for%20when%20a%20person%20should%20go%20instead%20of%20a%20robot.&lite=1): the norms, the fishbowl, and the three tickets. This page has the reading and questions.
 

@@ -29,11 +29,28 @@ extra_links:
 - Ranger day added 2026-12-13 (the Ranger section, two answer-key paragraphs, and the eye-check embed). All of it is Claude's wording. Check: the sample sheet numbers are from RANGER p. 38 (I read the PDF); the answer key arithmetic was done by hand and from the tool's own category function, not rechecked against NOAA. The 50-minute timing is a guess. A printed data sheet and a hand-plotting grid for step 1 do not exist yet. The slide numbers (12 to 17 and "slide 14") must match the deck; recheck if slides move (slides 18 to 23 are Ranger).
 - The Hurricane Map Tool frames are live copies of the tool (rov2027/maptool.html, ?embed=). They print as the address. Not viewed in a browser.
 - Hurricane Path Practice (rov2027/hurricane-practice.html, assets/js/rov2027/, tools/check_hurricane_practice.mjs) added 2026-12-13, built like the unplugged generators. All storms and numbers are made up. The three storm names and the spin directions are general knowledge, not checked against a source in this repo. The Saffir-Simpson ranges are the Ranger manual's (p. 39), used in every region because the competition uses them; other regions' agencies use other scales.
+- Added 2026-12-14: two hurricane-eye satellite pictures (NOAA, public domain; licences read from Wikimedia Commons that day) and a YouTube video (not watched by me, only checked that it can be embedded; the channel looks like a re-upload of NASA footage, which I did not confirm). The deck gained two slides (4 and 5), so every later slide number moved up by two. The old text said sixteen slides; the deck already had 23 before this.
 -->
 
 Task 2 has a job that has nothing to do with the robot. The team gets a map of the Pacific with a hurricane on it and has one try to say where the eye is, in latitude and longitude, within 5 arcminutes. The points are all or nothing, so before we build anything, we spend a period on how to read a map.
 
 The trick is that kids already know most of it. It is the coordinate plane from math class, with different names on the axes.
+
+<div class="fig-row">
+<figure>
+  <img src="{{ '/assets/img/rov2027/hurricane-isabel-eye.jpg' | relative_url }}" alt="Two satellite views of Hurricane Isabel in grey tones: the whole storm, and a close-up of the eye at its center" style="max-width: 100%; height: auto;">
+  <figcaption>Hurricane Isabel, 2003, from a weather satellite: the whole storm and the eye up close. NOAA, public domain, <a href="https://commons.wikimedia.org/wiki/File:Hurricane_Isabel%27s_Eye,_2003_(50700828937).png">via Wikimedia Commons</a>.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/hurricane-harvey-eye.jpg' | relative_url }}" alt="A satellite close-up of the dark eye of Hurricane Harvey, with ragged clouds around it" style="max-width: 100%; height: auto;">
+  <figcaption>The eye of Hurricane Harvey (Category 4) from the GOES-16 satellite. NOAA, public domain, <a href="https://commons.wikimedia.org/wiki/File:GOES-16_Satellite_image_of_the_eye_of_Category_4_Hurricane_Harvey.png">via Wikimedia Commons</a>.</figcaption>
+</figure>
+</div>
+
+<figure class="video-fig">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ZP2Nj9gcWq8?rel=0" title="Hurricane Florence's well-defined eye seen from space" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
+  <figcaption>A hurricane eye from the space station, on YouTube (channel: VideoFromSpace; it looks like re-uploaded station footage, which I did not confirm). If it does not load, skip it.</figcaption>
+</figure>
 
 ## The task in the manual
 
@@ -60,7 +77,7 @@ Students can:
 
 ## Materials
 
-- [The slides]({{ '/rov2027/find-the-eye-slides/' | relative_url }}). Sixteen slides with a PAUSE HERE bar and timer before each worksheet page. Add `?outline=1` to print the speaker notes.
+- [The slides]({{ '/rov2027/find-the-eye-slides/' | relative_url }}). Twenty-five slides (the core lesson, then the curved map and the Ranger day), with a PAUSE HERE bar and timer before each worksheet page. Add `?outline=1` to print the speaker notes.
 - [Worksheet: x and y, then latitude and longitude]({{ '/rov2027/find-the-eye-worksheet/' | relative_url }}). Two pages, one sheet front and back. Page 1 is a 0 to 10 grid. Page 2 is a map from 16°N to 22°N and 150°W to 156°W with ticks every 10 minutes.
 - [Worksheet: the curved map]({{ '/rov2027/find-the-eye-curved-worksheet/' | relative_url }}). One page, for a second day or early finishers. Same part of the Pacific, drawn the way a globe gets flattened.
 - The [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url }}). Its eye check is for everyone. Its plotting, wind labels, Saffir-Simpson key and AI prompt are for the Ranger day.

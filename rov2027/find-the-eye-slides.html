@@ -348,6 +348,13 @@ permalink: /rov2027/find-the-eye-slides/
   .figbox { flex: 0 0 auto; max-width: 520px; }
   .figbox img { display: block; max-width: 500px; max-height: 360px; border-radius: 8px; border: 1px solid var(--border); }
   .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
+  .stage.wide-stage { padding: 24px 48px; }
+  .stage.wide-stage .kicker { display: none; }
+  .stage.wide-stage .slide-title { font-size: 40px; margin-bottom: 12px; }
+  .diagram-row.wide .figbox { max-width: 860px; }
+  .diagram-row.wide .figbox img { max-width: 840px; max-height: 520px; }
+  .diagram-row.wide .slide-body { font-size: 26px; line-height: 1.3; }
+  .diagram-row.wide .slide-body li { margin-bottom: 14px; }
   .points-stage { padding: 28px 56px; }
   .points-stage .slide-title { font-size: 44px; margin-bottom: 12px; }
   .points-table { width: 100%; border-collapse: collapse; font-size: 22px; line-height: 1.25; }
@@ -462,6 +469,25 @@ const SLIDES = [
       "One try. Within 5 arcminutes."
     ],
     notes: "Scout: the team reports both values to the station judge in degrees, minutes and seconds, within 5 arcminutes, one try, 10 points (2027 SCOUT Manual, Task 2.2, p. 24). Ranger: same reading for 5 points, then plot 8 points and predict a path (2027 RANGER Manual, Task 2.3, pp. 37 to 41). All or nothing, so we spend a period on reading a map before anything gets built."
+  },
+  {
+    kind: "gallery",
+    kicker: "Task 2 starts with a map",
+    title: "Two hurricane eyes",
+    images: [
+      { src: "/assets/img/rov2027/hurricane-isabel-eye.jpg", caption: "Hurricane Isabel, 2003, from a weather satellite: the whole storm (left) and the eye up close (right). NOAA, public domain, via Wikimedia Commons." },
+      { src: "/assets/img/rov2027/hurricane-harvey-eye.jpg", caption: "The eye of Hurricane Harvey (Category 4), from the GOES-16 satellite. NOAA, public domain, via Wikimedia Commons." }
+    ],
+    notes: "Two real satellite pictures from Wikimedia Commons (both public domain; the licences were read from Commons on 2026-12-14). The eye is the calm hole at the center. The competition map will show a hurricane with a clear eye like these, and the team has to say where the middle of that hole is, in latitude and longitude. Ask: where would you point? How would you say it to someone who cannot see the picture?"
+  },
+  {
+    kind: "youtube",
+    kicker: "From space",
+    title: "A hurricane eye from the space station",
+    youtube: "ZP2Nj9gcWq8",
+    credit: "Video: VideoFromSpace, on YouTube (space station footage). If it does not load, skip it.",
+    bullets: ["Find the eye", "Which way is the storm turning?", "Where would you put a pin?"],
+    notes: "A short video titled \"Hurricane Florence's Well-Defined Eye Seen From Space - Sept. 12\", embedded from YouTube (youtube-nocookie). It looks like space station footage that was re-uploaded by a channel called VideoFromSpace; I did not confirm it is an official NASA upload, and I have not watched it myself, only checked that it can be embedded. Watch it before class. If YouTube is blocked at school or it will not load, skip it; nothing later depends on it."
   },
   {
     kind: "bullets",
@@ -701,8 +727,58 @@ function Diagram({ d }) {
   return <MapDrawing {...d} />;
 }
 
+function TitleText({ slide }) {
+  return <React.Fragment>{slide.title}</React.Fragment>;
+}
+
 function Stage({ slide, aspect, index }) {
   const arClass = aspect === "4:3" ? "ar-4-3" : "ar-16-9";
+  if (slide.kind === "image") {
+    return (
+      <div className={"stage compact " + arClass + (slide.wide ? " wide-stage" : "")}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className={"diagram-row" + (slide.wide ? " wide" : "")}>
+          <div className="figbox">
+            <img src={slide.image} alt={slide.alt || ""} />
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "youtube") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <div className="figbox">
+            <iframe width="560" height="315" src={"https://www.youtube-nocookie.com/embed/" + slide.youtube + "?rel=0"} title={slide.title} frameBorder="0" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{ display: "block", borderRadius: 8, border: "1px solid #d0d7de" }}></iframe>
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "gallery") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="slide-gallery-row">
+          {slide.images.map((im, i) => (
+            <div className="slide-gallery-item" key={i}>
+              <img src={im.src} alt="" />
+              <p className="caption">{im.caption}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
   if (slide.kind === "title") {
     const text = (
       <div className="title-text">
