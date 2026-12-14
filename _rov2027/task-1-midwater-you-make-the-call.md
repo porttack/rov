@@ -3,7 +3,7 @@ code: "1.2"
 label: "Task 1.2 (Ranger): Mid-water Play by Play"
 subtask: "Task 1.2 (Ranger): Mid-water Play by Play"
 title: "You Make the Call: Finding Species in Midwater Video"
-order: 5
+order: 4
 task: 1
 classes: [ranger]
 slides: /rov2027/midwater-slides/

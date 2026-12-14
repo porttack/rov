@@ -3,7 +3,7 @@ code: "1.2 / 1.3"
 label: "Task 1.2 (Scout) and 1.3 (Ranger): Deep Sea Relay"
 subtask: "Task 1.2 (Scout) and 1.3 (Ranger): Deep Sea Relay"
 title: "Deep Sea Relay: Node, Sensor and Connector"
-order: 4
+order: 5
 task: 1
 classes: [scout, ranger]
 slides: /rov2027/deep-sea-relay-slides/
