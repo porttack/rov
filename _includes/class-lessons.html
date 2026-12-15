@@ -4,9 +4,9 @@
 {%- endcomment -%}
 {% assign cls = include.cls %}
 {% assign all_lessons = site.rov2027 | where_exp: "l", "l.companion != true" | sort: "order" %}
-{% assign task_titles = "Task 1: Zone Defense: Protecting the Pacific|Task 2: Zero-G Training Camp: From Sea to Space|Task 3: The Vertical Game: MATE Floats!|After the tasks: the whole score, documents, build and safety" | split: "|" %}
-{% for n in (1..4) %}
-{% assign idx = n | minus: 1 %}
+{% assign task_titles = "Start here: the big picture|Task 1: Zone Defense: Protecting the Pacific|Task 2: Zero-G Training Camp: From Sea to Space|Task 3: The Vertical Game: MATE Floats!|After the tasks: the whole score, documents, build and safety" | split: "|" %}
+{% for n in (0..4) %}
+{% assign idx = n %}
 <h2 id="task-{{ n }}">{{ task_titles[idx] }}</h2>
 {% assign prev = "~" %}{% assign opened = false %}
 {% for l in all_lessons %}{% if l.task == n and l.classes contains cls %}

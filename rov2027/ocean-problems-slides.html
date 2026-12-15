@@ -1,0 +1,1071 @@
+---
+title: "The Problems Behind the Tasks Slides"
+permalink: /rov2027/ocean-problems-slides/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Problems Behind the Tasks: Slides</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<style>
+  :root {
+    --accent: #2a7ae2;
+    --ink: #1b1f23;
+    --paper: #ffffff;
+    --muted: #57606a;
+    --border: #d0d7de;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #e9edf1;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  #root { height: 100%; }
+
+  .app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .stage-outer {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 0;
+    position: relative;
+  }
+
+  /* Fixed-size design canvas, scaled to fit via a JS-computed transform --
+     lets every slide be authored at generous, fixed pixel sizes ("bigger
+     type") without hand-tuning responsive font sizes per breakpoint. */
+  .stage {
+    width: 1280px;
+    background: var(--paper);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.18);
+    padding: 80px 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 auto;
+  }
+
+  .stage.ar-16-9 { height: 720px; }
+  .stage.ar-4-3 { height: 960px; }
+
+  .kicker {
+    font-size: 28px;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+  }
+
+  .slide-title {
+    font-size: 64px;
+    line-height: 1.1;
+    margin: 0 0 40px;
+    font-weight: 700;
+  }
+
+  .slide-body {
+    font-size: 36px;
+    line-height: 1.5;
+  }
+
+  .slide-body ul {
+    margin: 0;
+    padding-left: 1.1em;
+  }
+
+  .slide-body li {
+    margin-bottom: 22px;
+  }
+
+  .slide-body li:last-child { margin-bottom: 0; }
+
+  .slide-image-row {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .slide-image-row img {
+    max-height: 260px;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .slide-image-row .slide-body {
+    flex: 1 1 auto;
+    font-size: 30px;
+  }
+
+  .slide-image-row .slide-body li {
+    margin-bottom: 16px;
+  }
+
+  .slide-body a, .slide-image-row .slide-body a {
+    color: var(--accent);
+  }
+
+  .slide-gallery-row {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: flex-start;
+  }
+
+  .slide-gallery-item {
+    flex: 1 1 0;
+    text-align: center;
+  }
+
+  .slide-gallery-item img {
+    max-width: 100%;
+    max-height: 220px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .slide-gallery-item .caption {
+    margin-top: 14px;
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .depth-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 14px;
+    background: rgba(0,0,0,0.55);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 3;
+  }
+
+  .depth-nav.depth-up {
+    bottom: auto;
+    top: 14px;
+  }
+
+  .depth-nav:hover {
+    background: rgba(0,0,0,0.75);
+  }
+
+  .title-slide {
+    text-align: left;
+    justify-content: center;
+  }
+
+  .title-slide .slide-title {
+    font-size: 76px;
+    margin-bottom: 16px;
+  }
+
+  .title-slide .slide-subtitle {
+    font-size: 34px;
+    color: var(--muted);
+  }
+
+  .safety-slide {
+    background: #fff7e6;
+  }
+
+  .safety-slide .kicker {
+    color: #b25e00;
+  }
+
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
+  .slide-counter-badge {
+    position: absolute;
+    bottom: 18px;
+    right: 24px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  /* --- Toolbar (not part of the scaled stage, so it stays a readable,
+     fixed size regardless of projector distance / zoom level) --- */
+  .toolbar {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: #1b1f23;
+    color: #fff;
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+
+  .toolbar button {
+    background: #333a42;
+    color: #fff;
+    border: 1px solid #4a545e;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .toolbar button:hover { background: #444e58; }
+  .toolbar button.active { background: var(--accent); border-color: var(--accent); }
+  .toolbar button:disabled { opacity: 0.4; cursor: default; }
+
+  .toolbar .spacer { flex: 1 1 auto; }
+  .toolbar .counter { min-width: 4.5em; text-align: center; }
+  .toolbar a.back-link { color: #9db8e8; text-decoration: none; font-size: 14px; }
+  .toolbar a.back-link:hover { text-decoration: underline; }
+
+  /* --- Speaker notes panel: docked below the stage, plain readable text,
+     hidden by default so a mirrored/projected display shows a clean deck. --- */
+  .notes-panel {
+    flex: 0 0 auto;
+    background: #f6f8fa;
+    border-top: 1px solid var(--border);
+    padding: 16px 24px;
+    max-height: 26vh;
+    overflow-y: auto;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .notes-panel h3 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+
+  .click-zone {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 30%;
+    cursor: pointer;
+  }
+  .click-zone.left { left: 0; }
+  .click-zone.right { right: 0; }
+
+  /* --- Outline / print-notes view: a plain scrollable page listing every
+     slide with its full speaker notes, meant for printing ahead of class. --- */
+  .outline {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    overflow-y: auto;
+    height: 100%;
+  }
+
+  .outline h1 { margin-bottom: 4px; }
+  .outline .outline-sub { color: var(--muted); margin-top: 0; }
+
+  .outline-slide {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 20px 0;
+    break-inside: avoid;
+  }
+
+  .outline-slide h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+  }
+
+  .outline-slide.outline-nested {
+    margin: 12px 0 12px 32px;
+    background: #f6f8fa;
+    border-style: dashed;
+  }
+
+  .outline-slide h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    color: var(--muted);
+  }
+
+  .outline-slide .outline-bullets {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0 0 14px;
+  }
+
+  .outline-slide .outline-notes {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .outline-slide .outline-notes p:first-child { margin-top: 0; }
+
+  @media print {
+    .toolbar { display: none !important; }
+    .outline { height: auto; overflow: visible; }
+  }
+
+  .stage.compact { padding: 36px 64px; }
+  .stage.compact .slide-title { font-size: 48px; margin-bottom: 20px; }
+  .stage.compact .kicker { margin-bottom: 10px; font-size: 24px; }
+  .diagram-row { display: flex; gap: 48px; align-items: center; }
+  .diagram-row svg { flex: 0 0 auto; background: #fff; }
+  .diagram-row .slide-body { flex: 1 1 auto; font-size: 34px; line-height: 1.4; }
+  .diagram-row .slide-body li { margin-bottom: 18px; }
+  .big-pair { font-size: 54px; line-height: 1.35; margin: 0; }
+  .big-pair b { color: var(--accent); }
+  .pause-bar {
+    background: #c0392b; color: #fff; border-radius: 10px; padding: 14px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 40px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 28px;
+  }
+  .pause-bar .timer { font-variant-numeric: tabular-nums; font-size: 48px; }
+  .pause-bar button {
+    font-size: 18px; margin-left: 20px; padding: 6px 14px; border-radius: 6px;
+    border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer;
+  }
+  @media print {
+    .toolbar { display: none !important; }
+    .outline { height: auto; overflow: visible; }
+  }
+  .rsup { font-size: 0.42em; font-weight: 600; vertical-align: super; margin-left: 0.3em; color: #8a929c; }
+  .title-split { display: flex; gap: 48px; align-items: center; }
+  .title-text { flex: 1 1 auto; }
+  .title-split .slide-title { font-size: 60px; }
+  .title-split .figbox img { max-width: 500px; max-height: 360px; }
+  .figbox { flex: 0 0 auto; max-width: 560px; }
+  .figbox img { display: block; max-width: 560px; max-height: 400px; border-radius: 8px; border: 1px solid var(--border); }
+  .stage.wide-stage { padding: 24px 48px; }
+  .stage.wide-stage .kicker { display: none; }
+  .stage.wide-stage .slide-title { font-size: 40px; margin-bottom: 12px; }
+  .diagram-row.wide .figbox { max-width: 860px; }
+  .diagram-row.wide .figbox img { max-width: 840px; max-height: 520px; }
+  .diagram-row.wide .slide-body { font-size: 26px; line-height: 1.3; }
+  .diagram-row.wide .slide-body li { margin-bottom: 14px; }
+  .points-stage { padding: 28px 56px; }
+  .points-stage .slide-title { font-size: 44px; margin-bottom: 12px; }
+  .points-table { width: 100%; border-collapse: collapse; font-size: 22px; line-height: 1.25; }
+  .points-table th, .points-table td { border: 1px solid #d0d7de; padding: 6px 12px; text-align: left; vertical-align: top; }
+  .points-table th { background: #f6f8fa; }
+  .points-table { table-layout: fixed; }
+  .points-table tr.group td { background: #f6f8fa; font-weight: 700; }
+  .points-table .none { color: #8a929c; }
+  .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
+  .outline-tag { font-size: 13px; font-weight: 700; margin-left: 12px; padding: 2px 8px; border: 1.5px solid #1b1f23; border-radius: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"></script>
+
+<script type="text/babel" data-type="module">
+{% raw %}
+const DECK_TITLE = "The Problems Behind the Tasks";
+const LESSON_HREF = "/rov2027/start-ocean-problems/";
+const SLIDES = [
+  {
+    "kind": "title",
+    "kicker": "MATE ROV 2027",
+    "title": "The Problems Behind the Tasks",
+    "subtitle": "What the ocean and space are asking of us this year",
+    "image": "/assets/img/rov2027/eelgrass-quadrat.jpg",
+    "alt": "A diver holding an orange frame over a bed of eelgrass",
+    "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons.",
+    "notes": "An overview for the start of the season, for Scout and Ranger together. Slides marked R (the corner badge) are about Ranger-only task items and can be skipped with a Scout class. Everything here is the science and the story behind the tasks, taken from the background sections of the two 2027 manuals (Scout pp. 5 to 17, Ranger pp. 7 to 19, paraphrased). The manuals' background is nearly the same for both classes. It is not about how to build or program anything."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Warm-up",
+    "title": "What does a healthy ocean look like? How would you know?",
+    "bullets": [
+      "What could you see?",
+      "What could you measure?",
+      "Talk to your partner"
+    ],
+    "notes": "Let them name things: clear water, lots of animals, the right temperature. Then ask what you would measure if you could not see it. This sets up the list of measurements on the next slides."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "One Ocean",
+    "title": "The ocean is one connected system",
+    "bullets": [
+      "Currents, ecosystems and climate link every ocean",
+      "Its health depends on all of it",
+      "We watch it from the surface to the seafloor",
+      "Satellites, buoys, ships, ROVs, cabled observatories, floats"
+    ],
+    "notes": "Paraphrase of the 2027 Scout Manual, pp. 7 to 8, and the Ranger Manual, pp. 9 to 10: the Pacific is part of the global One Ocean, a scientific idea that the oceans are physically connected through currents, ecosystems and climate, and that their health depends on each other. Scientists study it with research ships, satellites, buoys, sonar, uncrewed surface vessels, underwater robots, cabled observatories, lab analysis and computer models."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "What we measure",
+    "title": "The playing conditions",
+    "bullets": [
+      "Temperature and salinity",
+      "pH and oxygen",
+      "Light and suspended particles",
+      "Nitrate"
+    ],
+    "notes": "Scout Manual p. 6 and Ranger Manual p. 8: data on temperature, salinity, pH, oxygen, light, suspended particles and nitrate inform scouting reports on habitats from coastal seagrass beds to communities on the seafloor. Ask which of these matter to a plant, an animal and a coastline. Later slides come back to temperature, light and suspended particles (cloudiness)."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 1: seagrass",
+    "title": "Seagrass meadows",
+    "image": "/assets/img/rov2027/eelgrass-sample.jpg",
+    "alt": "Divers holding a plant of eelgrass with its roots",
+    "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons.",
+    "bullets": [
+      "Shelter and nursery for young fish and crabs",
+      "Protect the coast from erosion",
+      "Store carbon",
+      "Declining: warming, coastal building, poor water quality, invasive species"
+    ],
+    "notes": "Scout Manual p. 10 and Ranger Manual p. 11: seagrass beds shelter marine life, provide nursery grounds, protect coastlines from erosion and store carbon; they are declining at an alarming rate from warming waters, coastal development, poor water quality and invasive species. Task 1.1: collect healthy seagrass and plant seedlings (Scout 20 points, Ranger 15 for the same two jobs)."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Task 1: seagrass",
+    "title": "Putting a meadow back",
+    "bullets": [
+      "Survey the bed: how big, how dense, how patchy",
+      "Find the bare areas",
+      "Plant seedlings, some bred to survive today's conditions",
+      "ROVs are being tested with planting tools"
+    ],
+    "notes": "Scout Manual pp. 6 and 10: ROVs help evaluate and image seagrass beds (size, density and patchiness, sediment) and are used to transplant hybrid seedlings; for one project they are fitted with specialized planting tools to test delivery and placement of seedlings into sediments. Planting alongside a pioneer species can raise survival. Careful: this is what real teams do. How a team's own vehicle handles a seedling is for the students to work out."
+  },
+  {
+    "kind": "bullets",
+    "rangerOnly": true,
+    "kicker": "Ranger",
+    "title": "Cloudy water and light",
+    "bullets": [
+      "Suspended particles block light",
+      "Plants need light to grow",
+      "One eelgrass hybrid may tolerate low light",
+      "Turbidity reported in NTU, as zero, low, medium or high"
+    ],
+    "notes": "Ranger only. Scout Manual p. 10 / Ranger Manual p. 11: a naturally occurring eelgrass hybrid may tolerate low light, a promising trait in turbid waters, and water-quality monitoring helps assess site suitability. Ranger Manual pp. 27 to 28: the Task 1.1 turbidity item (cover off 5, report NTU and level 5); levels are zero under 5 NTU, low 5 to 40, medium 40 to 500, high over 500. The Seagrass lesson and the Cloudy Water Lab go deeper."
+  },
+  {
+    "kind": "bullets",
+    "rangerOnly": true,
+    "kicker": "Ranger",
+    "title": "Is the bed recovering?",
+    "bullets": [
+      "Fly a transect line and read ten numbers",
+      "Compare last year's picture with this year's",
+      "Count the squares that changed",
+      "Recovery or decrease, by how many"
+    ],
+    "notes": "Ranger only. Ranger Manual pp. 26 to 27: the transect survey (10 points for all ten numbers, 5 for four to nine) and the comparison of two 10 by 10 grids, last year's and the one on the pool bottom (5 points). Monitoring change over time is what a restoration project needs. Scout classes can skip this."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 1: invasive species",
+    "title": "The European green crab",
+    "image": "/assets/img/rov2027/green-crab.jpg",
+    "alt": "A green crab seen from above on wet sand",
+    "credit": "Photo: Ian Manning, CC BY 4.0, via Wikimedia Commons.",
+    "bullets": [
+      "Burrowing and feeding can uproot eelgrass",
+      "It eats native shellfish and changes food webs",
+      "Washington: more than 50 partners, traps on the coast and in the Salish Sea",
+      "More than 2 million removed by June 30, 2026"
+    ],
+    "notes": "Scout Manual p. 11 and Ranger Manual p. 12. Task 1.1 Into the Net: swap a crab trap, 10 points for both classes (deploy the new trap 5, return the old one 5). The Green Crab lesson has the food web and the trapping model."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 1: the midwater",
+    "title": "The biggest habitat on Earth",
+    "image": "/assets/img/rov2027/midwater-siphonophore.jpg",
+    "alt": "An orange siphonophore in dark water",
+    "credit": "Photo: Choy, Haddock and Robison, CC BY-SA 4.0, via Wikimedia Commons.",
+    "bullets": [
+      "The open ocean between the surface and the bottom",
+      "ROV video transects record huge amounts of footage",
+      "Machine learning can flag animals for experts to check",
+      "Task 1.2 for Ranger: a program that finds species"
+    ],
+    "notes": "Scout Manual p. 8 and Ranger Manual p. 10: the midwater is the vast volume of open ocean and the largest habitat on Earth; counting organisms in video by hand is slow, so researchers apply machine learning to identify species or groups, which saves time even when it cannot name an organism because it can flag it for review. Task 1.2 (Ranger only): 5 points for the written explanation of the program and 20 for running it (10 by hand). A Scout class can treat this as a story about why programs matter."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 1: seafloor observatories",
+    "title": "Cables, nodes and sensors",
+    "image": "/assets/img/rov2027/primary-node-jason-ooi.jpg",
+    "alt": "An ROV inspecting a seafloor primary node with crabs on it",
+    "credit": "Photo: Ocean Observatories Initiative, public domain, via Wikimedia Commons.",
+    "bullets": [
+      "A cable brings power and takes data home",
+      "About 900 km of cable across a tectonic plate",
+      "Pressure sensors and tilt meters can show the seafloor swelling",
+      "That helps forecast a volcano's eruption"
+    ],
+    "notes": "Scout Manual p. 9 and Ranger Manual p. 11: the Regional Cabled Array, part of the Ocean Observatories Initiative run by the University of Washington, supplies power and two-way communication over roughly 900 km of electro-optical cable between a shore station in Oregon and instruments on the seafloor; it monitors the Axial Seamount, the most active volcano in the northeast Pacific. Pressure sensors measure the rise and fall of the seafloor as molten rock moves, and tilt meters record its tilting. Task 1.2 (Scout) and 1.3 (Ranger) Deep Sea Relay: install the primary node, install a pressure and tilt sensor and connect it. Scout 20 points, Ranger 45."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 2: satellites and storms",
+    "title": "Watching a hurricane from space",
+    "image": "/assets/img/rov2027/hurricane-isabel-eye.jpg",
+    "alt": "A hurricane seen from the space station with its eye in the middle",
+    "credit": "Photo: NASA, public domain, via Wikimedia Commons.",
+    "bullets": [
+      "Satellites track temperature, ocean color and currents",
+      "The National Hurricane Center uses physics models and AI models",
+      "AI is good at the path and weaker at the strength",
+      "Task 2: find the eye's latitude and longitude"
+    ],
+    "notes": "Scout Manual pp. 11 to 12 and Ranger Manual pp. 13 to 14: satellite data feeds the National Weather Service and National Hurricane Center. After trying AI models in the 2025 season, the Center uses them alongside traditional physics-based models; AI did well on a storm's path (the manual names Google DeepMind), while predicting intensity is hard for both. Scout Task 2.2: 10 points for the eye's position. Ranger Task 2.3: the eye 5 points, plus the data sheet and track 10 and an AI graphic 5. The Find the Eye lesson teaches the coordinates."
+  },
+  {
+    "kind": "bullets",
+    "rangerOnly": true,
+    "kicker": "Ranger",
+    "title": "Data in, a prediction out",
+    "bullets": [
+      "Plot all 8 data points on a map",
+      "Show wind speed and the Saffir-Simpson key",
+      "Use the track to write a prompt for an AI picture",
+      "What would you want to know before you trusted the picture?"
+    ],
+    "notes": "Ranger only. Ranger Manual pp. 38 to 41 (Task 2.3): display the 8 points (5), make a detailed track with wind speed (5), and an AI predicted path graphic from a prompt built from the track data (5). The last question connects to the manual's point that AI and physics models each have strengths."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 2: from sea to space",
+    "title": "Water is a test bed for space",
+    "image": "/assets/img/rov2027/cygnus-canadarm2-nasa.jpg",
+    "alt": "A cargo spacecraft held by a robot arm against black space",
+    "credit": "Photo: NASA, public domain, via Wikimedia Commons.",
+    "bullets": [
+      "Astronauts train in a pool: neutral buoyancy feels like weightlessness",
+      "Both places are dangerous and three dimensional",
+      "Robots could do spacewalk jobs: panels, antennas, docking",
+      "Plans for lost power and lost communications"
+    ],
+    "notes": "Scout Manual pp. 12 to 14 and Ranger Manual pp. 14 to 16: space agencies see ROVs as a blueprint for small robots outside the station; spacewalks are dangerous and tiring (a 2007 repair of more than seven hours, and two spacewalks over six hours each in August 2026 to swap an antenna). Robots can fail, so operators plan for a total power failure (a positively buoyant ROV floats up) and for partial failure such as lost communications. The Zero-G seminar takes this up. Task 2 is 50 points for Scout and 155 for Ranger."
+  },
+  {
+    "kind": "image",
+    "kicker": "Task 3: the global ocean",
+    "title": "Floats that never stop watching",
+    "image": "/assets/img/rov2027/argo-float-deploy.jpg",
+    "alt": "An Argo float being deployed underwater",
+    "credit": "Photo: Olivier Dugornay / Ifremer, CC BY 4.0, via Wikimedia Commons.",
+    "bullets": [
+      "GO-BGC: 484 of a planned 500 floats deployed by Nov 25, 2026",
+      "Each dives to 1,000 m, waits 5 to 10 days, then to 2,000 m and rises measuring",
+      "200 profiles over 5 years or more",
+      "More than 800,000 profiles with Argo and SOCCOM floats"
+    ],
+    "notes": "Scout Manual pp. 14 to 16 and Ranger Manual pp. 17 to 18: the GO-BGC project aims for 500 floats with chemical and biological sensors; 484 were deployed as of November 25, 2026. A float holds 1,000 m for five to ten days, goes to 2,000 m, uses its buoyancy engine to rise and collects data on the way up, then sends it to satellites at the surface. Each can do about 200 profiles; nearly 500 floats is almost 100,000 profiles, and with the over 4,000 Argo and SOCCOM floats, more than 800,000. Task 3: Scout 50 points, Ranger 70."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Task 3: one trip",
+    "title": "What a vertical profile shows",
+    "bullets": [
+      "Temperature changes with depth, fastest at the thermocline",
+      "A float changes its volume, not its mass, to sink and rise",
+      "Ranger also records light, which fades with depth",
+      "A graph turns readings into evidence"
+    ],
+    "notes": "The Water Column lesson and the Float Lab cover the thermocline and density. Scout's float records nine temperatures and the team graphs temperature against depth (Scout pp. 26 to 28). Ranger's float also holds a depth, sends a data packet and records temperature and light every 0.5 m on the way up (Ranger pp. 46 to 53). Keep this slide to the idea; the details are in those lessons."
+  },
+  {
+    "kind": "points",
+    "kicker": "The big picture",
+    "title": "Problem, then task",
+    "col0": "Problem",
+    "heads": [
+      "Problem",
+      "Scout",
+      "Ranger"
+    ],
+    "widths": [
+      40,
+      30,
+      30
+    ],
+    "rows": [
+      {
+        "item": "Seagrass is declining",
+        "scout": "collect, plant: 20",
+        "ranger": "collect, plant, survey, compare: 30"
+      },
+      {
+        "item": "Cloudy water blocks light",
+        "scout": "idea only",
+        "ranger": "turbidity: 10"
+      },
+      {
+        "item": "An invasive crab",
+        "scout": "swap a trap: 10",
+        "ranger": "swap a trap: 10"
+      },
+      {
+        "item": "The midwater is huge",
+        "scout": "idea only",
+        "ranger": "program finds species: 25"
+      },
+      {
+        "item": "Cabled observatories",
+        "scout": "node and sensor: 20",
+        "ranger": "node, sensor, generator: 45"
+      },
+      {
+        "item": "Hurricanes and satellites",
+        "scout": "find the eye: 10",
+        "ranger": "eye, track, AI graphic: 20"
+      },
+      {
+        "item": "Space jobs, like the ocean",
+        "scout": "panel, docking, SGANT: 40",
+        "ranger": "adds the dropped tool and lost communications: 155 in all of Task 2"
+      },
+      {
+        "item": "A global float network",
+        "scout": "float: 50",
+        "ranger": "float: 70"
+      }
+    ],
+    "source": "Points are from the 2027 manuals. Check them, and the regional rules, before the event.",
+    "notes": "Task 1 is 50 points for Scout and 120 for the Ranger items (the manual lists 125). Task 2 is 50 and 155. Task 3 is 50 and 70. Seagrass for Ranger: collect 5, transect 10, plant 10, compare grids 5, which is 30; turbidity (10) is on its own line. Scout's space jobs are the panel (20), docking (10) and the SGANT (10), which is 40; the eye (10) is on the hurricane line. Task 2 for Ranger: 2.1 is 45, 2.2 25, 2.3 20, 2.4 20, 2.5 15 and 2.6 30. Read the row you teach, then ask which problem students care most about."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Think it through",
+    "title": "Pick one problem. What data would you want?",
+    "bullets": [
+      "What would you measure?",
+      "Where, and how often?",
+      "What would tell you it was getting better or worse?",
+      "Say why"
+    ],
+    "notes": "This is an open question. Students work alone or with a partner and name a measurement, a place and a time, and what change would matter. They do not design equipment here. Take a few answers and link each back to a task slide."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "Name one problem the tasks come from and one measurement that matters for it",
+      "Which problem would you most like to work on, and why?"
+    ],
+    "notes": "Collect the answers or read a few aloud."
+  }
+];
+const { useState, useEffect, useRef, useCallback } = React;
+
+// Official MATE PDFs (PDF page = printed page + 1, because of the cover).
+const MANUALS = {
+  SCOUT: "https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf",
+  RANGER: "https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf",
+};
+
+// Turn "2027 SCOUT Manual, Task 1.1, pp. 20 to 21" into a link to that page.
+function renderNotes(text) {
+  const re = /2027 (SCOUT|RANGER) Manual((?:, [A-Za-z0-9 .,\/()-]+?)?), (pp?)\. (\d+)((?: (?:to|and) \d+)*)/g;
+  const out = [];
+  let last = 0, m;
+  while ((m = re.exec(text)) !== null) {
+    out.push(text.slice(last, m.index));
+    out.push(<a key={m.index} href={MANUALS[m[1]] + "#page=" + (parseInt(m[4], 10) + 1)} target="_blank" rel="noopener">{m[0]}</a>);
+    last = m.index + m[0].length;
+  }
+  out.push(text.slice(last));
+  return out;
+}
+
+// Generic line chart. series: [{ name, color, pts: [[x, y], ...], dashed }].
+// invertY draws y increasing downward (depth).
+function Chart({ w = 460, h = 400, xmin, xmax, ymin, ymax, xticks, yticks, xlabel, ylabel, series, invertY }) {
+  const L = 62, R = 18, T = 18, B = 56;
+  const pw = w - L - R, ph = h - T - B;
+  const X = x => L + (x - xmin) / (xmax - xmin) * pw;
+  const Y = y => invertY ? T + (y - ymin) / (ymax - ymin) * ph : T + ph - (y - ymin) / (ymax - ymin) * ph;
+  return (
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} fontFamily="Helvetica,Arial,sans-serif">
+      {xticks.map(v => <g key={"x" + v}><line x1={X(v)} y1={T} x2={X(v)} y2={T + ph} stroke="#d0d7de" /><text x={X(v)} y={T + ph + 22} fontSize="16" textAnchor="middle">{v}</text></g>)}
+      {yticks.map(v => <g key={"y" + v}><line x1={L} y1={Y(v)} x2={L + pw} y2={Y(v)} stroke="#d0d7de" /><text x={L - 8} y={Y(v) + 5} fontSize="16" textAnchor="end">{v}</text></g>)}
+      <rect x={L} y={T} width={pw} height={ph} fill="none" stroke="#222" strokeWidth="2" />
+      <text x={L + pw / 2} y={h - 10} fontSize="18" fontWeight="700" textAnchor="middle">{xlabel}</text>
+      <text x="18" y={T + ph / 2} fontSize="18" fontWeight="700" textAnchor="middle" transform={`rotate(-90 18 ${T + ph / 2})`}>{ylabel}</text>
+      {series.map((s, i) => (
+        <g key={i}>
+          {!s.noline && <polyline points={s.pts.map(p => `${X(p[0])},${Y(p[1])}`).join(" ")} fill="none" stroke={s.color} strokeWidth="3.5" strokeDasharray={s.dashed ? "8 5" : null} />}
+          {!s.dashed && s.pts.map((p, j) => <circle key={j} cx={X(p[0])} cy={Y(p[1])} r="5" fill={s.color} />)}
+          {s.name && !s.noline && <text x={X(s.pts[s.pts.length - 1][0]) - 8} y={Y(s.pts[s.pts.length - 1][1]) - 10} fontSize="16" fontWeight="700" fill={s.color} textAnchor="end">{s.name}</text>}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+function PointsTable({ slide }) {
+  const heads = slide.heads || [slide.col0 || "What to do", "Scout", "Ranger"];
+  const widths = slide.widths || [50, 25, 25];
+  return (
+    <div className="points-wrap">
+      <table className="points-table" style={{ fontSize: slide.rows.length <= 3 ? 30 : slide.rows.length <= 5 ? 26 : slide.rows.length <= 7 ? 23 : 20 }}>
+        <colgroup>{widths.map((w, i) => <col key={i} style={{ width: w + "%" }} />)}</colgroup>
+        <thead><tr>{heads.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
+        <tbody>
+          {slide.rows.map((r, i) => (
+            <tr key={i} className={r.group ? "group" : ""}>
+              <td>{r.item}</td>
+              <td className={r.scout === "none" ? "none" : ""}>{r.scout}</td>
+              <td className={r.ranger === "none" ? "none" : ""}>{r.ranger}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {slide.source && <p className="credit">{slide.source}</p>}
+    </div>
+  );
+}
+
+function renderBullets(bullets, ranger) {
+  return (
+    <ul>
+      {bullets.map((b, i) => (
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
+      ))}
+    </ul>
+  );
+}
+
+function PauseBar({ minutes, slideKey }) {
+  const [left, setLeft] = useState(minutes * 60);
+  const [running, setRunning] = useState(false);
+  useEffect(() => { setLeft(minutes * 60); setRunning(false); }, [slideKey, minutes]);
+  useEffect(() => {
+    if (!running) return;
+    const t = setInterval(() => setLeft(v => (v > 0 ? v - 1 : 0)), 1000);
+    return () => clearInterval(t);
+  }, [running]);
+  const mm = String(Math.floor(left / 60)).padStart(2, "0");
+  const ss = String(left % 60).padStart(2, "0");
+  return (
+    <div className="pause-bar">
+      <span>PAUSE HERE</span>
+      <span>
+        <span className="timer">{mm}:{ss}</span>
+        <button onClick={e => { e.stopPropagation(); setRunning(r => !r); }}>{running ? "Stop" : "Start"}</button>
+      </span>
+    </div>
+  );
+}
+
+function TitleText({ slide }) {
+  return <React.Fragment>{slide.title}</React.Fragment>;
+}
+
+function Stage({ slide, aspect, index }) {
+  const arClass = aspect === "4:3" ? "ar-4-3" : "ar-16-9";
+  if (slide.kind === "title") {
+    const text = (
+      <div className="title-text">
+        {slide.kicker && <p className="kicker">{slide.kicker}</p>}
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        {slide.subtitle && <p className="slide-subtitle">{slide.subtitle}</p>}
+      </div>
+    );
+    return (
+      <div className={"stage title-slide " + arClass}>
+        {slide.image ? (
+          <div className="title-split">
+            {text}
+            <div className="figbox">
+              <img src={slide.image} alt={slide.alt || ""} />
+              {slide.credit && <p className="credit">{slide.credit}</p>}
+            </div>
+          </div>
+        ) : text}
+      </div>
+    );
+  }
+  if (slide.kind === "image") {
+    return (
+      <div className={"stage compact " + arClass + (slide.wide ? " wide-stage" : "")}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className={"diagram-row" + (slide.wide ? " wide" : "")}>
+          <div className="figbox">
+            <img src={slide.image} alt={slide.alt || ""} />
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "points") {
+    return (
+      <div className={"stage compact points-stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <PointsTable slide={slide} />
+      </div>
+    );
+  }
+  if (slide.kind === "gallery") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="slide-gallery-row">
+          {slide.images.map((im, i) => (
+            <div className="slide-gallery-item" key={i}>
+              <img src={im.src} alt="" />
+              <p className="caption">{im.caption}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "youtube") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <div className="figbox">
+            <iframe width="560" height="315" src={"https://www.youtube-nocookie.com/embed/" + slide.youtube + "?rel=0"} title={slide.title} frameBorder="0" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{ display: "block", borderRadius: 8, border: "1px solid #d0d7de" }}></iframe>
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "video") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <div className="figbox">
+            <video src={slide.video} poster={slide.poster} controls muted loop playsInline style={{ display: "block", maxWidth: 560, maxHeight: 340, borderRadius: 8, border: "1px solid #d0d7de" }} />
+            {slide.credit && <p className="credit">{slide.credit}</p>}
+          </div>
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "chart") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title"><TitleText slide={slide} /></h1>
+        <div className="diagram-row">
+          <Chart {...slide.chart} />
+          <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div className={"stage " + arClass}>
+      {slide.pause && <PauseBar minutes={slide.pause} slideKey={index} />}
+      <p className="kicker">{slide.kicker}</p>
+      <h1 className="slide-title"><TitleText slide={slide} /></h1>
+      <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
+    </div>
+  );
+}
+
+function ScaledStage({ slide, aspect, index }) {
+  const outerRef = useRef(null);
+  const [scale, setScale] = useState(1);
+  const designW = 1280;
+  const designH = aspect === "4:3" ? 960 : 720;
+  useEffect(() => {
+    const el = outerRef.current;
+    if (!el) return;
+    const recompute = () => {
+      const rect = el.getBoundingClientRect();
+      const s = Math.min((rect.width * 0.94) / designW, (rect.height * 0.94) / designH);
+      setScale(s > 0 ? s : 1);
+    };
+    recompute();
+    const ro = new ResizeObserver(recompute);
+    ro.observe(el);
+    window.addEventListener("resize", recompute);
+    return () => { ro.disconnect(); window.removeEventListener("resize", recompute); };
+  }, [designH]);
+  return (
+    <div className="stage-outer" ref={outerRef}>
+      <div style={{ transform: `scale(${scale})`, transformOrigin: "center center" }}>
+        <Stage slide={slide} aspect={aspect} index={index} />
+      </div>
+    </div>
+  );
+}
+
+function bulletsToText(bullets) {
+  return bullets.map(b => (typeof b === "string" ? b : b.text)).join(" / ");
+}
+
+function OutlineCard({ slide, heading }) {
+  return (
+    <div className="outline-slide">
+      <h2>{heading}</h2>
+      {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
+      {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
+      <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
+    </div>
+  );
+}
+
+// ?slide=3 opens on that slide (counting all slides), ?outline=1 opens the
+// speaker notes outline.
+function initialStateFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const slideParam = parseInt(params.get("slide"), 10);
+  const index = Number.isInteger(slideParam) ? Math.min(Math.max(slideParam - 1, 0), SLIDES.length - 1) : 0;
+  return { index, mode: params.get("outline") ? "outline" : "deck" };
+}
+
+function App() {
+  const initial = initialStateFromUrl();
+  const [index, setIndex] = useState(initial.index);
+  const [showNotes, setShowNotes] = useState(false);
+  const [aspect, setAspect] = useState("16:9");
+  const [mode, setMode] = useState(initial.mode);
+  const list = SLIDES;
+  const i = Math.min(index, list.length - 1);
+  const slide = list[i];
+
+  const next = useCallback(() => setIndex(v => Math.min(v + 1, list.length - 1)), [list.length]);
+  const prev = useCallback(() => setIndex(v => Math.max(v - 1, 0)), []);
+
+  useEffect(() => {
+    function onKey(e) {
+      if (mode !== "deck") { if (e.key === "Escape") setMode("deck"); return; }
+      if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); next(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); prev(); }
+      else if (e.key === "n" || e.key === "N") setShowNotes(v => !v);
+      else if (e.key === "f" || e.key === "F") toggleFullscreen();
+      else if (e.key === "o" || e.key === "O") setMode("outline");
+    }
+    // Touch: swipe left for the next slide, right for the previous. Swipes
+    // that start on a link, button, video or form field are left alone.
+    let touchStart = null;
+    function onTouchStart(e) {
+      if (mode !== "deck" || e.touches.length !== 1 || e.target.closest("a, button, iframe, input, textarea, select")) { touchStart = null; return; }
+      touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    }
+    function onTouchEnd(e) {
+      if (!touchStart) return;
+      const dx = e.changedTouches[0].clientX - touchStart.x;
+      const dy = e.changedTouches[0].clientY - touchStart.y;
+      touchStart = null;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+      if (dx < 0) next(); else prev();
+    }
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchend", onTouchEnd);
+    };
+  }, [mode, next, prev]);
+
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    else document.exitFullscreen();
+  }
+
+  if (mode === "outline") {
+    return (
+      <div className="app">
+        <div className="toolbar">
+          <a className="back-link" href={LESSON_HREF}>&larr; Lesson plan</a>
+          <div className="spacer"></div>
+          <button onClick={() => setMode("deck")}>Back to slides (Esc)</button>
+          <button onClick={() => window.print()}>Print</button>
+        </div>
+        <div className="outline">
+          <h1>{DECK_TITLE}</h1>
+          <p className="outline-sub">Speaker notes outline. Print this before class if you would rather have paper than toggle notes on screen.</p>
+          {SLIDES.map((s, n) => <OutlineCard slide={s} heading={`${n + 1}. ${s.title}`} key={n} />)}
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="app">
+      <div className="stage-outer" style={{ position: "relative" }}>
+        <ScaledStage slide={slide} aspect={aspect} index={i} />
+        <div className="click-zone left" onClick={prev} title="Previous slide"></div>
+        <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
+        <div className="slide-counter-badge">{i + 1} / {list.length}</div>
+      </div>
+      {showNotes && (
+        <div className="notes-panel">
+          <h3>Speaker notes</h3>
+          <p>{renderNotes(slide.notes)}</p>
+        </div>
+      )}
+      <div className="toolbar">
+        <a className="back-link" href={LESSON_HREF}>&larr; Lesson plan</a>
+        <div className="spacer"></div>
+        <button onClick={prev} disabled={i === 0}>&larr; Prev</button>
+        <span className="counter">{i + 1} / {list.length}</span>
+        <button onClick={next} disabled={i === list.length - 1}>Next &rarr;</button>
+        <button className={showNotes ? "active" : ""} onClick={() => setShowNotes(v => !v)}>Notes (N)</button>
+        <button onClick={() => setMode("outline")}>Print notes (O)</button>
+        <button onClick={() => setAspect(a => a === "16:9" ? "4:3" : "16:9")}>{aspect}</button>
+        <button onClick={toggleFullscreen}>Fullscreen (F)</button>
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+{% endraw %}
+</script>
+</body>
+</html>
