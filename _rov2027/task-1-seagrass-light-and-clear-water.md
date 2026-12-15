@@ -28,11 +28,12 @@ extra_links:
 - This is the version that needs no materials (you asked for that). The hands-on version is the separate Cloudy Water Lab. The six sites on the worksheet are made up. I believe real field studies find deeper plants in clearer water, but I did not look up a source or a typical ratio; do not quote the made-up 1.5 as a fact.
 - How a robot grabs a seedling: the manual does not say. I wrote it as an open design question with a drawing of four candidate grab points (A to D) and left the answers to students, per the brief's "mentors teach, students design".
 - Slide 5 is a YouTube embed of Washington DNR's "An underwater look at a Puget Sound eelgrass meadow". I only checked that it can be embedded; I have not watched it. The earlier hosted clip did not play on your local server, so it was removed. The drawing of two Secchi depths on slide 7 is ours with example numbers; I could not find a free photo of the same scene at two known Secchi depths.
-- The competition does compare two grids (Ranger only): last year's is at the mission station and today's is on a laminated sheet on the pool bottom, both 10 by 10 simulated pictures. Slide 17 says so.
+- The competition does compare two grids (Ranger only): last year's is at the mission station and today's is on a laminated sheet on the pool bottom, both 10 by 10 simulated pictures. Slide 20 says so.
 - The two 10 by 10 grids on page 2 are made up. The key numbers below were counted by the script that drew them.
 - Redrawn 2026-12-14: the healthy seagrass sample and the seedling (and the grab points figure) now follow MATE's 2026 Scout recipe for the coral species (a 1/2 inch tee with chenille pipe cleaners inserted into holes in its top). That picture was the 2026 coral, not the 2027 seagrass, so the pipe cleaner count (three) and lengths (about 30 cm for the sample, shorter for the seedling) are my guesses. The 2026 instructions are in the attic (CC BY-NC-ND); I looked at them and drew my own.
 - Added 2026-12-14: a drawing of the Ranger transect (an 8 m rope with ten 2 inch numbers on corrugated sheets, and the two black 30 cm planting squares attached to it). It had no drawing before. The manual does not give the spacing or the order of the numbers; those, and which side the numbers face, are my guesses.
 - Reviewed 2026-12-14, before taking the Draft flag off. Checked against the 2027 manuals and found right: the Scout and Ranger points and squares (Scout pp. 20 to 21, Ranger pp. 26 to 28), the background claims on p. 10 (nursery grounds, erosion, carbon), the grid counts on worksheet page 2 (34 and 52, 22 gained and 4 lost, counted from the drawing), the line through the six made-up sites (1.48 times the Secchi depth plus 0.25), the page counts (worksheet and organizer are two pages each, each with the license footer), the YouTube title (it is the Washington DNR clip), and that no student page has a dash or the word optional. Still not done: you have not watched the video, no one has read the speaker notes and the key in your own voice, nothing has been tried with students, the prop pictures are guesses until MATE's 2027 prop instructions come out, and the standards are not mapped (they belong in the learn repo's carrier files, not on this page).
+- Added 2026-12-14, from the teacher's questions: the turbidity sample prop (a 3 inch cap with a rope that floats a little, on a 2 inch pipe on a 1/2 inch base; the floating rope is the teacher's detail, not the manual's), why the sample is salty (the manual says to make it denser; the reason is my inference), and the two ways to measure it (a probe in the pipe, or a sample brought up). Three new Ranger slides, 8 to 10; every later slide number moved by three. The manual's rule: the turbidity may be read in the pool or on a sample returned to the surface (Ranger pp. 27 to 28); the turbidity sensor may be an independent sensor (surface powered, 12 V, 3 A, a SID; Ranger p. 61 and the independent sensor rules on p. 74). How to collect a sample is not in the manual; ask MATE or your regional coordinator before building anything. None of this has been tested.
 -->
 
 Seagrass is the first thing in Task 1. The competition wants a team to collect seagrass and plant seedlings, and Ranger also surveys and measures the bed. This lesson is the science behind all of it, and a first look at the design problem. Seagrass is a plant, so it needs light, and cloudy water takes the light away. It needs no materials. If you want a hands-on version, use the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}).
@@ -53,7 +54,7 @@ Seagrass is the first thing in Task 1. The competition wants a team to collect s
 
 **Scout.** Collect two healthy seagrasses from a 30 cm green square, 5 points each. Plant two seedlings in each of two black 30 cm squares, 10 points. The seedlings are painted PVC tees and have to sit completely inside the square for the whole run. ([2027 SCOUT Manual, Task 1.1, pp. 20 to 21](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21).)
 
-**Ranger** collects one healthy seagrass (5 points) and plants the same four seedlings, in two squares attached to the transect rope. ([2027 RANGER Manual, Task 1.1, p. 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).) Ranger also surveys along an 8 m transect rope and shows the judge ten numbers (10 points), tells the judge the net change in green squares between last year's 10 by 10 grid and the grid on the bottom (5), takes off the turbidity cover (5) and reports the sample's turbidity in NTU and its level (5). ([2027 RANGER Manual, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).)
+**Ranger** collects one healthy seagrass (5 points) and plants the same four seedlings, in two squares attached to the transect rope. ([2027 RANGER Manual, Task 1.1, p. 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).) Ranger also surveys along an 8 m transect rope and shows the judge ten numbers (10 points), tells the judge the net change in green squares between last year's 10 by 10 grid and the grid on the bottom (5), takes off the turbidity cover (5) and reports the sample's turbidity in NTU and its level (5), either measured in the pool or on a sample brought to the surface. ([2027 RANGER Manual, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27).)
 
 ## The props and the areas
 
@@ -78,6 +79,22 @@ Seagrass is the first thing in Task 1. The competition wants a team to collect s
 </figure>
 
 
+<figure>
+  <img src="{{ '/assets/img/rov2027/prop-turbidity-sample.svg' | relative_url }}" alt="A 2 inch pipe on a 1/2 inch base holding milky water, with a 3 inch cap and a rope with a small float, shown on and off" style="max-width: 100%; height: auto;">
+  <figcaption>The Ranger turbidity sample, with the cover on and off. Our drawing from the manual's words; sizes are guesses.</figcaption>
+</figure>
+
+## Measuring turbidity (Ranger)
+
+The sample is salt and milk in water, in a 2 inch pipe on a 1/2 inch base, under a 3 inch cap with a rope. The manual says the salt is there to make it denser; it does not say why. The likely reason is that the denser sample stays low in the pipe once the cap is off, with the pool water above it. That is an inference. The Cloudy Water Lab lets students try the layers in a glass.
+
+A team may read the turbidity in the pool or return a sample to the surface side of the pool. The manual does not say how to collect a sample, and what a company makes (a syringe, a bottle) is its own debris if left in the pool. Slides 8 to 10 put the two ways in front of students: lower a probe into the pipe (it has to be narrow enough, reach the bottom layer and not stir it), or bring some up and read it on the deck. Neither is the manual's method, and neither has been tested.
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/turbidity-two-ways.svg' | relative_url }}" alt="A probe lowered into the pipe, and a tube drawing a sample up to be read on the deck" style="max-width: 100%; height: auto;">
+  <figcaption>Two ways to read the sample. Our drawing; neither is the manual's method.</figcaption>
+</figure>
+
 ## How does the robot grab a seedling?
 
 The manual does not say. What it does say is what has to be true at the end: the base tee, painted green, completely inside the black pipe of the square, both seedlings, for the whole run. A seedling has no handle (the crab trap has a U-bolt). That makes it a good design problem, so the lesson asks it and does not answer it.
@@ -87,7 +104,7 @@ The manual does not say. What it does say is what has to be true at the end: the
   <figcaption>Four places to hold it. Our drawing from the manual's description, not to scale.</figcaption>
 </figure>
 
-Slide 14 and page 2 of the worksheet put the drawing in front of students and ask where they would grab it and what could go wrong at release. Things to listen for, not to hand out: a pinch gripper on the branch or the run, a hook or pin into an opening, a cup or scoop, a fork under the run. Trade-offs to draw out: approach angle, whether the pipe cleaners snag, whether the tee tips or drags on release, whether it can be pushed into place instead of carried, and how little a pilot can see through one camera.
+Slide 17 and page 2 of the worksheet put the drawing in front of students and ask where they would grab it and what could go wrong at release. Things to listen for, not to hand out: a pinch gripper on the branch or the run, a hook or pin into an opening, a cup or scoop, a fork under the run. Trade-offs to draw out: approach angle, whether the pipe cleaners snag, whether the tee tips or drags on release, whether it can be pushed into place instead of carried, and how little a pilot can see through one camera.
 
 ## If you were not in class
 
@@ -113,7 +130,7 @@ Students can:
 ## Materials
 
 - [Graphic organizer]({{ '/rov2027/seagrass-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/seagrass-slides/' | relative_url }}). Nineteen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Slides]({{ '/rov2027/seagrass-slides/' | relative_url }}). Twenty-two slides, two with a PAUSE HERE bar (three of them, slides 8 to 10, are for Ranger). Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/seagrass-worksheet/' | relative_url }}). Page 1 is the data and the evidence. Page 2 is the design question and a going-further part.
 - Pencils. Nothing else.
 
@@ -123,15 +140,17 @@ Students can:
 
 **The plant and why it matters (12 min).** Slides 3 to 7. The photo, the neighborhood, a short YouTube video of a Puget Sound meadow, turbidity (how cloudy), and a drawing of two Secchi depths.
 
-**Six sites (15 min).** Slides 8 to 10. Plot the made-up survey data, draw a line, predict, then claim, evidence, reasoning.
+**The turbidity sample, Ranger (8 min).** Slides 8 to 10. The prop with its cap, why the sample is salty, and two ways to measure it. Scout classes skip these three.
 
-**The mission and the design question (12 min).** Slides 11 to 16: the points, a photo of real collecting, the props, where to grab a seedling, the colored squares and the rule that a seedling must be completely inside. Do not give them a design.
+**Six sites (15 min).** Slides 11 to 13. Plot the made-up survey data, draw a line, predict, then claim, evidence, reasoning.
 
-**Going further (about 10 min).** Slide 17 and the bottom of worksheet page 2. Scouts can do it too if there is time.
+**The mission and the design question (12 min).** Slides 14 to 19: the points, a photo of real collecting, the props, where to grab a seedling, the colored squares and the rule that a seedling must be completely inside. Do not give them a design.
 
-**Points (2 min).** Slide 18. Where the Task 1.1 seagrass points are, for Scout and Ranger.
+**Going further (about 10 min).** Slide 20 and the bottom of worksheet page 2. Scouts can do it too if there is time.
 
-**Exit ticket (3 min).** Slide 19 and the box at the bottom of page 1.
+**Points (2 min).** Slide 21. Where the Task 1.1 seagrass points are, for Scout and Ranger.
+
+**Exit ticket (3 min).** Slide 22 and the box at the bottom of page 1.
 
 ## Answer key
 
@@ -162,6 +181,7 @@ Students can:
 - Part 4. Six sites, one pattern: deeper, 1.5, 5.5, less
 - Part 6. Collect, then plant: 5, 5, 10, inside, lost, regain, turbidity
 - Part 7. Compare two years of a bed: recovered, decreased
+- Part 8. Ranger, the turbidity sample: 2, 3, denser, low, probe, sample, level
 
 </details>
 
