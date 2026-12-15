@@ -92,6 +92,33 @@ A static study aid at `/ranger2027/` for the MATE ROV Competition 2027 RANGER cl
 - Dev server port **4013** (`npm run dev`), verification server **4015** for this repo, never 4000. `puppeteer-core` is for scratch testing only and is not a dependency.
 - **Not done yet:** the real MATE PDF addresses in `config/pdfs.json` (still TODO, so citations are plain text, not links), the pair-projects slide deck (waits on the user's review of `PROJECTS-REVIEW.md`), and the open questions for MATE listed in `REVIEW.md` (Task 1 stated 125 points but its items add to 120; marketing display 60 vs 50; the float Game Plan points).
 
+## The mentor line (MATE's rule about adult help)
+
+MATE's rule (2027 SCOUT Manual p. 43, 2027 RANGER Manual p. 87): adults "limit their input to educational and inspirational roles". Adults
+"should teach and advise students about design, electronics, software, and construction, but not complete the work for the students."
+Teachers, mentors and parents may give advisory input but may not work on the ROV, "including writing or editing software code". If judges
+see more than an advisory role they may deduct points or disqualify. The author is a teacher and mentor of a competing team and wants no
+question from MATE about it. Claude cannot rule on where the line is; the author, or MATE and the regional coordinator, decide.
+
+Working rules for anything written here that a student might read:
+
+- Teach the science, math and computing behind a task (density, turbidity, pressure, coordinates, precision and recall, control ideas). Explain
+  what the manual says and what it scores. That is the educational role.
+- Do not hand students the design of their own vehicle, tool or program. Pose the problem as a question, let them propose, and keep any
+  worked-out answer in the teacher notes and the answer key, not on a student slide, sheet or organizer. The seedling grab points lesson is
+  the model: it asks, and leaves the answers to the students.
+- Do not name a specific mechanism for a company-built part (a gripper, a sampler, a syringe, a pump, a hook mounting) on a student-facing page.
+  Alternatives are the students' job to think of and defend (MATE wants them to evaluate alternatives and justify choices).
+- Never write code for the team's vehicle or float. A worked example of a general idea, on made-up numbers, is teaching; code that would
+  run on their robot is not.
+- If new content would propose a design, an algorithm or a build detail for a competition task, flag it to the author before adding it.
+- Advice to the author in conversation is advisory input to a mentor. It is not a spec, and it does not go onto a page for students.
+
+Decisions so far (2026-12-14): the "Two ways to measure it" turbidity slide stays as a question about alternatives, and the syringe and pump
+wording was removed from it. The author judged the Cargo Docking steering rule (a tag's position and size, with made-up numbers) acceptable,
+because leading students toward an algorithm is not the same as giving them code, and they still implement it. That is his call, and the
+lesson's teacher notes should say so if a judge ever asks.
+
 ## Privacy
 
 `privacy.md` (`/privacy/`) says what this site loads and stores: nothing stored in the browser, no cookies, forms or

@@ -88,7 +88,7 @@ Seagrass is the first thing in Task 1. The competition wants a team to collect s
 
 The sample is salt and milk in water, in a 2 inch pipe on a 1/2 inch base, under a 3 inch cap with a rope. The manual says the salt is there to make it denser; it does not say why. The likely reason is that the denser sample stays low in the pipe once the cap is off, with the pool water above it. That is an inference. The Cloudy Water Lab lets students try the layers in a glass.
 
-A team may read the turbidity in the pool or return a sample to the surface side of the pool. The manual does not say how to collect a sample, and what a company makes (a syringe, a bottle) is its own debris if left in the pool. Slides 8 to 10 put the two ways in front of students: lower a probe into the pipe (it has to be narrow enough, reach the bottom layer and not stir it), or bring some up and read it on the deck. Neither is the manual's method, and neither has been tested.
+A team may read the turbidity in the pool or return a sample to the surface side of the pool. The manual does not say how to collect a sample, and anything a company makes is its own debris if left in the pool. Slides 8 to 10 put the two ways in front of students: lower a probe into the pipe (it has to be narrow enough, reach the bottom layer and not stir it), or bring some up and read it on the deck. Neither is the manual's method, and neither has been tested.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/turbidity-two-ways.svg' | relative_url }}" alt="A probe lowered into the pipe, and a tube drawing a sample up to be read on the deck" style="max-width: 100%; height: auto;">

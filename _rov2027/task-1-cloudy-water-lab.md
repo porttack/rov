@@ -85,7 +85,7 @@ The Ranger turbidity sample is milk and salt in water, in a 2 inch pipe. The man
 4. Look from the side. Where is the cloudy water? Look down at the target. Can you see the pattern?
 5. Poke it with the spoon and watch what happens to the layers.
 
-Then ask where a probe or a syringe tube should go, and what stirring would do to the reading. The Seagrass lesson's slides 8 to 10 show the two ways, a probe in the pipe or a sample brought to the surface. Nobody drinks it.
+Then ask where a probe or a sample should be taken from, and what stirring would do to the reading. The Seagrass lesson's slides 8 to 10 show the two ways, a probe in the pipe or a sample brought to the surface. Nobody drinks it.
 
 ## The period (45 min)
 
