@@ -8,7 +8,7 @@ task: 1
 classes: [scout, ranger]
 slides: /rov2027/crab-slides/
 slides_label: "Slides"
-subtitle: "One period: how an invader changes an eelgrass bed, what trapping does about it, and how to swap a trap with an ROV. A food web sheet, and a Ranger toy model of growth and trapping."
+subtitle: "How an invader changes an eelgrass bed, what trapping does about it, and how to swap a trap with an ROV. A food web sheet, and a Ranger toy model of growth and trapping."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/crab-organizer/ }

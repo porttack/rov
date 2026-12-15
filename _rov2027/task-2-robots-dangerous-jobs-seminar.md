@@ -5,7 +5,7 @@ title: "Robots and Dangerous Jobs: A Socratic Seminar on the Scout Manual"
 order: 7
 task: 2
 classes: [scout]
-subtitle: "One class period: when should a robot go instead of a person? A reading on robots outside the space station, three corners and a fishbowl."
+subtitle: "When should a robot go instead of a person? A reading on robots outside the space station, three corners and a fishbowl."
 slides: /rov2027/seminar-slides/
 slides_label: "Slides"
 source: original

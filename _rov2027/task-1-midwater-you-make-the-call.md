@@ -8,7 +8,7 @@ task: 1
 classes: [ranger]
 slides: /rov2027/midwater-slides/
 slides_label: "Slides"
-subtitle: "One period, a Ranger task that Scouts can learn from: build the first-seen and last-seen table from a log, then grade a program's calls against a person's with true and false positives. Two printable pages."
+subtitle: "A Ranger task that Scouts can learn from: build the first-seen and last-seen table from a log, then grade a program's calls against a person's with true and false positives. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/midwater-organizer/ }

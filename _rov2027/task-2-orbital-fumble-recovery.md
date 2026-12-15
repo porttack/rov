@@ -8,7 +8,7 @@ task: 2
 classes: [ranger]
 slides: /rov2027/fumble-slides/
 slides_label: "Slides"
-subtitle: "One period, Ranger: park on the bottom, let a teammate throw a tool in, rise and catch it before it lands. Scoring, a made-up race between the tool and the vehicle, and a plan. Two printable pages."
+subtitle: "Ranger: park on the bottom, let a teammate throw a tool in, rise and catch it before it lands. Scoring, a made-up race between the tool and the vehicle, and a plan. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/fumble-organizer/ }

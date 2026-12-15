@@ -192,6 +192,19 @@ permalink: /rov2027/seagrass-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -472,6 +485,7 @@ const SLIDES = [
   "notes": "A Secchi disk is a black and white disk on a rope, in use since the 1860s. You lower it until the pattern disappears and read the rope. The drawing shows two example columns: clear water with a Secchi depth of 6 m and cloudy water with 2 m. The plants drawn along the sloping bottom stop at about 9 m in the clear column and about 3 m in the cloudy one, which is the made-up 1.5 times rule used on the next worksheet. It is an illustration, not a measurement. I could not find a free photo of the same scene at two known Secchi depths, so this is our drawing."
  },
  {
+  "rangerOnly": true,
   "kind": "image",
   "wide": true,
   "kicker": "Ranger",
@@ -488,6 +502,7 @@ const SLIDES = [
   "notes": "2027 RANGER Manual, Task 1.1, pp. 27 to 28: the water sample is inside a 2 inch pipe attached to a 1/2 inch PVC base. The cover is a 3 inch PVC end cap with a rope as the carrying mechanism. Removing the cover (under the ROV's control and no longer touching the pipe) is 5 points, and the cover is not debris, so it can stay on the bottom or come up. Reporting the sample's turbidity in NTU and its level (zero under 5 NTU, low 5 to 40, medium 40 to 500, high over 500) is 5 more; the level has to match the sample. The rope floating a little is the teacher's detail, not the manual's. Scout has no turbidity task; skip these three slides with a Scout-only class."
  },
  {
+  "rangerOnly": true,
   "kind": "bullets",
   "kicker": "Ranger",
   "title": "Why is the sample salty?",
@@ -500,6 +515,7 @@ const SLIDES = [
   "notes": "The manual says the sample is mixed with salt to increase its density, and with milk to provide turbidity. It does not say why. A reasonable guess is that the denser sample stays at the bottom of the pipe after the cover comes off, with the pool water on top, the way a salty layer sits under fresh water. That is an inference; the Cloudy Water Lab lets students try it in a glass. Ask: what would happen to the reading if the layers got mixed?"
  },
  {
+  "rangerOnly": true,
   "kind": "image",
   "wide": true,
   "kicker": "Ranger",
@@ -517,103 +533,15 @@ const SLIDES = [
  },
  {
   "kind": "bullets",
-  "pause": 20,
   "kicker": "Worksheet, page 1",
-  "title": "Six sites, one pattern",
+  "title": "Two sites, one question",
   "bullets": [
-   "A survey team measured how far they could see (Secchi depth) at six sites",
-   "They also found the deepest eelgrass at each",
-   "Plot the six points. What do you see?"
+   "Clear site: you can see 6 m down. Eelgrass grows to about 9 m.",
+   "Cloudy site: you can see 2 m down. Eelgrass grows to about 3 m.",
+   "What do you notice?",
+   "Why might light explain it?"
   ],
-  "notes": "The numbers are made up for the exercise. Field studies of real beds find the same kind of pattern, deeper plants where the water is clearer, but these are not data and the straight line is a teaching simplification. Students plot Secchi depth across and deepest eelgrass down the side, with 0 at the top, because that is how depth is drawn. Then they draw a line through the points by eye."
- },
- {
-  "kind": "chart",
-  "compact": true,
-  "kicker": "Check",
-  "title": "Clearer water, deeper plants",
-  "chart": {
-   "w": 440,
-   "h": 420,
-   "xmin": 0,
-   "xmax": 7,
-   "ymin": 0,
-   "ymax": 10,
-   "xticks": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "yticks": [
-    0,
-    2,
-    4,
-    6,
-    8,
-    10
-   ],
-   "xlabel": "Secchi depth (m): how far you can see",
-   "ylabel": "Deepest eelgrass (m)",
-   "invertY": true,
-   "series": [
-    {
-     "color": "#4a6a8a",
-     "pts": [
-      [
-       0,
-       0.25333333333333385
-      ],
-      [
-       7,
-       10.613333333333333
-      ]
-     ],
-     "dashed": true
-    },
-    {
-     "color": "#2e8b2e",
-     "noline": true,
-     "pts": [
-      [
-       1,
-       1.8
-      ],
-      [
-       2,
-       3.1
-      ],
-      [
-       3,
-       4.6
-      ],
-      [
-       4,
-       6.4
-      ],
-      [
-       5,
-       7.6
-      ],
-      [
-       6,
-       9.1
-      ]
-     ]
-    }
-   ]
-  },
-  "bullets": [
-   "Each dot is a site",
-   "The dashed line is a best fit",
-   "At a Secchi depth of 3.5 m: about 5.5 m",
-   "At 7 m: about 10 or 11 m, but that is past the data"
-  ],
-  "notes": "The dashed line is a least squares fit to the six made-up points: about 1.5 times the Secchi depth, plus a quarter of a meter. Predictions inside the data are safer than predictions beyond it. Ask why a prediction at 7 m is less trustworthy (the line may bend, other things like the bottom type matter)."
+  "notes": "The two sites are the two columns of the Secchi drawing on slide 7. The numbers are made up. Two sites make a comparison, not a pattern: ask what more sites would tell you. At both sites the eelgrass reaches about 1.5 times the Secchi depth, which is how the made-up numbers were built, not a fact about eelgrass. Students fill in the table and questions on worksheet page 1, then say it with evidence on the next slide."
  },
  {
   "kind": "bullets",
@@ -683,7 +611,7 @@ const SLIDES = [
    "What does the vehicle have to do to let go?",
    "Pick one. Say why."
   ],
-  "notes": "The manual does not say how to pick the prop up; that is the team's design. A seedling has no handle, unlike the crab trap, which has a U-bolt. What the manual requires is the end state: the base tee completely inside the black square, and staying there. Let students argue A to D and add their own. Let them propose their own first. Only then, if the room is stuck, offer a menu of three or more with "add your own" and do not rank them: a pinch or claw on the branch or the run, a hook or pin into an opening, a cup, scoop or net, a fork under the run, pushing it with a flat plate or the nose, something of their own. Trade-offs to draw out: alignment and approach angle, whether the pipe cleaners snag, whether the prop drags or tips on release, whether it can be pushed into place instead of carried, how much control the pilot has with a 3D view only on a camera. Mentors teach and inspire; the students design."
+  "notes": "The manual does not say how to pick the prop up; that is the team's design. A seedling has no handle, unlike the crab trap, which has a U-bolt. What the manual requires is the end state: the base tee completely inside the black square, and staying there. Let students argue A to D and add their own. Let them propose their own first. Only then, if the room is stuck, offer a menu of three or more with \"add your own\" and do not rank them: a pinch or claw on the branch or the run, a hook or pin into an opening, a cup, scoop or net, a fork under the run, pushing it with a flat plate or the nose, something of their own. Trade-offs to draw out: alignment and approach angle, whether the pipe cleaners snag, whether the prop drags or tips on release, whether it can be pushed into place instead of carried, how much control the pilot has with a 3D view only on a camera. Mentors teach and inspire; the students design."
  },
  {
   "kind": "image",
@@ -719,9 +647,10 @@ const SLIDES = [
   "notes": "2027 SCOUT Manual, p. 21: the base tee must be completely inside the black pipe of the designated area; both tees in each square, and both stay for the whole run. If one is moved out the points for planting are lost, and the team may replant to regain them."
  },
  {
+  "rangerOnly": true,
   "kind": "bullets",
   "pause": 15,
-  "kicker": "Going further",
+  "kicker": "Ranger",
   "title": "Compare two years of a bed",
   "bullets": [
    "Last year's bed and today's, each a 10 by 10 grid",
@@ -1111,6 +1040,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

@@ -8,7 +8,7 @@ task: 2
 classes: [scout, ranger]
 slides: /rov2027/find-the-eye-slides/
 slides_label: "Slides"
-subtitle: "One or two class periods: read a hurricane's position off a map in degrees and minutes, starting from the coordinate plane. Two printable worksheets. Ranger adds a day with the Hurricane Map Tool."
+subtitle: "Read a hurricane's position off a map in degrees and minutes, starting from the coordinate plane. Two printable worksheets. Ranger adds a day with the Hurricane Map Tool."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/find-the-eye-organizer/ }

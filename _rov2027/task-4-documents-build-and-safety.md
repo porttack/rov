@@ -7,7 +7,7 @@ task: 4
 classes: [scout, ranger]
 slides: /rov2027/documents-safety-slides/
 slides_label: "Slides"
-subtitle: "One period: the documents, the safety and workmanship inspections, size and weight, and the dates, with their points and penalties, for Scout and Ranger."
+subtitle: "The documents, the safety and workmanship inspections, size and weight, and the dates, with their points and penalties, for Scout and Ranger."
 source: original
 ---
 

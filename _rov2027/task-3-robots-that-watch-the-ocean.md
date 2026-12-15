@@ -7,7 +7,7 @@ task: 3
 classes: [scout, ranger]
 slides: /rov2027/floats-slides/
 slides_label: "Slides"
-subtitle: "One period: the story of real profiling floats, then how ours compares. Slides adapted from the CS50 Profiling Float deck, with a two page graphic organizer. No coding for Scouts."
+subtitle: "The story of real profiling floats, then how ours compares. Slides adapted from the CS50 Profiling Float deck, with a two page graphic organizer. No coding for Scouts."
 source: original
 extra_links:
   - { label: "Graphic organizer (2 pages, front and back)", url: /rov2027/floats-organizer/ }

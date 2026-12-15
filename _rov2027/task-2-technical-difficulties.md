@@ -8,7 +8,7 @@ task: 2
 classes: [ranger]
 slides: /rov2027/technical-difficulties-slides/
 slides_label: "Slides"
-subtitle: "One period, Ranger: cut the vehicle's communications and have it surface by itself, by program or by buoyancy, then signal. Points, ideas for noticing the loss (one worked as an example), buoyancy arithmetic and a plan. Two printable pages."
+subtitle: "Ranger: cut the vehicle's communications and have it surface by itself, by program or by buoyancy, then signal. Points, ideas for noticing the loss (one worked as an example), buoyancy arithmetic and a plan. Two printable pages."
 source: original
 extra_links:
   - { label: "Worksheet: score the runs, one idea for noticing, buoyancy (2 pages)", url: /rov2027/technical-difficulties-worksheet/ }

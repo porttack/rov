@@ -9,7 +9,7 @@ slides: /rov2027/task2-summary-scout-slides/
 slides_label: "Scout slides"
 slides_ranger: /rov2027/task2-summary-ranger-slides/
 slides_ranger_label: "Ranger slides"
-subtitle: "One period: every step of Task 2 by its name, with its points, for Scout and for Ranger, and the ways to lose or gain them."
+subtitle: "Every step of Task 2 by its name, with its points, for Scout and for Ranger, and the ways to lose or gain them."
 source: original
 ---
 

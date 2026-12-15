@@ -8,7 +8,7 @@ task: 2
 classes: [scout, ranger]
 slides: /rov2027/sgant-slides/
 slides_label: "Slides"
-subtitle: "One period: install a space-to-ground antenna in a port and keep it there. Scout earns 10 points. Ranger earns 10 and 5 more for connecting the power and communications link. Scoring, fit and slack arithmetic, and a plan. Two printable pages."
+subtitle: "Install a space-to-ground antenna in a port and keep it there. Scout earns 10 points. Ranger earns 10 and 5 more for connecting the power and communications link. Scoring, fit and slack arithmetic, and a plan. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/sgant-organizer/ }

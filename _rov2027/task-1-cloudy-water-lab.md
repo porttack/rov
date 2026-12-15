@@ -8,7 +8,7 @@ task: 1
 classes: [scout, ranger]
 slides: /rov2027/seagrass-lab-slides/
 slides_label: "Slides"
-subtitle: "One period of hands-on work with a glass and some milk: how does the amount of cloud change how far light gets through? A Secchi-disk idea, a worksheet, and an extension with a Pico and a light sensor."
+subtitle: "Hands-on work with a glass and some milk: how does the amount of cloud change how far light gets through? A Secchi-disk idea, a worksheet, and an extension with a Pico and a light sensor."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/cloudy-water-organizer/ }

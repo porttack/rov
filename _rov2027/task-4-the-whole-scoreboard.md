@@ -7,7 +7,7 @@ task: 4
 classes: [scout, ranger]
 slides: /rov2027/scoreboard-slides/
 slides_label: "Slides"
-subtitle: "One period: every part of the total score for Scout (360) and Ranger (805), the time bonus, and the penalties and disqualifications that apply to the whole product demonstration."
+subtitle: "Every part of the total score for Scout (360) and Ranger (805), the time bonus, and the penalties and disqualifications that apply to the whole product demonstration."
 source: original
 ---
 

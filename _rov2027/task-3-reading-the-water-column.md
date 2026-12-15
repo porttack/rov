@@ -7,7 +7,7 @@ task: 3
 classes: [scout, ranger]
 slides: /rov2027/water-column-slides/
 slides_label: "Slides"
-subtitle: "One period, no materials: why a float sinks and rises, what a thermocline is, and how to read temperature and light against depth. A worksheet with a density problem and a graph."
+subtitle: "Why a float sinks and rises, what a thermocline is, and how to read temperature and light against depth. A worksheet with a density problem and a graph."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/water-column-organizer/ }

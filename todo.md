@@ -78,6 +78,10 @@ Embedded from YouTube; only checked that they can be embedded. Watch and correct
 
 ## Todo
 
+- **R tags for Ranger-only material (author's request, 2026-12-14).** Done for the seagrass lesson: a boxed, collapsible "R" section in the lesson page (`.ranger-box`, `.rbadge` in `assets/main.scss`), an "R: Ranger only" badge on slides (`rangerOnly: true` in `rov2027/seagrass-slides.html`, and the badge code in that deck's template), and an R / Ranger tag on the worksheet and organizer parts. Do the same for the other lessons that mix the classes (Green Crab, Deep Sea Relay, Solar Panel Pit Stop, Cargo Docking, SGANT, Find the Eye, Water Column, Float Lab, Cloudy Water Lab). Each deck has its own copy of the template, so the badge code has to be copied into each.
+- **Plan table with manual references and points.** Done for the seagrass lesson (columns: slides, what, in the manual with links, points Scout / Ranger, minutes). Do the same for the other lessons. ROV sessions are 2 to 4 hours, not 45 minutes; the old "The period (N min)" sections assume short periods.
+- **Materials lists.** The author wants a materials list at the top of a lesson that needs materials, and nothing otherwise. Seagrass now has none. The Cloudy Water Lab and Float Lab have a Materials section part way down; move it to the top.
+- **"One period" subtitles** were removed from all lesson subtitles on 2026-12-14. Check the body text of the lessons for the same phrasing ("one period", "Allow about 30 minutes").
 - Decide the PAUSE bars in the slide decks (the author wants to think about it). The newest decks (Technical Difficulties, the seminar) have none.
 - Per-class worksheets: some sheets say "Scouts do parts 1 and 4" in the lesson text. Decide whether each class gets its own sheet.
 - Move lessons from `/rov2027/<name>/` to `/2027/...`? The class lists are already at `/2027/scoutlessons/` and `/2027/rangerlessons/`.

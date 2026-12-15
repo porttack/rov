@@ -7,7 +7,7 @@ task: 3
 classes: [scout, ranger]
 slides: /rov2027/float-lab-slides/
 slides_label: "Slides"
-subtitle: "One period of hands-on work: a bottle diver that sinks when you squeeze it, and a tank of warm water floating on cold. Why a float changes volume, and what a thermocline looks like."
+subtitle: "Hands-on work: a bottle diver that sinks when you squeeze it, and a tank of warm water floating on cold. Why a float changes volume, and what a thermocline looks like."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/float-lab-organizer/ }

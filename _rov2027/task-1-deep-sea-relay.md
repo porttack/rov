@@ -8,7 +8,7 @@ task: 1
 classes: [scout, ranger]
 slides: /rov2027/deep-sea-relay-slides/
 slides_label: "Slides"
-subtitle: "One period: the seafloor node, a pressure and tilt sensor and the connector between them, with the Ranger additions (generator and leveling). Pressure and depth, and the arithmetic of turning a bolt. Two printable pages."
+subtitle: "The seafloor node, a pressure and tilt sensor and the connector between them, with the Ranger additions (generator and leveling). Pressure and depth, and the arithmetic of turning a bolt. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/deep-sea-relay-organizer/ }

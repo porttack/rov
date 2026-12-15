@@ -8,7 +8,7 @@ task: 2
 classes: [scout, ranger]
 slides: /rov2027/solar-panel-slides/
 slides_label: "Slides"
-subtitle: "One period: Scout swaps a solar panel for 20 points. Ranger does seven steps in order, switching the power off first, for 45. Order, scoring and what a bump costs, then fitting and lifting arithmetic. Two printable pages."
+subtitle: "Scout swaps a solar panel for 20 points. Ranger does seven steps in order, switching the power off first, for 45. Order, scoring and what a bump costs, then fitting and lifting arithmetic. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/solar-panel-organizer/ }

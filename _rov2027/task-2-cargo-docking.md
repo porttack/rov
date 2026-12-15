@@ -8,7 +8,7 @@ task: 2
 classes: [scout, ranger]
 slides: /rov2027/cargo-docking-slides/
 slides_label: "Slides"
-subtitle: "One period: carry a cargo payload into a docking bay. Scout gets 10 points. Ranger gets 10 by hand or 20 hands-off, guided by a camera in the bay and a printed tag. Scoring, camera rules, and ideas for how a program could use the tag. Two printable pages."
+subtitle: "Carry a cargo payload into a docking bay. Scout gets 10 points. Ranger gets 10 by hand or 20 hands-off, guided by a camera in the bay and a printed tag. Scoring, camera rules, and ideas for how a program could use the tag. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/cargo-docking-organizer/ }
