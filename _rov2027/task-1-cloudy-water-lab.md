@@ -26,6 +26,7 @@ extra_links:
 - Sources: 2027 SCOUT Manual, background p. 10 (water-quality monitoring and turbid water); 2027 RANGER Manual, Task 1.1, pp. 27 to 28 (the turbidity task and its milk and salt sample).
 - I have NOT run this lab. The brief suggested a Secchi disk in a tub with silt. A Secchi disk is a real instrument, but in a shallow tub you see the disk all the way to the bottom, so I changed it to the transparency-tube method: pour a cloudy mixture over a printed black and white target until it disappears and measure the height. The milk amounts (1/4, 1/2, 1 teaspoon per cup) are a guess. Try it once and adjust the amounts on the worksheet and slide 4.
 - The Pico snippet is untested. It uses ADC(26) and read_u16(), which I believe are right for MicroPython on a Pico, and the wiring is a standard photoresistor divider. Check on a real board.
+- Added 2026-12-14, from the teacher's questions: a short Ranger test of whether salty milk water stays in a layer under plain water (slide 7 and the section A sample that stays put). The amounts are my guess and I have not tried it, so try it before class and adjust the salt. The manual says only that the salt makes the sample denser; the reason is my inference.
 -->
 
 This is the hands-on companion to [Seagrass: Light and Clear Water]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}). The main lesson needs no materials; this one needs a glass and some milk. Oceanographers measure how clear water is by lowering a black and white disk until it vanishes. Here you turn that around: fix the thickness of water and change how cloudy it is.
@@ -58,9 +59,10 @@ Students can:
 ## Materials
 
 - [Graphic organizer]({{ '/rov2027/cloudy-water-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/seagrass-lab-slides/' | relative_url }}). Nine slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
+- [Slides]({{ '/rov2027/seagrass-lab-slides/' | relative_url }}). Ten slides, two with a PAUSE HERE bar (slide 7 is for Ranger). Add `?outline=1` for the speaker notes.
 - [Worksheet]({{ '/rov2027/seagrass-lab-worksheet/' | relative_url }}). Page 1 is the lab. Page 2 is the sensor.
 - Per group or student: a clear straight-sided glass or jar (taller is better), a measuring cup, milk, a teaspoon, a ruler, and the printed target on worksheet page 1 (print at 100 percent).
+- For the Ranger sample test: salt, a spoon and a second small cup.
 - For the real instrument, if you have a deep tank or a pool: a Secchi disk, which is a jar lid painted in black and white quarters, a washer or two underneath and a string marked every 5 cm.
 - For the sensor part: a Raspberry Pi Pico, an LED and a 330 ohm resistor, a photoresistor and a 10 kilohm resistor, a clear cup.
 
@@ -73,6 +75,18 @@ Students can:
 
 Why this way? In a classroom tub you can see a Secchi disk all the way to the bottom of clear water, so a real Secchi depth does not fit. Fixing the layer of water and changing the milk is the same physics: the thicker the layer and the cloudier the water, the less light gets through.
 
+## A sample that stays put (Ranger)
+
+The Ranger turbidity sample is milk and salt in water, in a 2 inch pipe. The manual says the salt makes it denser; it does not say why. This is a small test of the likely reason, that the dense cloudy sample stays low in the pipe once the cover is off.
+
+1. Stir a spoonful of salt and about half a teaspoon of milk into half a cup of water.
+2. Pour it into a clean glass.
+3. Pour plain water slowly over the back of a spoon so it settles on top.
+4. Look from the side. Where is the cloudy water? Look down at the target. Can you see the pattern?
+5. Poke it with the spoon and watch what happens to the layers.
+
+Then ask where a probe or a syringe tube should go, and what stirring would do to the reading. The Seagrass lesson's slides 8 to 10 show the two ways, a probe in the pipe or a sample brought to the surface. Nobody drinks it.
+
 ## The period (45 min)
 
 **Launch (5 min).** Slides 1 and 2. The disk on a rope, and the glass version.
@@ -81,11 +95,13 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 
 **What to expect and say it (10 min).** Slides 5 and 6.
 
-**Going further (about 20 min).** Slide 7 and worksheet page 2.
+**The sample that stays put, Ranger (8 min).** Slide 7 and the section above. Scouts can watch or skip it.
 
-**Points (2 min).** Slide 8. The Ranger turbidity items; Scout has none.
+**Going further (about 20 min).** Slide 8 and worksheet page 2.
 
-**Exit ticket (3 min).** Slide 9.
+**Points (2 min).** Slide 9. The Ranger turbidity items; Scout has none.
+
+**Exit ticket (3 min).** Slide 10.
 
 ## Answer key
 
@@ -102,6 +118,7 @@ Why this way? In a classroom tub you can see a Secchi disk all the way to the bo
 - Part 2. Find where the pattern vanishes: 1, disappears, height
 - Part 3. What the numbers say: half, same, scattered
 - Part 5. Give cloudiness a number: NTU, LED, know, unknown, 5, 5
+- Part 7. Ranger, does the sample stay put?: denser, low, mixes, bottom
 
 </details>
 

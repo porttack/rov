@@ -381,117 +381,129 @@ permalink: /rov2027/seagrass-lab-slides/
 const DECK_TITLE = "Cloudy Water Lab";
 const LESSON_HREF = "/rov2027/task-1-cloudy-water-lab/";
 const SLIDES = [
- {
-  "kind": "title",
-  "kicker": "MATE ROV 2027, Task 1 lab",
-  "title": "Cloudy Water Lab",
-  "subtitle": "How much cloudy water does it take to hide a pattern?",
-  "image": "/assets/img/rov2027/seagrass-meadow-poster.jpg",
-  "alt": "A conger eel at a baited camera in a seagrass meadow",
-  "credit": "Video still: Natural Resources Wales, CC BY 4.0, via Wikimedia Commons.",
-  "notes": "About 45 minutes. This is the hands-on companion to the Seagrass lesson; do that one first, or at least the slides on light. It needs a clear straight-sided glass, a measuring cup, milk, a teaspoon, a ruler and the printed target for each group. Print the worksheet at 100 percent so the target is the right size. The lab has not been run with students; try it once first."
- },
- {
-  "kind": "bullets",
-  "kicker": "Measuring clarity",
-  "title": "Scientists lower a disk until it vanishes",
-  "bullets": [
-   "A black and white disk on a rope",
-   "Lower it until you cannot see the pattern",
-   "That depth is the water's clarity",
-   "Our version: a glass and some milk"
-  ],
-  "notes": "That instrument is a Secchi disk, in use since the 1860s, and it is still how oceanographers and citizen scientists measure clarity. It needs deep water, and a classroom tub is too shallow: in clear water you can see the disk all the way to the bottom. So the lab turns the measurement around: fix the thickness of water, and change how cloudy it is."
- },
- {
-  "kind": "bullets",
-  "kicker": "Setup",
-  "title": "What you need",
-  "bullets": [
-   "A clear straight-sided glass or jar",
-   "A measuring cup, milk and a teaspoon",
-   "A ruler",
-   "The printed target, at 100 percent"
-  ],
-  "notes": "Taller glasses give more room. The target is a circle in black and white quarters, 3 cm across, on the worksheet. If the print is scaled, the lab still works; the sizes are not critical."
- },
- {
-  "kind": "bullets",
-  "pause": 20,
-  "kicker": "Worksheet, page 1",
-  "title": "Find where the pattern vanishes",
-  "bullets": [
-   "Glass on the target. Look straight down",
-   "Stir 1/4 teaspoon of milk into 1 cup of water",
-   "Pour it in slowly. Stop when the pattern disappears. Measure the height",
-   "Repeat with 1/2 and 1 teaspoon"
-  ],
-  "notes": "If the pattern vanishes in the first centimeter, halve all three milk amounts; if the glass fills and the pattern is still there, double them. Stir each mixture. Pour slowly and look straight down. The more milk, the less water it takes to hide the pattern. The amounts are a starting guess; the lab has not been run with students."
- },
- {
-  "kind": "bullets",
-  "kicker": "What to expect",
-  "title": "Double the milk, about half the height",
-  "bullets": [
-   "More milk, less water to hide the pattern",
-   "Milk times height comes out about the same",
-   "That is light being absorbed and scattered on its way through"
-  ],
-  "notes": "Expect scatter of about a third on the last row. If a group's numbers are all over the place, ask what changed between mixtures other than the milk (how well it was stirred, how they looked into the glass, the room light)."
- },
- {
-  "kind": "bullets",
-  "kicker": "Say it with evidence",
-  "title": "Claim, evidence, reasoning",
-  "bullets": [
-   "Claim: what happened to the height",
-   "Evidence: two numbers from your table",
-   "Reasoning: why that matters to a plant on the bottom"
-  ],
-  "notes": "Push for numbers in the evidence line and the light idea in the reasoning line."
- },
- {
-  "kind": "bullets",
-  "pause": 15,
-  "kicker": "Going further",
-  "title": "Give cloudiness a number",
-  "bullets": [
-   "Scientists report turbidity in a unit called NTU",
-   "A Pico, an LED and a light sensor can estimate it",
-   "Calibrate with cups you know, then read an unknown"
-  ],
-  "notes": "Ranger teams must report a sample's turbidity in NTU and its level (2027 RANGER Manual, pp. 27 to 28); the sample is water in a 2 inch pipe mixed with salt and milk. NTU is Nephelometric Turbidity Units. A calibration table of sensor reading against known milk levels turns a raw number into a level. No lasers in 2027, so use an ordinary LED. Worksheet page 2; code on the lesson page. Scouts who know the Pico can do this too."
- },
- {
-  "kind": "points",
-  "kicker": "Task 1.1: The Seagrass Field Championship",
-  "title": "Where the points are",
-  "col0": "What to do",
-  "rows": [
-   {
-    "item": "Check the Playing Conditions: remove the cover from the water sample",
-    "scout": "none",
-    "ranger": "5"
-   },
-   {
-    "item": "Check the Playing Conditions: report the turbidity, in NTU and as a level",
-    "scout": "none",
-    "ranger": "5"
-   }
-  ],
-  "source": "Scout has no turbidity item. Water quality is background for Scout.",
-  "notes": "Only the Ranger class has a turbidity item: remove the cover (5) and report the sample's turbidity in NTU and its level (5), 10 points in all (2027 RANGER Manual, Task 1, pp. 24 to 25). For Scout the manual mentions water-quality monitoring as part of restoration but has no scored turbidity step (2027 SCOUT Manual, p. 10). The lab is the idea behind the Ranger item, and Scout students can do it for the science. Check the points before the event."
- },
- {
-  "kind": "bullets",
-  "kicker": "Exit ticket",
-  "title": "One sentence",
-  "bullets": [
-   "Why does cloudy water hurt seagrass?",
-   "What would you change about the lab next time?"
-  ],
-  "notes": "Collect the worksheets or read the exit ticket lines aloud."
- }
+  {
+    "kind": "title",
+    "kicker": "MATE ROV 2027, Task 1 lab",
+    "title": "Cloudy Water Lab",
+    "subtitle": "How much cloudy water does it take to hide a pattern?",
+    "image": "/assets/img/rov2027/seagrass-meadow-poster.jpg",
+    "alt": "A conger eel at a baited camera in a seagrass meadow",
+    "credit": "Video still: Natural Resources Wales, CC BY 4.0, via Wikimedia Commons.",
+    "notes": "About 45 minutes. This is the hands-on companion to the Seagrass lesson; do that one first, or at least the slides on light. It needs a clear straight-sided glass, a measuring cup, milk, a teaspoon, a ruler and the printed target for each group. Print the worksheet at 100 percent so the target is the right size. The lab has not been run with students; try it once first."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Measuring clarity",
+    "title": "Scientists lower a disk until it vanishes",
+    "bullets": [
+      "A black and white disk on a rope",
+      "Lower it until you cannot see the pattern",
+      "That depth is the water's clarity",
+      "Our version: a glass and some milk"
+    ],
+    "notes": "That instrument is a Secchi disk, in use since the 1860s, and it is still how oceanographers and citizen scientists measure clarity. It needs deep water, and a classroom tub is too shallow: in clear water you can see the disk all the way to the bottom. So the lab turns the measurement around: fix the thickness of water, and change how cloudy it is."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Setup",
+    "title": "What you need",
+    "bullets": [
+      "A clear straight-sided glass or jar",
+      "A measuring cup, milk and a teaspoon",
+      "A ruler",
+      "The printed target, at 100 percent"
+    ],
+    "notes": "Taller glasses give more room. The target is a circle in black and white quarters, 3 cm across, on the worksheet. If the print is scaled, the lab still works; the sizes are not critical."
+  },
+  {
+    "kind": "bullets",
+    "pause": 20,
+    "kicker": "Worksheet, page 1",
+    "title": "Find where the pattern vanishes",
+    "bullets": [
+      "Glass on the target. Look straight down",
+      "Stir 1/4 teaspoon of milk into 1 cup of water",
+      "Pour it in slowly. Stop when the pattern disappears. Measure the height",
+      "Repeat with 1/2 and 1 teaspoon"
+    ],
+    "notes": "If the pattern vanishes in the first centimeter, halve all three milk amounts; if the glass fills and the pattern is still there, double them. Stir each mixture. Pour slowly and look straight down. The more milk, the less water it takes to hide the pattern. The amounts are a starting guess; the lab has not been run with students."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "What to expect",
+    "title": "Double the milk, about half the height",
+    "bullets": [
+      "More milk, less water to hide the pattern",
+      "Milk times height comes out about the same",
+      "That is light being absorbed and scattered on its way through"
+    ],
+    "notes": "Expect scatter of about a third on the last row. If a group's numbers are all over the place, ask what changed between mixtures other than the milk (how well it was stirred, how they looked into the glass, the room light)."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Say it with evidence",
+    "title": "Claim, evidence, reasoning",
+    "bullets": [
+      "Claim: what happened to the height",
+      "Evidence: two numbers from your table",
+      "Reasoning: why that matters to a plant on the bottom"
+    ],
+    "notes": "Push for numbers in the evidence line and the light idea in the reasoning line."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Ranger's sample",
+    "title": "Does cloudy water stay put?",
+    "bullets": [
+      "Stir a spoonful of salt and a little milk into water",
+      "Pour it into a glass, then pour clear water slowly over a spoon",
+      "Look from the side: where is the cloudy water?",
+      "Poke it with the spoon: what happens?"
+    ],
+    "notes": "The Ranger turbidity sample is milk and salt in water, in a 2 inch pipe, and the manual says the salt makes it denser (2027 RANGER Manual, Task 1.1, pp. 27 to 28; it does not say why). This is a small test of the idea that the denser sample stays low once the cover is off. A spoonful of salt and about half a teaspoon of milk in half a cup of water makes a salty cloudy mix. Put it in the glass first, then pour plain water slowly over the back of a spoon so it sits on top. From the side, the cloudy layer should stay at the bottom. Look down at the target through the clear water: the pattern is hidden by the cloudy layer even though most of the glass is clear. Then poke it with the spoon and watch the layers mix. The amounts are my guess and I have not tried it; adjust the salt until the layers hold. Nobody drinks it. Ask: if you read the turbidity with a probe or a syringe, where should it go, and what would stirring do to the reading?"
+  },
+  {
+    "kind": "bullets",
+    "pause": 15,
+    "kicker": "Going further",
+    "title": "Give cloudiness a number",
+    "bullets": [
+      "Scientists report turbidity in a unit called NTU",
+      "A Pico, an LED and a light sensor can estimate it",
+      "Calibrate with cups you know, then read an unknown"
+    ],
+    "notes": "Ranger teams must report a sample's turbidity in NTU and its level (2027 RANGER Manual, pp. 27 to 28); the sample is water in a 2 inch pipe mixed with salt and milk. NTU is Nephelometric Turbidity Units. A calibration table of sensor reading against known milk levels turns a raw number into a level. No lasers in 2027, so use an ordinary LED. Worksheet page 2; code on the lesson page. Scouts who know the Pico can do this too."
+  },
+  {
+    "kind": "points",
+    "kicker": "Task 1.1: The Seagrass Field Championship",
+    "title": "Where the points are",
+    "col0": "What to do",
+    "rows": [
+      {
+        "item": "Check the Playing Conditions: remove the cover from the water sample",
+        "scout": "none",
+        "ranger": "5"
+      },
+      {
+        "item": "Check the Playing Conditions: report the turbidity, in NTU and as a level",
+        "scout": "none",
+        "ranger": "5"
+      }
+    ],
+    "source": "Scout has no turbidity item. Water quality is background for Scout.",
+    "notes": "Only the Ranger class has a turbidity item: remove the cover (5) and report the sample's turbidity in NTU and its level (5), 10 points in all (2027 RANGER Manual, Task 1, pp. 24 to 25). For Scout the manual mentions water-quality monitoring as part of restoration but has no scored turbidity step (2027 SCOUT Manual, p. 10). The lab is the idea behind the Ranger item, and Scout students can do it for the science. Check the points before the event."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Exit ticket",
+    "title": "One sentence",
+    "bullets": [
+      "Why does cloudy water hurt seagrass?",
+      "What would you change about the lab next time?"
+    ],
+    "notes": "Collect the worksheets or read the exit ticket lines aloud."
+  }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
 
