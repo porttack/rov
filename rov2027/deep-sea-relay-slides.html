@@ -192,6 +192,19 @@ permalink: /rov2027/deep-sea-relay-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -459,6 +472,7 @@ const SLIDES = [
     "notes": "From the 2027 SCOUT Manual, Task 1.2, pp. 22 to 23: the primary node is built from 1/2 inch and 1 inch PVC pipe with a 1/2 inch handle (the manual's text also mentions a milk crate, which looks like a leftover from the Ranger text); the node sits on the surface at the start. The designated square is 40 cm by 40 cm of 1/2 inch PVC painted orange. The sensor is 1/2 inch and 1 inch PVC with rope as the carrying mechanism and four legs; its square is 40 cm by 40 cm, red. The connector is a 1/2 inch pipe in a 1 inch holder on 2 m of rope; the port on the node is 2 inch pipe. Each weighs under 10 N in water. The sensor and connector are drawn after MATE's own 2026 prop instructions for the similar eDNA sensor: a 2 inch pipe body with four small end caps on top, four 10 cm feet on a 1/2 inch base, a rope on top, a connector holder built from a short 1 inch pipe, a coupling and a reducer bushing, and a T-shaped 1/2 inch connector on 2 m of cable. The 2027 manual does not give those details, so the match is my guess. The drawing is ours."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger, Task 1.3",
@@ -584,6 +598,7 @@ const SLIDES = [
     "notes": "Water pressure rises with depth: in fresh water about 9.8 kPa for each meter (density 1000 kg per cubic meter times 9.8 m/s squared times 1 m), and about 10 kPa in sea water. The sensor in the task is a pressure and tilt sensor; the pressure half is how it would tell you its depth. This is not in the manual; it is the physics behind the sensor's name. Students fill in part 1 (the table) and part 2 (read the depth). Walk around: the common slip is forgetting that the air above the pool adds pressure too, which is why the worksheet gives the reading above the air."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger",
     "title": "Leveling the sensor",
@@ -596,6 +611,7 @@ const SLIDES = [
     "notes": "From the 2027 RANGER Manual, Task 1.3: each of the three legs has a 3/8 inch by 5 1/2 inch hex bolt with a nut in the 1/2 inch pipe; rotating a tee at the top of a leg turns the bolt in the nut and raises or lowers that leg. Any or all legs can be adjusted. The sensor must be leveled on the bottom of the pool, not at the surface, and the team shows the judge the bubble completely within the 2 degree circle (pp. 32 to 33). Worth 15 points. Scout does not level."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger",
@@ -611,6 +627,7 @@ const SLIDES = [
     "notes": "The manual's words: the bubble level showing the bubble completely within the 2 degree circle, and the company must show the station judge. The drawing is ours."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "pause": 10,
     "kicker": "Ranger, worksheet part 3",
@@ -995,6 +1012,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

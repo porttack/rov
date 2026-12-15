@@ -24,9 +24,12 @@ extra_links:
 - The Ranger props were redrawn 2026-12-14 from the 2027 Ranger manual's text (the crate's two 1 1/2 inch sensor-port pipes, the connector's two 1/2 inch pipes, the generator cover's handle and rope, the tee atop each leg); the shapes are my guesses. The prop drawings, the layout and the bubble level are ours, from the manual's words, not to scale and not MATE's figures. The Scout sensor and connector were redrawn 2026-12-14 after MATE's 2026 Scout prop instructions for the similar eDNA sensor (a 2 inch body with four small caps, four 10 cm feet, a rope, a holder built from a short 1 inch pipe, a coupling and a reducer bushing, and a T-shaped 1/2 inch connector on 2 m of cable). The 2027 manual does not say the sensor is built that way; that is my guess. The 2026 instructions are in the attic and are CC BY-NC-ND, so I looked at them and drew my own.
 - Standards are not on this page and none were checked.
 - Nothing here has been tried with students, and no step was run.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 A seafloor observatory needs power and a way to send data home. A node on the bottom does both, and instruments plug into it. Task 1.2 for Scout and 1.3 for Ranger is the underwater version: install a node, install a pressure and tilt sensor, and connect them. Ranger adds a power generator and a leveling job worth 15 points.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/primary-node-jason-ooi.jpg' | relative_url }}" alt="A remotely operated vehicle beside a seafloor primary node with crabs on it" style="max-width: 100%; height: auto;">
@@ -65,7 +68,14 @@ A seafloor observatory needs power and a way to send data home. A node on the bo
 
 ## The task in the manual
 
-Scout: install the node (10), install the sensor (5) and connect the sensor to the node (5), 20 points in all. Ranger: the same, plus a generator whose cover is removed (5) and a power connector installed (5), and leveling the sensor so the bubble sits completely inside a 2 degree circle (15). ([2027 SCOUT Manual, Task 1.2, pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23); [2027 RANGER Manual, Task 1.3, pp. 31 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=32).)
+Scout: install the node (10), install the sensor (5) and connect the sensor to the node (5), 20 points in all. ([2027 SCOUT Manual, Task 1.2, pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23).)
+
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the generator and leveling</summary>
+
+Ranger: the same, plus a generator whose cover is removed (5) and a power connector installed (5), and leveling the sensor so the bubble sits completely inside a 2 degree circle (15). ([2027 SCOUT Manual, Task 1.2, pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23); [2027 RANGER Manual, Task 1.3, pp. 31 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=32).)
+
+</details>
 
 ## If you were not in class
 
@@ -88,26 +98,18 @@ Students can:
 4. (Ranger) Work out how many turns of a bolt level a leg.
 5. Choose which step to practice first and say why.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/deep-sea-relay-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/deep-sea-relay-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/deep-sea-relay-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (8 min).** Slides 1 to 4. How does a camera on the seafloor get power and send its pictures home? Then the node photo and the first video.
-
-**The three pieces (12 min).** Slides 5 to 9. Node, sensor, connector; the Scout and Ranger props; where they sit; the connector video.
-
-**The points (7 min).** Slides 10 and 11, then worksheet Part 1.
-
-**Pressure and depth (10 min).** Slide 12, PAUSE HERE, and worksheet Part 2.
-
-**Leveling, Ranger (13 min).** Slides 13 to 15, PAUSE HERE, and worksheet Part 3. Scouts can follow along or start Part 4.
-
-**Plan and exit (5 min).** Slides 16 and 17 and Part 4.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 4 | Launch: How does a camera on the seafloor get power and send its pictures home? Then the node photo and the first video | none | none | 8 |
+| 5 to 9 | The three pieces: Node, sensor, connector; the Scout and Ranger props; where they sit; the connector video | [Scout pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23); [Ranger pp. 31 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=32) | none | 12 |
+| 10 and 11 | The points: , then worksheet Part 1 | [Scout p. 20](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21); [Ranger pp. 24 to 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=25) | 20 / 45 | 7 |
+| 12 | Pressure and depth: , PAUSE HERE, and worksheet Part 2 | not in the manual (physics) | none | 10 |
+| <span class="rbadge">R</span> 13 to 15 | Leveling, Ranger: , PAUSE HERE, and worksheet Part 3 | [Ranger pp. 32 to 33](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=33) | 0 / 15 | 13 |
+| 16 and 17 | Plan and exit: and Part 4 | none | none | 5 |
 
 ## Answer key
 

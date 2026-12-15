@@ -192,6 +192,19 @@ permalink: /rov2027/sgant-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -448,6 +461,7 @@ const SLIDES = [
     "notes": "2027 SCOUT Manual, Task 2.4, pp. 25 to 26. The SGANT is 1/2 inch PVC and a 2 gallon bucket lid; the port is 1/2 inch PVC and corrugated plastic sheeting; the SGANT starts on the pool deck. To install it the team inserts a section of 1/2 inch pipe into a slot cut in the sheet. The drawing is ours; the manual does not say whether the base is turned."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger 2.5",
@@ -539,6 +553,7 @@ const SLIDES = [
     "notes": "From both manuals. A good question: what on the vehicle could snag the SGANT as it backs away? Ask students to say where the vehicle should be when it lets go, and which way it should move first."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger",
     "title": "The link",
@@ -934,6 +949,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

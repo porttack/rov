@@ -24,9 +24,12 @@ extra_links:
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 - Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the Ranger SGANT has a bucket-lid dish on a 1 inch mast, a corrugated plastic piece, a base of two 1/2 inch sections and the link on its 1 m cable; the port has a slot and a 1 1/4 inch link port. Shapes and sizes are my guesses.
 - Scout SGANT and port redrawn 2026-12-14: a 2 gallon bucket-lid dish on a 1/2 inch pipe with a 1/2 inch pipe section as its base, and a corrugated sheet in a 1/2 inch frame with a slot. From the Scout manual's words only; the sizes are my guesses.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 Antennas are how a spacecraft phones home. When one fails, somebody has to swap it, and outside the station that means a spacewalk or a robot. Task 2.4 for Scout and 2.5 for Ranger is a pool version: install a new antenna in a port and keep it there. Ranger also has a power and communications link to plug in.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/sgant-spacewalk-nasa.jpg' | relative_url }}" alt="Two astronauts in white spacesuits working on the busy metal truss of the space station" style="max-width: 100%; height: auto;">
@@ -57,7 +60,12 @@ Antennas are how a spacecraft phones home. When one fails, somebody has to swap 
 
 Scout: install the SGANT (1/2 inch PVC and a 2 gallon bucket lid) into a port made of 1/2 inch PVC and corrugated plastic by putting a section of 1/2 inch pipe through a slot in the sheet. The SGANT must be off the vehicle and through, and below, the slot, and stay there for the whole run: 10 points. If it comes out the points are lost, and can be earned again by installing it again. It weighs under 10 N in water. ([2027 SCOUT Manual, Task 2.4, pp. 25 to 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26).)
 
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the bigger SGANT and the link</summary>
+
 Ranger: the same, but the SGANT is bigger (it has a 5 gallon bucket lid) and two sections of 1/2 inch pipe go through the slot (10 points). Then connect its power and communications link, a 1/2 inch pipe on a 1 meter cable, into a 1 1/4 inch PVC port on the base (5 points). The link must stay in too. ([2027 RANGER Manual, Task 2.5, p. 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=43).)
+
+</details>
 
 ## If you were not in class
 
@@ -80,26 +88,18 @@ Students can:
 4. Say what on a vehicle could pull a piece back out.
 5. Choose how to hold the SGANT and what to practice first.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/sgant-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/sgant-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/sgant-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (10 min).** Slides 1 to 4. How does a camera send a picture to Earth from space? Then the spacewalk photo and the video.
-
-**The props and the points (12 min).** Slides 5 to 8. The Scout props, the Ranger props, how a slot locks, and the points.
-
-**Score the runs (8 min).** Slide 9, PAUSE HERE, worksheet Part 1.
-
-**It has to stay, and the link (8 min).** Slides 10 and 11.
-
-**Fit and slack (8 min).** Slide 12, PAUSE HERE, Parts 2 and 3.
-
-**Plan and exit (4 min).** Slides 13 and 14 and Part 4.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 4 | Launch: How does a camera send a picture to Earth from space? Then the spacewalk photo and the video | none | none | 10 |
+| 5 to 8 | The props and the points: The Scout props, the Ranger props, how a slot locks, and the points | [Scout pp. 25 to 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26); [Ranger p. 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=44) | 10 / 15 | 12 |
+| 9 | Score the runs: , PAUSE HERE, worksheet Part 1 | [Scout pp. 25 to 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26); [Ranger p. 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=44) | 10 / 15 | 8 |
+| 10 and 11 | It has to stay, and the link | [Ranger p. 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=44) | 0 / 5 (the link) | 8 |
+| 12 | Fit and slack: , PAUSE HERE, Parts 2 and 3 | not in the manual (made-up sizes) | none | 8 |
+| 13 and 14 | Plan and exit: and Part 4 | none | none | 4 |
 
 ## Answer key
 

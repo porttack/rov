@@ -23,9 +23,12 @@ extra_links:
 - The drawings are ours, not to scale.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 - Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the tool frame is shown tilted and sinking, and the square has a pipe tee at each corner. Shapes and sizes are my guesses.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 A tool floats away on a spacewalk and nobody gets it back. The 2027 task takes that fear and puts it in the pool. The vehicle waits on the bottom, a teammate throws a tool into the water, and the vehicle rises to catch it before it lands. A catch in the water is worth 15 points, a catch on the bottom 5.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/sts126-spacewalk-nasa.jpg' | relative_url }}" alt="An astronaut in a white spacesuit standing on a foot restraint at the end of a robot arm, carrying a large box, against black space" style="max-width: 100%; max-height: 520px; width: auto; height: auto;">
@@ -77,26 +80,18 @@ Students can:
 4. Say what the vehicle must do before the tool is thrown.
 5. Choose which part of the run to practice first and say why.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/fumble-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/fumble-slides/' | relative_url }}). Thirteen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/fumble-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (10 min).** Slides 1 to 4. You drop your pencil: what do you do first? Then the real spacewalk photo and the first video.
-
-**The task and the points (10 min).** Slides 5 to 7. The tool and the square, locate, throw, catch, and the points.
-
-**Score the runs (8 min).** Slide 8, PAUSE HERE, worksheet Part 1 and Part 2.
-
-**Tied down (5 min).** Slide 9, the second video.
-
-**The race (12 min).** Slides 10 and 11, PAUSE HERE, Part 3.
-
-**Plan and exit (5 min).** Slides 12 and 13 and Part 4.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 4 | Launch: You drop your pencil: what do you do first? Then the real spacewalk photo and the first video | none | none | 10 |
+| 5 to 7 | The task and the points: The tool and the square, locate, throw, catch, and the points | [Ranger pp. 36 to 37](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=37) | 0 / 25 | 10 |
+| 8 | Score the runs: , PAUSE HERE, worksheet Part 1 and Part 2 | [Ranger pp. 36 to 37](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=37) | 0 / 25 | 8 |
+| 9 | Tied down: , the second video | none | none | 5 |
+| 10 and 11 | The race: , PAUSE HERE, Part 3 | not in the manual (made-up numbers) | none | 12 |
+| 12 and 13 | Plan and exit: and Part 4 | none | none | 5 |
 
 ## Answer key
 

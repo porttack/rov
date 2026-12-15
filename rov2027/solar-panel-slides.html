@@ -192,6 +192,19 @@ permalink: /rov2027/solar-panel-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -460,6 +473,7 @@ const SLIDES = [
     "notes": "2027 SCOUT Manual, Task 2.1, pp. 23 to 24. Removed means out of the pool and placed on the pool deck. Installed means no longer in contact with the ROV and placed between the two parallel 1/2 inch pipes, with the panel's 2 inch pipe touching both. Missions of Task 2 may be done in any order."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger",
@@ -475,6 +489,7 @@ const SLIDES = [
     "notes": "2027 RANGER Manual, Task 2.1, pp. 34 to 36: identify the damaged area, disconnect the array (breaker and main power, either of those two first), remove the damaged panel and replace it with a new one, then reconnect the array. The manual says the breaker and the main power are both needed to disconnect; it does not say which comes first. Companies can do several steps, move to other tasks, and return. Ask: why might the designers force the order?"
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger",
@@ -562,6 +577,7 @@ const SLIDES = [
     "notes": "Students do part 1 of the worksheet. The ordering answer is in the lesson page's key. The order of steps 2 and 3 is open (the manual requires both before removing the panel, in either order), and so is the order of 6 and 7, so accept either, but 1 must be first, 4 before 5, and 5 before 6 and 7."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger",
     "title": "The lights must stay on",
@@ -980,6 +996,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

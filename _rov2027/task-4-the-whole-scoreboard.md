@@ -19,6 +19,7 @@ source: original
 - Open questions for MATE: Task 1's listed items add to 120 but the manual states 125; the marketing display is 60 in the overview but up to 50 per judge in its own section; the manual says engineering and communication are 40 percent of the score but the listed 300 is about 37 percent of 805.
 - I did not find the illegal communication penalty in the Scout manual's procedural section; the slide marks it Ranger.
 - Regional competitions may not include all parts or two attempts.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 The tasks are only part of the score. This lesson shows every part of the total for Scout and Ranger, the time bonus, and the penalties and disqualifications that apply to the whole product demonstration. The next lesson covers documents, build and safety in detail.
@@ -32,23 +33,17 @@ Students can:
 3. List the penalties in the pool and what each costs.
 4. List what leads to no score or disqualification.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/scoreboard-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/scoreboard-slides/' | relative_url }}). Add `?outline=1` for the speaker notes.
-- Pencils. Nothing else.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (5 min).** Slide 1.
-
-**The totals (12 min).** Slides 2 to 4. Add up each column.
-
-**Time bonus and penalties (13 min).** Slides 5 to 7.
-
-**Team talk (8 min).** Slide 8.
-
-**Exit ticket (2 min).** Slide 9.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 | Launch | none | none | 5 |
+| 2 to 4 | The totals: Add up each column | [Scout pp. 4 to 5](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=5); [Ranger pp. 5 to 6](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=6) | 360 / 805 | 12 |
+| 5 to 7 | Time bonus and penalties | Overview | none | 13 |
+| 8 | Team talk | none | none | 8 |
+| 9 | Exit ticket | none | none | 2 |
 
 ## Scout: 360 points ([2027 SCOUT Manual, Overview, pp. 4 to 5](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=5))
 

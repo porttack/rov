@@ -21,6 +21,7 @@ source: original
 - Scout has Tasks 2.1 to 2.4 (50 points); Ranger has 2.1 to 2.6 (155 points). The numbers do not line up: Scout 2.2 Video Review is Ranger 2.3.
 - The 2.6 autonomous tiers are summarized from the task list and the navigator data; read the full description before the team relies on them.
 - Added 2026-12-14: three prop drawings (the solar panel and its frame, the cargo payload and the docking bay, the SGANT and its port) and a slide for each in both decks. They follow the 2027 SCOUT Manual's descriptions (pp. 23 to 26). I did not read the Ranger-only Task 2 props (the breaker and LEDs, the dropped tool, the loss-of-communications task), so they are not drawn. Which end of the payload goes into the bay, and the exact shapes, are guesses.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
 -->
 
 This is the summary of Task 2, Zero-G Training Camp: From Sea to Space. It names every step the way the manual does, with its points. Scout and Ranger have separate slides and tables.
@@ -51,25 +52,18 @@ Students can:
 3. Say how a team loses the points for a step, and how to earn them back.
 4. Choose which steps to do first and give a reason.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/task2-summary-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Scout slides]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) and [Ranger slides]({{ '/rov2027/task2-summary-ranger-slides/' | relative_url }}). Teach the deck for your class. Add `?outline=1` for the speaker notes. In the Ranger deck a small S marks a step Scout also has.
-- Pencils. Nothing else.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.Teach the deck for your class: the Scout and Ranger decks have the same shape, so the numbers match.
 
-## The period
-
-**Launch (5 min).** Slides 1 and 2, in either deck.
-
-**Your class's steps (15 min).** Scout deck: slide 3. Ranger deck: slides 3 to 5.
-
-**The props (7 min).** Scout deck: slides 4 to 6. Ranger deck: slides 6 to 8. The solar panel and its frame, the cargo payload and the docking bay, and the SGANT and its port. The drawings are our guesses from the manual's words.
-
-**Lose and gain (8 min).** Scout deck: slides 7 and 8. Ranger deck: slides 9 and 10.
-
-**Plan (10 min).** Scout deck: slide 9. Ranger deck: slide 11.
-
-**Exit ticket (2 min).** Scout deck: slide 10. Ranger deck: slide 12.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: , in either deck | none | none | 5 |
+|  | Your class's steps: Scout deck: slide 3 | [Scout Task 2, pp. 23 to 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24); [Ranger Task 2, pp. 33 to 45](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=34) | 50 / 155 | 15 |
+|  | The props: Scout deck: slides 4 to 6 | none | none | 7 |
+|  | Lose and gain: Scout deck: slides 7 and 8 | none | none | 8 |
+|  | Plan: Scout deck: slide 9 | none | none | 10 |
+|  | Exit ticket: Scout deck: slide 10 | none | none | 2 |
 
 ## Task 2 by step
 

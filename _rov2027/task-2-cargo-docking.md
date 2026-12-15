@@ -26,9 +26,12 @@ extra_links:
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 - Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): the Ranger payload is a bucket with a flat corrugated piece, a U-bolt, and a pipe with a tag on its end; the bay is shown as a cutaway with the camera at least 15 cm down the pipe. Shapes and sizes are my guesses.
 - Scout payload and port redrawn 2026-12-14: a 3 inch capped pipe with a 1/2 inch stem and a rope; a 2 inch port with a wide reducer collar. The Scout text only says 3 inch and 1/2 inch PVC, a rope, and a 2 inch port with a 3 to 2 inch reducer bushing; how the payload actually goes in (which part, and how far) is my guess.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 In space, the supply ship does not dock itself. A robot arm catches it and brings it in. Task 2.3 for Scout and 2.4 for Ranger is the pool version: carry a cargo payload to a docking bay and put it in. Ranger gets a camera in the bay, because the payload hides the vehicle's own view, and can earn double for letting the program do it.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/cygnus-canadarm2-nasa.jpg' | relative_url }}" alt="A cargo spacecraft with orange solar panels held at the end of a robot arm against black space" style="max-width: 100%; height: auto;">
@@ -59,7 +62,12 @@ In space, the supply ship does not dock itself. A robot arm catches it and bring
 
 Scout: carry the cargo payload (3 inch and 1/2 inch PVC, with a rope) into a docking port (2 inch PVC with a reducer on top). The payload must be off the vehicle and in the port: 10 points. It weighs under 10 N in water. ([2027 SCOUT Manual, Task 2.3, p. 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25).)
 
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the bucket, the camera and the tag</summary>
+
 Ranger: carry a 5 gallon bucket payload by its U-bolt only into a 4 inch pipe on a base with a camera inside looking up. The pipe at the bottom of the payload has a printed tag on its end. The monitor on the surface shows the camera, or a team may bring its own camera and bay under size rules. Put it in by hand for 10 points, or start the program on the surface and take your hands off for 20. If the payload comes out, the points are lost until it goes back in. ([2027 RANGER Manual, Task 2.4, pp. 41 to 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=42).)
+
+</details>
 
 ## If you were not in class
 
@@ -82,26 +90,18 @@ Students can:
 4. Say what the program should do when it loses the tag.
 5. Choose how to carry the payload and what to practice first.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/cargo-docking-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/cargo-docking-slides/' | relative_url }}). Fourteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/cargo-docking-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (10 min).** Slides 1 to 4. How do you park a car in a tight spot? Then the real cargo ship and the video.
-
-**The props and the points (10 min).** Slides 5 to 7. The Scout props, the Ranger props and the points.
-
-**Score the runs (8 min).** Slide 8, PAUSE HERE, worksheet Part 1.
-
-**The bay camera (10 min).** Slides 9 to 11. What the camera sees, bringing your own, and hands-off rules. Scouts can start Part 4.
-
-**Steering by the tag (8 min).** Slide 12, PAUSE HERE, Parts 2 and 3 (Ranger).
-
-**Plan and exit (4 min).** Slides 13 and 14 and Part 4.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 4 | Launch: How do you park a car in a tight spot? Then the real cargo ship and the video | none | none | 10 |
+| 5 to 7 | The props and the points: The Scout props, the Ranger props and the points | [Scout p. 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26); [Ranger pp. 41 to 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=42) | 10 / 10 or 20 | 10 |
+| 8 | Score the runs: , PAUSE HERE, worksheet Part 1 | [Scout p. 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26); [Ranger pp. 41 to 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=42) | 10 / 10 or 20 | 8 |
+| <span class="rbadge">R</span> 9 to 11 | The bay camera: What the camera sees, bringing your own, and hands-off rules | [Ranger pp. 41 to 42](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=42) | none | 10 |
+| <span class="rbadge">R</span> 12 | Ideas for using the tag: , PAUSE HERE, Parts 2 and 3 (Ranger) | not in the manual (made-up numbers) | none | 8 |
+| 13 and 14 | Plan and exit: and Part 4 | none | none | 4 |
 
 ## Answer key
 

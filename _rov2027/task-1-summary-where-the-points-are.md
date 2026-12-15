@@ -20,6 +20,7 @@ source: original
 - Not run with students.
 - The Task 1 total: Scout 50, Ranger 125 as the manual states but 120 as its items add (a question for MATE).
 - Tasks have the same names in the two classes in some places and not in others. Check the lists below.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
 -->
 
 This is the summary of the Task 1 lessons (seagrass, the Cloudy Water Lab, the green crab and the midwater lesson). It names every step of Task 1 the way the manual does, with its points. Scout and Ranger have different lists, so there are separate slides and tables for each.
@@ -33,25 +34,17 @@ Students can:
 3. Say what makes a team lose the points for a step, and how to earn them back.
 4. Pick the first five steps for their own run and give a reason.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/task1-summary-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Scout slides]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) and [Ranger slides]({{ '/rov2027/task1-summary-ranger-slides/' | relative_url }}). Teach the deck for your class. Add `?outline=1` for the speaker notes. In the Ranger deck a small S marks a step Scout also has.
-- Pencils. Nothing else.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.Teach the deck for your class: the Scout and Ranger decks have the same shape, so the numbers match.
 
-## The period
-
-The Scout and Ranger decks have the same shape, so the numbers match.
-
-**Launch (5 min).** Slides 1 and 2. How to read the points.
-
-**Your class's steps (15 min).** Slides 3 and 4. Ask students to find the biggest single step, and the steps that share a prop.
-
-**Lose and gain (8 min).** Slides 5 and 6.
-
-**Plan (10 min).** Slide 7. Teams pick five steps to do first and say why.
-
-**Exit ticket (2 min).** Slide 8.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: How to read the points | none | none | 5 |
+| 3 and 4 | Your class's steps: Ask students to find the biggest single step, and the steps that share a prop | [Scout Task 1, pp. 20 to 22](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21); [Ranger Task 1, pp. 24 to 32](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=25) | 50 / 120 (the Ranger manual lists 125) | 15 |
+| 5 and 6 | Lose and gain | none | none | 8 |
+| 7 | Plan: Teams pick five steps to do first and say why | none | none | 10 |
+| 8 | Exit ticket | none | none | 2 |
 
 ## Task 1 by step
 

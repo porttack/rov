@@ -24,9 +24,12 @@ extra_links:
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
 - Redrawn 2026-12-14 from the 2027 RANGER Manual text only (no 2026 recipe exists for this prop): a new Ranger-only drawing (panel with the black damage tape, breaker, plug and socket) was added to the lesson page; the Scout panel and frame drawing is unchanged. Shapes and sizes are my guesses.
 - Scout panel and frame redrawn 2026-12-14: the panel is a corrugated sheet with a 2 inch pipe across the top and a U-bolt; a new end-on picture shows the wide 2 inch pipe resting on two frame pipes 3.5 cm apart with the sheet between them. From the Scout manual's words only (no 2026 recipe); the sheet size and the frame shape are my guesses.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop for a spacecraft's solar panel. A damaged panel comes out and a new one goes in. For Scout that is two jobs. For Ranger the power must be switched off first and on again afterward, so it is seven jobs that go in a set order.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/solar-array-spacewalk-nasa.jpg' | relative_url }}" alt="An astronaut in a white spacesuit on the end of a robot arm, next to a white box of equipment, against black space" style="max-width: 100%; height: auto;">
@@ -62,7 +65,12 @@ In a pit stop, everything is fast, and the order matters. Task 2.1 is a pit stop
 
 Scout removes the damaged panel and carries it to the pool deck (10 points), then installs the new panel between two parallel pipes with its 2 inch pipe touching both (10 points). ([2027 SCOUT Manual, Task 2.1, pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24).)
 
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the seven steps</summary>
+
 Ranger does these in order: find the damaged area, shown to the judge as black tape on a video screen (5); turn the breaker handle 90 degrees so a blue light goes out (5); pull the power plug so a green light goes out (5); remove the damaged panel (5); install the new panel (15); plug the power back in (5); turn the handle back so the blue light comes on (5). Both lights must stay on for the rest of the run, or the points for turning one on are lost until it is turned back on. A team may stop part way, do other tasks and return, as long as the order holds. ([2027 RANGER Manual, Task 2.1, pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35).)
+
+</details>
 
 ## If you were not in class
 
@@ -85,26 +93,18 @@ Students can:
 4. Say why the panel stops in its frame, and turn a force in newtons into kilograms.
 5. Choose which step to practice first and say why.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}). Sixteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/solar-panel-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (10 min).** Slides 1 to 5. Why do you switch the power off before you fix something? Then the panel and its frame.
-
-**The jobs and the points (12 min).** Slides 6 to 9. Scout's two jobs, the Ranger order, the breaker and the plug, and the points table.
-
-**Order and scores (8 min).** Slide 10, PAUSE HERE, worksheet Part 1.
-
-**The lights must stay on (8 min).** Slides 11 and 12, PAUSE HERE, Part 2 (Ranger).
-
-**Carrying and fitting (8 min).** Slides 13 and 14, PAUSE HERE, Part 3.
-
-**Plan and exit (5 min).** Slides 15 and 16 and Part 4.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 5 | Launch: Why do you switch the power off before you fix something? Then the panel and its frame | none | none | 10 |
+| 6 to 9 | The jobs and the points: Scout's two jobs, the Ranger order, the breaker and the plug, and the points table | [Scout pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24); [Ranger pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35) | 20 / 45 | 12 |
+| 10 | Order and scores: , PAUSE HERE, worksheet Part 1 | [Scout pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24); [Ranger pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35) | 20 / 45 | 8 |
+| <span class="rbadge">R</span> 11 and 12 | The lights must stay on: , PAUSE HERE, Part 2 (Ranger) | [Ranger p. 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=37) | 0 / 10 | 8 |
+| 13 and 14 | Carrying and fitting: , PAUSE HERE, Part 3 | not in the manual (sizes and forces) | none | 8 |
+| 15 and 16 | Plan and exit: and Part 4 | none | none | 5 |
 
 ## Answer key
 

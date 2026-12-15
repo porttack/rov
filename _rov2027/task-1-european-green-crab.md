@@ -28,9 +28,12 @@ extra_links:
 - The model in the Ranger section uses made-up numbers (r = 0.5, 100 crabs). It is not about real crabs.
 - Added 2026-12-14: two more crab photos (Wikimedia Commons; licences read from Commons that day), a YouTube video (CBC News NL; not watched by me, only checked that it can be embedded), and three drawings of the trap swap and what counts (ours, from the manual's description, not to scale), plus a simulator screenshot (the simulator's trap is a guess). The trap weight in the trap drawing now says 10 N for Scout and 15 N for Ranger, which is what the two manuals say. The deck went from 16 to 21 slides, so the slide numbers below changed.
 - Redrawn 2026-12-14: the crab trap is now a cube of 1/2 inch pipe with corner fittings, green mesh on every face and a U-bolt in the middle of the top. The manual gives no size for the trap; about 30 cm is my guess from the 40 cm yellow square. MATE's 2026 Scout props had no crab trap, so this is from the manual's words only.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 The invasive European green crab is why Task 1 has a crab trap in it. It eats young shellfish and damages eelgrass, so it links straight back to the seagrass lesson.
+
+**Materials:** a calculator or spreadsheet. Python for the last part of page 2.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/green-crab.jpg' | relative_url }}" alt="A green crab seen from above on wet sand" style="max-width: 100%; height: auto;">
@@ -105,30 +108,20 @@ Students can:
 5. Run a simple growth-and-removal model and find the trapping rate that holds the population steady.
 6. Say what the model leaves out.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/crab-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/crab-slides/' | relative_url }}). Twenty-one slides. Slides 16 to 19 go a little further. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/crab-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
-- Pencils. A calculator or spreadsheet for Ranger. Python for the last part of page 2.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (5 min).** Slides 1 and 2. A new animal arrives and nothing eats it. What happens?
-
-**The crab (8 min).** Slides 3 to 5: the photo, a big one and a small one, and a short video. Paraphrase the manual: its digging and feeding disturb the bottom and damage or uproot eelgrass, and its eating of native invertebrates can change the food web.
-
-**Food web (15 min).** Slides 6 and 7 and worksheet page 1, parts 1 to 6. The arrow points the way the food goes. The common slip is the opposite direction.
-
-**The response (5 min).** Slide 8. More than 50 partners, traps on the coast and in the Salish Sea, and more than 2 million crabs removed as of June 30, 2026 ([2027 SCOUT Manual, p. 11](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=12)).
-
-**The trap swap (15 min).** Slides 9 to 15, then question 7 on the sheet. The mission, the trap, the area, one way to swap the traps, what counts as deployed, our simulator, and a design talk. Do not design it for them.
-
-**Going further (about 30 min).** Slides 16 to 19 and page 2. Scouts with some arithmetic can do it too.
-
-**Points (2 min).** Slide 20. Where Into the Net's points are.
-
-**Exit ticket (3 min).** Slide 21.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: A new animal arrives and nothing eats it | none | none | 5 |
+| 3 to 5 | The crab: : the photo, a big one and a small one, and a short video | [Scout p. 11](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=12) (background) | none | 8 |
+| 6 and 7 | Food web: and worksheet page 1, parts 1 to 6 | not in the manual | none | 15 |
+| 8 | The response: More than 50 partners, traps on the coast and in the Salish Sea, and more than 2 million crabs removed as of June 30, 2026 ([2027... | [Scout p. 11](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=12) | none | 5 |
+| 9 to 15 | The trap swap: , then question 7 on the sheet | [Scout pp. 21 to 22](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=22); [Ranger p. 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=29) | 10 / 10 (deploy 5, return 5) | 15 |
+| 16 to 19 | Going further: and page 2 | not in the manual (a toy model) | none | 30 |
+| 20 | Points: Where Into the Net's points are | [Scout p. 20](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21); [Ranger pp. 24 to 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=25) | 10 / 10 | 2 |
+| 21 | Exit ticket | none | none | 3 |
 
 ## Answer key
 

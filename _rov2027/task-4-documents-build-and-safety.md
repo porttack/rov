@@ -20,6 +20,7 @@ source: original
 - The Scout size and weight section is headed NAVIGATOR class, which looks like a copy of another class's text. Ask your regional coordinator.
 - Dates are for the World Championship; regionals set their own.
 - The size and weight scoring and the safety points were checked against the navigator data and the printed pages, not re-run through check_content.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 Besides the tasks, a team earns or loses points for documents, for how the vehicle is built and for safety. This lesson lists them with their points and what costs you. Scout and Ranger differ a lot here, and regionals differ again.
@@ -33,25 +34,18 @@ Students can:
 3. Read the size and weight scoring (Ranger).
 4. Say which dates matter and what happens if a document is late.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/documents-safety-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/documents-safety-slides/' | relative_url }}). Add `?outline=1` for the speaker notes.
-- Pencils. Nothing else.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (5 min).** Slide 1.
-
-**Documents (12 min).** Slide 2 for Scout; slide 3 for Ranger.
-
-**Safety and build (15 min).** Slides 4 to 7: the initial review, inspections and workmanship, size and weight (Ranger), Scout safety.
-
-**Dates (5 min).** Slide 8.
-
-**Team talk (6 min).** Slide 9.
-
-**Exit ticket (2 min).** Slide 10.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 | Launch | none | none | 5 |
+| 2 | Documents: for Scout; slide 3 for Ranger | [Scout pp. 50 to 56](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=51); [Ranger pp. 94 to 102](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=95) | see the table | 12 |
+| 4 to 7 | Safety and build: : the initial review, inspections and workmanship, size and weight (Ranger), Scout safety | [Scout pp. 32 to 35](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=33); [Ranger pp. 64 to 66](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=65); [Ranger pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=23) | see the table | 15 |
+| <span class="rbadge">R</span> 8 | Dates | [Ranger pp. 107 to 108](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=108) | none | 5 |
+| 9 | Team talk | none | none | 6 |
+| 10 | Exit ticket | none | none | 2 |
 
 ## Scout: documents and safety ([2027 SCOUT Manual, Part 4, pp. 50 to 56](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=51))
 

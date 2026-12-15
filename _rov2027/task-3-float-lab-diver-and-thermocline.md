@@ -26,9 +26,16 @@ extra_links:
 - I have NOT run either activity. The Cartesian diver is a standard classroom demonstration; the layered tank is the brief's suggestion. Try both once first: the diver needs just enough air in the pen cap to barely float.
 - Use warm tap water, not hot. Put the tank on a tray.
 - Added 2026-12-14: a drawing of the Scout float's size and power limits (2027 SCOUT Manual, Task 3, pp. 26 to 27). It is not a design for a float.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 This is the hands-on companion to [Reading the Water Column]({{ '/rov2027/task-3-reading-the-water-column/' | relative_url }}). The main lesson needs no materials; this one needs a bottle, a tank, warm and cold water and food coloring.
+
+## Materials
+
+- A clear plastic bottle with a cap, a pen cap or small dropper, water.
+- A clear tank or tall jar, cold water with blue food coloring, warm tap water with red food coloring, a spoon, thermometers, a tray.
+- For the sensor part: a waterproof temperature sensor on a string and a board to read it.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/argo-float-deploy.jpg' | relative_url }}" alt="An Argo profiling float underwater with a diver beside it" style="max-width: 100%; height: auto;">
@@ -39,7 +46,6 @@ This is the hands-on companion to [Reading the Water Column]({{ '/rov2027/task-3
   <img src="{{ '/assets/img/rov2027/float-limits-scout.svg' | relative_url }}" alt="The Scout float: a cylinder at most 50 centimeters tall and 18 centimeters across, tethered to the surface power supply" style="max-width: 100%; height: auto;">
   <figcaption>The Scout float's limits. Our drawing from the manual's rules; what goes inside is your design.</figcaption>
 </figure>
-
 
 ## If you were not in class
 
@@ -61,28 +67,18 @@ Students can:
 3. Say what the experiment has to do with a profiling float.
 4. Record temperature against depth with a sensor on a string.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/float-lab-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/float-lab-slides/' | relative_url }}). Eight slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/float-lab-worksheet/' | relative_url }}). One page.
-- A clear plastic bottle with a cap, a pen cap or small dropper, water.
-- A clear tank or tall jar, cold water with blue food coloring, warm tap water with red food coloring, a spoon, thermometers, a tray.
-- For the sensor part: a waterproof temperature sensor on a string and a board to read it.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period (50 min)
-
-**Launch (5 min).** Slide 1. A real float changes its volume, not its mass.
-
-**Cartesian diver (15 min).** Slides 2 and 3. Fill the bottle to the top with a pen cap holding a small air bubble, cap it and squeeze. The bubble compresses, the diver takes in water, becomes denser and sinks. Let go and it rises.
-
-**Thermocline tank (20 min).** Slides 4 and 5. Cold blue water in the bottom. Pour warm red water slowly over the back of a spoon so it sits on top. Read the temperature at five depths. If it mixes, say what happened and try again slower.
-
-**Going further (about 15 min).** Slide 6.
-
-**Points (2 min).** Slide 7. Where Task 3's points are.
-
-**Exit ticket (3 min).** Slide 8.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 | Launch: A real float changes its volume, not its mass | none | none | 5 |
+| 2 and 3 | Cartesian diver: Fill the bottle to the top with a pen cap holding a small air bubble, cap it and squeeze | not in the manual | none | 15 |
+| 4 and 5 | Thermocline tank: Cold blue water in the bottom | not in the manual | none | 20 |
+| 6 | Going further | not in the manual | none | 15 |
+| 7 | Points: Where Task 3's points are | [Scout pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 2 |
+| 8 | Exit ticket | none | none | 3 |
 
 ## Answer key
 

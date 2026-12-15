@@ -31,9 +31,12 @@ extra_links:
 - Scout float scoring: I read 15 points per profile for an autonomous float and 10 for a manual one (p. 29) and 10 points for nine temperatures. Check the full Task 3 summary on p. 26 before you tell students the numbers.
 - This follows "Robots That Watch the Ocean" (task-3-robots-that-watch-the-ocean), which is the story of real floats. This one is the data. They can run in either order. (A separate lesson, Why We Float, was retired on 2026-12-13 because it covered the same ground.)
 - Added 2026-12-14: two drawings with no earlier version. The Ranger vertical profile (surface, down to 2.0 m and hold 30 s within 0.33 m, down to 4.0 m, then up with a reading every 0.5 m; the bottom is a 5 point penalty) is from the 2027 RANGER Manual, Task 3, pp. 45 to 48. The Scout float's limits (50 cm or less tall, 18 cm or less across, no onboard batteries, powered from the surface, autonomous or manual) are from the 2027 SCOUT Manual, Task 3, pp. 26 to 27. The times and the pool depth in the picture are made up; the drawing is not a design for a float.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 The profiling float in Task 3 does one job: go down, come up, write down what it sees. This lesson is about how it moves and what it sees. It needs no materials. For a hands-on version use the [Float Lab]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }}).
+
+**Materials:** a calculator; for the light part, one with an ln button.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/argo-float-deploy.jpg' | relative_url }}" alt="An Argo profiling float underwater with a diver beside it" style="max-width: 100%; height: auto;">
@@ -50,12 +53,16 @@ The profiling float in Task 3 does one job: go down, come up, write down what it
   <figcaption>The Scout float's limits. Our drawing from the manual's rules; what goes inside is your design.</figcaption>
 </figure>
 
-
 ## The task in the manual
 
 **Scout.** The float completes up to two vertical profiles and records nine temperatures (surface, midwater going down, bottom, midwater coming up, and the surface between and after). An autonomous float scores 15 per profile and a manual one 10. Temperature must be within 4 degrees C of the station's sensor. Graph temperature against depth. ([2027 SCOUT Manual, Task 3, pp. 26 and 29](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27).)
 
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the extra Task 3 items</summary>
+
 **Ranger also.** The float checks in with the station before it dives, holds 2.0 m for 30 seconds (the top of the float between 1.67 and 2.33 m, seven packets 5 seconds apart), then reports temperature and light every 0.5 m on the way up, and the team graphs both against depth. ([2027 RANGER Manual, Task 3, pp. 48 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=49).)
+
+</details>
 
 ## If you were not in class
 
@@ -80,32 +87,21 @@ Students can:
 6. Show that light decays by the same fraction each meter and find k from a slope.
 7. Say why holding a depth band takes a control loop.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/water-column-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/water-column-slides/' | relative_url }}). Fifteen slides, three with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/water-column-worksheet/' | relative_url }}). Page 1 is the core. Page 2 goes further.
-- Pencils and a calculator. For the light part, a calculator with an ln button.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (5 min).** Slides 1 and 2. A float goes down 4 meters and comes back up. What should it measure? Which way would you draw the graph?
-
-**The mission (5 min).** Slide 3.
-
-**How it moves (15 min).** Slides 4 and 5. Density is mass divided by volume. The worksheet has a float with a mass of 1.20 kg whose volume changes. A real float pushes oil in and out of a bladder or moves a piston.
-
-**Layers and the graph (20 min).** Slides 6 to 8 and worksheet page 1, part 2. Warm water floats on cold, and the layer in between is the thermocline. Plot the practice profile, depth down the side with 0 at the top.
-
-**Scout scoring (5 min).** Slide 9.
-
-**Going further (about 25 min).** Slides 10 to 12 and page 2.
-
-**Points (2 min).** Slide 13. Where Task 3's points are, for Scout and Ranger.
-
-**Learn more (about 5 min).** Slide 14. A link to the Profiling Float slides.
-
-**Exit ticket (3 min).** Slide 15.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: A float goes down 4 meters and comes back up | none | none | 5 |
+| 3 | The mission | [Scout pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 5 |
+| 4 and 5 | How it moves: Density is mass divided by volume | [Scout p. 27](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=28) (buoyancy engine) | 0 / 5 more for a buoyancy engine | 15 |
+| 6 to 8 | Layers and the graph: and worksheet page 1, part 2 | not in the manual (physics); the graph: [Scout pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27) | 5 / 10 (one graph, or two) | 20 |
+| 9 | Scout scoring | [Scout pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27) | 10 or 5 / 10 or 5 (nine temperatures; two to eight) | 5 |
+| <span class="rbadge">R</span> 10 to 12 | Going further: and page 2 | [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 0 / 15 (hold 2.0 m 5, temperature and light 5, light graph 5) | 25 |
+| 13 | Points: Where Task 3's points are, for Scout and Ranger | [Scout pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 2 |
+| 14 | Learn more: A link to the Profiling Float slides | none | none | 5 |
+| 15 | Exit ticket | none | none | 3 |
 
 ## Answer key
 

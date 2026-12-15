@@ -27,9 +27,17 @@ extra_links:
 - I have NOT run this lab. The brief suggested a Secchi disk in a tub with silt. A Secchi disk is a real instrument, but in a shallow tub you see the disk all the way to the bottom, so I changed it to the transparency-tube method: pour a cloudy mixture over a printed black and white target until it disappears and measure the height. The milk amounts (1/4, 1/2, 1 teaspoon per cup) are a guess. Try it once and adjust the amounts on the worksheet and slide 4.
 - The Pico snippet is untested. It uses ADC(26) and read_u16(), which I believe are right for MicroPython on a Pico, and the wiring is a standard photoresistor divider. Check on a real board.
 - Added 2026-12-14, from the teacher's questions: a short Ranger test of whether salty milk water stays in a layer under plain water (slide 7 and the section A sample that stays put). The amounts are my guess and I have not tried it, so try it before class and adjust the salt. The manual says only that the salt makes the sample denser; the reason is my inference.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 This is the hands-on companion to [Seagrass: Light and Clear Water]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}). The main lesson needs no materials; this one needs a glass and some milk. Oceanographers measure how clear water is by lowering a black and white disk until it vanishes. Here you turn that around: fix the thickness of water and change how cloudy it is.
+
+## Materials
+
+- Per group or student: a clear straight-sided glass or jar (taller is better), a measuring cup, milk, a teaspoon, a ruler, and the printed target on worksheet page 1 (print at 100 percent).
+- For the Ranger sample test: salt, a spoon and a second small cup.
+- For the real instrument, if you have a deep tank or a pool: a Secchi disk, which is a jar lid painted in black and white quarters, a washer or two underneath and a string marked every 5 cm.
+- For the sensor part: a Raspberry Pi Pico, an LED and a 330 ohm resistor, a photoresistor and a 10 kilohm resistor, a clear cup.
 
 ## Key words
 
@@ -56,16 +64,6 @@ Students can:
 2. Explain why cloudy water limits the light that reaches a plant on the bottom.
 3. Calibrate a light sensor against cups they know and read an unknown.
 
-## Materials
-
-- [Graphic organizer]({{ '/rov2027/cloudy-water-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/seagrass-lab-slides/' | relative_url }}). Ten slides, two with a PAUSE HERE bar (slide 7 is for Ranger). Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/seagrass-lab-worksheet/' | relative_url }}). Page 1 is the lab. Page 2 is the sensor.
-- Per group or student: a clear straight-sided glass or jar (taller is better), a measuring cup, milk, a teaspoon, a ruler, and the printed target on worksheet page 1 (print at 100 percent).
-- For the Ranger sample test: salt, a spoon and a second small cup.
-- For the real instrument, if you have a deep tank or a pool: a Secchi disk, which is a jar lid painted in black and white quarters, a washer or two underneath and a string marked every 5 cm.
-- For the sensor part: a Raspberry Pi Pico, an LED and a 330 ohm resistor, a photoresistor and a 10 kilohm resistor, a clear cup.
-
 ## The lab
 
 1. Set the glass on the target and look straight down.
@@ -75,7 +73,8 @@ Students can:
 
 Why this way? In a classroom tub you can see a Secchi disk all the way to the bottom of clear water, so a real Secchi depth does not fit. Fixing the layer of water and changing the milk is the same physics: the thicker the layer and the cloudier the water, the less light gets through.
 
-## A sample that stays put (Ranger)
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: a sample that stays put</summary>
 
 The Ranger turbidity sample is milk and salt in water, in a 2 inch pipe. The manual says the salt makes it denser; it does not say why. This is a small test of the likely reason, that the dense cloudy sample stays low in the pipe once the cover is off.
 
@@ -87,21 +86,21 @@ The Ranger turbidity sample is milk and salt in water, in a 2 inch pipe. The man
 
 Then ask where a probe or a sample should be taken from, and what stirring would do to the reading. The Seagrass lesson's slides 8 to 10 show the two ways, a probe in the pipe or a sample brought to the surface. Nobody drinks it.
 
-## The period (45 min)
+</details>
 
-**Launch (5 min).** Slides 1 and 2. The disk on a rope, and the glass version.
+## Plan
 
-**Setup and lab (25 min).** Slides 3 and 4 and worksheet page 1.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-**What to expect and say it (10 min).** Slides 5 and 6.
-
-**The sample that stays put, Ranger (8 min).** Slide 7 and the section above. Scouts can watch or skip it.
-
-**Going further (about 20 min).** Slide 8 and worksheet page 2.
-
-**Points (2 min).** Slide 9. The Ranger turbidity items; Scout has none.
-
-**Exit ticket (3 min).** Slide 10.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: The disk on a rope, and the glass version | none | none | 5 |
+| 3 and 4 | Setup and lab: and worksheet page 1 | not in the manual | none | 25 |
+| 5 and 6 | What to expect and say it | not in the manual | none | 10 |
+| <span class="rbadge">R</span> 7 | The sample that stays put, Ranger: and the section above | [Ranger pp. 27 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=28) | none | 8 |
+| 8 | Going further: and worksheet page 2 | not in the manual | none | 20 |
+| 9 | Points: The Ranger turbidity items; Scout has none | [Ranger pp. 27 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=28) | 0 / 10 (cover off 5, report NTU and level 5) | 2 |
+| 10 | Exit ticket | none | none | 3 |
 
 ## Answer key
 

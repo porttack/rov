@@ -20,6 +20,7 @@ source: original
 - Not run with students.
 - Scout Task 3 is 50 points; Ranger is 70. The Ranger profile points are per profile, so the table shows one profile and says it happens twice.
 - Scout page numbers for the temperature and fallback items are pp. 29 to 31 in the manual.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
 -->
 
 This is the summary of Task 3, The Vertical Game: MATE Floats! It names every step the way the manual does, with its points. Scout and Ranger have separate slides and tables.
@@ -33,23 +34,17 @@ Students can:
 3. Say what costs points, and how a float that fails can still score.
 4. Say which points are in reach for their own float.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/task3-summary-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Scout slides]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}) and [Ranger slides]({{ '/rov2027/task3-summary-ranger-slides/' | relative_url }}). Teach the deck for your class. Add `?outline=1` for the speaker notes. In the Ranger deck a small S marks a step Scout also has.
-- Pencils. Nothing else.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.Teach the deck for your class: the Scout and Ranger decks have the same shape, so the numbers match.
 
-## The period
-
-**Launch (5 min).** Slides 1 and 2, in either deck.
-
-**Your class's steps (15 min).** Scout deck: slide 3. Ranger deck: slides 3 and 4.
-
-**Lose and gain (8 min).** Scout deck: slides 4 and 5. Ranger deck: slides 5 and 6.
-
-**Plan (10 min).** Scout deck: slide 6. Ranger deck: slide 7.
-
-**Exit ticket (2 min).** Scout deck: slide 7. Ranger deck: slide 8.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 and 2 | Launch: , in either deck | none | none | 5 |
+|  | Your class's steps: Scout deck: slide 3 | [Scout Task 3, pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger Task 3, pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 15 |
+|  | Lose and gain: Scout deck: slides 4 and 5 | none | none | 8 |
+|  | Plan: Scout deck: slide 6 | none | none | 10 |
+|  | Exit ticket: Scout deck: slide 7 | none | none | 2 |
 
 ## Task 3 by step
 

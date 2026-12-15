@@ -27,9 +27,12 @@ extra_links:
 - Scout facts (autonomous or manual, tethered, at most 50 cm tall and 18 cm across, two profiles, nine temperatures) are from the 2027 SCOUT Manual, Task 3, pp. 26 to 28. Ranger facts (no airline or line to the surface, under 60 cm tall and 18 cm across, holds 2.0 m for 30 s, light every 0.5 m on the way up) are from the 2027 RANGER Manual, pp. 49 to 53. The "New for 2027" label on the float specs is not reliable; I did not diff against 2026.
 - Worksheet row "Data goes to" for our float says the station and the judge; the Scout manual has teams show readings to the station judge and record them by hand or on a computer.
 - Not run with students. The organizer has not been tested for time; Part 5 is the longest.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 Floats are the Task 3 story. Before students build or code anything, they should know what a profiling float is for and why a robot with no propeller is the answer. This lesson is that story, taken from the Profiling Float slides, plus a graphic organizer to fill in as the slides go by. It needs no coding.
+
+**Materials:** a screen and speakers. The videos autoplay muted (click for sound) and need internet; if YouTube is blocked, skip them.
 
 <figure>
   <img src="https://learn.porttack.com/assets/img/cs50psets/argo-float-aranda.jpg" alt="A float on the deck of a research ship before it goes over the side" style="max-width: 100%; max-height: 420px; width: auto; height: auto;">
@@ -40,7 +43,12 @@ Floats are the Task 3 story. Before students build or code anything, they should
 
 **Scout.** The float completes two vertical profiles (surface to the bottom and back up) and records nine temperatures. How it moves does not change the points: a buoyancy engine or something else, such as motors and propellers. It can be autonomous (a program) or manual (a person on the deck), tethered to the surface either way, at most 50 cm tall and 18 cm across. ([2027 SCOUT Manual, Task 3, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27).)
 
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the extra Task 3 items</summary>
+
 **Ranger also.** No airline or line to the surface, under 60 cm tall and 18 cm across. It checks in with the station, holds 2.0 m for 30 seconds, then reports pressure, temperature and light every 0.5 m on the way up. ([2027 RANGER Manual, Task 3, pp. 49 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=50).)
+
+</details>
 
 ## If you were not in class
 
@@ -64,29 +72,20 @@ Students can:
 5. Compare a real float with the float they will build.
 6. Write the float's code and a judge for its data in Python.
 
-## Materials
+## Plan
 
-- [Slides]({{ '/rov2027/floats-slides/' | relative_url }}). Eighteen slides, four with a PAUSE HERE bar. Videos autoplay muted (click for sound) and need internet; if YouTube is blocked, skip the video slides and tell the story from the notes. Add `?outline=1` for the speaker notes.
-- [Graphic organizer]({{ '/rov2027/floats-organizer/' | relative_url }}). Two pages, front and back, one per student.
-- Pencils. A screen and speakers.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (8 min).** Slides 1 to 3. The NASA video of ocean currents, then "How do you measure something this big?" Part 1 of the organizer.
-
-**Meet the float (8 min).** Slides 4 to 6. A robot with no propeller, then the cutaway, then PAUSE: Parts 1 and 2.
-
-**One trip (6 min).** Slides 7 and 8. The animation, then PAUSE: Part 3.
-
-**The data (14 min).** Slides 9 to 13. The map of about 4,000 floats, the growth chart, the chemistry and biology video, two oceans, then PAUSE: Part 4.
-
-**Our float (10 min).** Slides 14 and 15. The competition, then PAUSE: Part 5 and the words.
-
-**Points (2 min).** Slide 16. Where Task 3's points are, for Scout and Ranger.
-
-**Going further (about 10 min).** Slides 17 and 18. Three simulated floats, and a link to the Python problem. Scouts can watch the simulation.
-
-**Exit ticket (3 min).** Slide 19.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 3 | Launch: The NASA video of ocean currents, then "How do you measure something this big?" Part 1 of the organizer | none | none | 8 |
+| 4 to 6 | Meet the float: A robot with no propeller, then the cutaway, then PAUSE: Parts 1 and 2 | not in the manual (adapted from a CS50 deck) | none | 8 |
+| 7 and 8 | One trip: The animation, then PAUSE: Part 3 | not in the manual | none | 6 |
+| 9 to 13 | The data: The map of about 4,000 floats, the growth chart, the chemistry and biology video, two oceans, then PAUSE: Part 4 | not in the manual | none | 14 |
+| 14 and 15 | Our float: The competition, then PAUSE: Part 5 and the words | [Scout pp. 26 to 27](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | none | 10 |
+| 16 | Points: Where Task 3's points are, for Scout and Ranger | [Scout pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 2 |
+| 17 and 18 | Going further: Three simulated floats, and a link to the Python problem | not in the manual | none | 10 |
+| 19 | Exit ticket | none | none | 3 |
 
 ## Answer key
 

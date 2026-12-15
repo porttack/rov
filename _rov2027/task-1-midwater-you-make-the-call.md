@@ -28,9 +28,12 @@ extra_links:
 - I did not check how the manual wants a species that leaves and returns to be tabled. The sheet treats first and last seen overall. Check p. 30.
 - The manual has a note about AI. I did not re-read it for this lesson. Check it before anyone uses a trained model in the species program. The district filter blocks AI tools on student devices; do not plan a workaround. Rule-based programs are fine to start with and are easier to explain in the 5 point write-up.
 - Added 2026-12-14: pictures (vampire squid, siphonophore, marine snow; Wikimedia Commons, licences read from Commons that day), two MBARI videos from YouTube (not watched by me, only checked that they can be embedded; the second is chosen from its title), and a drawing of the screen and table (ours; only the 16 to 23 second example is the manual's). The deck went from 12 to 17 slides and the times grew by about 7 minutes, so the slide numbers and times below changed.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 The midwater task is the one place in Task 1 where the program matters more than the vehicle. Ranger teams mark every species of interest in a 45 second video and make a table of the first and last time each is seen. A program that does it autonomously scores 20 points, a person doing it by hand 10, and a written explanation of the program is worth 5. This lesson is about how you would know if your program is any good.
+
+**Materials:** a calculator, and MATE's midwater practice videos on the [Ranger class page](https://materovcompetition.org/ranger) (link to them; do not copy).
 
 <figure class="video-fig">
   <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Aqyk30L3E1A?rel=0" title="The remarkable animals of the deep midwater (MBARI)" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="max-width: 100%;"></iframe>
@@ -92,29 +95,19 @@ Students can:
 4. Compute precision and recall, and say which mistake matters more for this task.
 5. Say what belongs in the written explanation of a program.
 
-## Materials
+## Plan
 
-- [Graphic organizer]({{ '/rov2027/midwater-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Slides]({{ '/rov2027/midwater-slides/' | relative_url }}). Seventeen slides, two with a PAUSE HERE bar. Add `?outline=1` for the speaker notes.
-- [Worksheet]({{ '/rov2027/midwater-worksheet/' | relative_url }}). Two pages.
-- A calculator.
-- MATE's midwater practice videos on the [Ranger class page](https://materovcompetition.org/ranger) (link, do not copy). Use one to let the class try the human version for a few minutes if there is time.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (8 min).** Slides 1 to 3. How would you count animals in a video of open water? Let them invent the table, then play the MBARI video.
-
-**The task (8 min).** Slides 4 to 7: three midwater animals, marine snow, then marking every species of interest and first seen, last seen.
-
-**Table from a log (15 min).** Slides 8 and 9 and worksheet page 1. Slide 8 shows the screen and the table.
-
-**Rules and classifiers (12 min).** Slides 10 and 11. The second video, then a program decides with rules.
-
-**Grading a program (15 min).** Slides 12 and 13 and page 2.
-
-**Which mistake costs more (5 min).** Slide 14.
-
-**The write-up, points and exit ticket (7 min).** Slides 15 to 17. Slide 16 shows where Task 1.2's points are.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 3 | Launch: How would you count animals in a video of open water? Let them invent the table, then play the MBARI video | none | none | 8 |
+| 4 to 7 | The task: : three midwater animals, marine snow, then marking every species of interest and first seen, last seen | [Ranger pp. 29 to 30](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=30) | 0 / 25 (write-up 5, program 20; by hand 10) | 8 |
+| 8 and 9 | Table from a log: and worksheet page 1 | not in the manual (a made-up log) | none | 15 |
+| 10 and 11 | Rules and classifiers: The second video, then a program decides with rules | not in the manual | none | 12 |
+| 12 and 13 | Grading a program: and page 2 | not in the manual | none | 15 |
+| 14 | Which mistake costs more | not in the manual | none | 5 |
+| 15 to 17 | The write-up, points and exit ticket: Slide 16 shows where Task 1.2's points are | [Ranger pp. 29 to 30](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=30) | 0 / 5 for the write-up | 7 |
 
 ## Answer key
 

@@ -17,13 +17,16 @@ extra_links:
 <!-- DRAFT NOTES (delete before publishing)
 - Written by Claude 2026-12-14. Task facts are from my reading of the 2027 RANGER Manual, Task 2.6, printed pp. 43 to 45 (the points list is on p. 33). Paraphrased. Ranger only; Scout has no such task. The background in the slides (real ROV protocols) is a paraphrase of the 2027 SCOUT Manual's background, which the Zero-G seminar also uses (p. 14); I did not re-check that page. I did not run tools/check_content.py.
 - Not from the manual and made up: the watchdog timing (a message every 0.5 s, a 2 s wait), the vehicle's mass and volume, its rise speed (0.1 m/s) and the thrust speed (0.5 m/s), and the pool depth. The idea of a watchdog is a common one, not something the manual names.
-- The Ranger manual lists Task 2 as 155 points. The items I added up for the six parts come to fewer; please check the arithmetic against the manual.
+- Task 2.6 is worth 30 of the Ranger Task 2 total of 155 (2.1 is 45, 2.2 is 25, 2.3 is 20, 2.4 is 20, 2.5 is 15, 2.6 is 30); the items add up to the manual's total.
 - No photo and no video. I searched for a video about an ROV that loses its tether and found only forum and documentation pages. The drawings (three surfacing methods, the watchdog) are ours.
 - The slides have no PAUSE bars, because you said you wanted to think about them.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
 -->
 
 On a real mission an ROV can lose its connection to the surface, and nobody can fix it with a joystick. So operators decide ahead of time what the vehicle does alone. Task 2.6 is that decision made into a task: the team cuts the vehicle's communications and the vehicle has to get itself to the surface and tell the station.
+
+**Materials:** a calculator.
 
 <figure>
   <img src="{{ '/assets/img/rov2027/surfacing-tiers.svg' | relative_url }}" alt="Three columns: fully autonomous 20 points, initiate a program 10 points, buoyancy 5 points" style="max-width: 100%; height: auto;">
@@ -60,26 +63,18 @@ Students can:
 4. Work out the net lift of a vehicle and how long it takes to rise.
 5. Choose which surfacing method to build first and say why.
 
-## Materials
+## Plan
 
-- [Slides]({{ '/rov2027/technical-difficulties-slides/' | relative_url }}). Thirteen slides. Add `?outline=1` for the speaker notes.
-- [Graphic organizer]({{ '/rov2027/technical-difficulties-organizer/' | relative_url }}). Two pages, for students to fill in as the slides go by.
-- [Worksheet]({{ '/rov2027/technical-difficulties-worksheet/' | relative_url }}). Two pages.
-- A calculator.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-## The period
-
-**Launch (10 min).** Slides 1 to 3. A game controller loses its connection: what should the game do? Then how real ROVs plan for failure.
-
-**The task and the points (12 min).** Slides 4 to 7 and 9 to 10. The protocol, the blue square, the three surfacing methods, the signal, and the points.
-
-**Noticing the loss (10 min).** Slide 8. Four ideas for how a vehicle could know it is alone, one drawn out.
-
-**Score the runs (8 min).** Worksheet Part 1.
-
-**Buoyancy (8 min).** Slide 11 and worksheet Parts 3 and 4.
-
-**Plan and exit (4 min).** Slides 12 and 13 and Part 5.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| 1 to 3 | Launch: A game controller loses its connection: what should the game do? Then how real ROVs plan for failure | none | none | 10 |
+| 4 to 7 | The task and the points: to 10 | [Ranger pp. 43 to 45](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=44) | 0 / 30 | 12 |
+| 8 | Noticing the loss: Four ideas for how a vehicle could know it is alone, one drawn out | not in the manual | none | 10 |
+|  | Score the runs: Worksheet Part 1 | [Ranger pp. 43 to 45](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=44) | 0 / 30 | 8 |
+| 11 | Buoyancy: and worksheet Parts 3 and 4 | not in the manual (physics) | none | 8 |
+| 12 and 13 | Plan and exit: and Part 5 | none | none | 4 |
 
 ## Answer key
 

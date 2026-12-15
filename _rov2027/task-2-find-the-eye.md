@@ -31,6 +31,7 @@ extra_links:
 - The Hurricane Map Tool frames are live copies of the tool (rov2027/maptool.html, ?embed=). They print as the address. Not viewed in a browser.
 - Hurricane Path Practice (rov2027/hurricane-practice.html, assets/js/rov2027/, tools/check_hurricane_practice.mjs) added 2026-12-13, built like the unplugged generators. All storms and numbers are made up. The three storm names and the spin directions are general knowledge, not checked against a source in this repo. The Saffir-Simpson ranges are the Ranger manual's (p. 39), used in every region because the competition uses them; other regions' agencies use other scales.
 - Added 2026-12-14: two hurricane-eye satellite pictures (NOAA, public domain; licences read from Wikimedia Commons that day) and a YouTube video (not watched by me, only checked that it can be embedded; the channel looks like a re-upload of NASA footage, which I did not confirm). The deck gained two slides (4 and 5), so every later slide number moved up by two. The old text said sixteen slides; the deck already had 23 before this.
+- Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
 -->
 
 Task 2 has a job that has nothing to do with the robot. The team gets a map of the Pacific with a hurricane on it and has one try to say where the eye is, in latitude and longitude, within 5 arcminutes. The points are all or nothing, so before we build anything, we spend a period on how to read a map.
@@ -87,17 +88,18 @@ Students can:
 - Pencils and a ruler per student.
 - A world map or globe for the five-minute launch.
 
-## The period
+## Plan
 
-**Launch (5 min).** Ask where the nearest airplane or ship is and how you would tell someone. Kids say "over there." Say that a ship's captain can't say "over there," and ask what you would need. Let them get to "two numbers."
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.
 
-**Page 1 (15 min).** x and y. Students plot the storm track and notice it moves 2 across and 1 up every day, so they can predict days 5 and 6. The last question is the bridge: the island has the smaller x, so it is farther west. Bigger x means farther east. Latitude and longitude run on the same rule.
-
-**Bridge (5 min).** Put the map on the board. Longitude runs east and west, so it is x. Latitude runs north and south, so it is y. Two differences from math class. The numbers carry a letter (N, S, E, W) instead of a plus or minus sign. And a degree is cut into 60 minutes, like an hour, not into tenths.
-
-**Page 2 (20 min).** Work the Hilo question together, to the nearest degree. Then students do the ship and the eye on their own. Walk around and watch the minutes. The common mistake is reading the ticks as tenths of a degree. They are sixths: six ticks of 10 minutes each. The last question trades coordinates with a partner, which is a good check because a wrong sign puts the point in the wrong ocean.
-
-**Close (5 min).** Show the manual's own example, 18°28'N, 153°11'W, and ask students to find it on their map. It lands southeast of the Big Island. Read the 5-minute rule out of the manual.
+| Slides | What | In the manual | Points: Scout / Ranger | Minutes |
+|---|---|---|---|---|
+| slides 1 to 5 | Launch: Ask where the nearest airplane or ship is and how you would tell someone | none | none | 5 |
+| slides 6 to 9, worksheet page 1 | Page 1: x and y | not in the manual | none | 15 |
+| slides 10 to 13 | Bridge: Put the map on the board | not in the manual | none | 5 |
+| slides 14 to 15, worksheet page 2 | Page 2: Work the Hilo question together, to the nearest degree | [Scout p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [Ranger pp. 38 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39) | 10 / 5 | 20 |
+| slides 16 to 19 | Close: Show the manual's own example, 18°28'N, 153°11'W, and ask students to find it on their map | [Scout p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [Ranger p. 38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39) | 10 / 5 | 5 |
+| <span class="rbadge">R</span> 20 to 25 | Ranger day: the manual's data sheet, plotting, the track, the AI prompt, the Hurricane Map Tool | [Ranger pp. 38 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39) | 0 / 10 more (display 5, track 5; AI graphic 5) | a class period |
 
 ## Answer key
 

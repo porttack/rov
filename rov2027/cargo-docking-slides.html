@@ -192,6 +192,19 @@ permalink: /rov2027/cargo-docking-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -448,6 +461,7 @@ const SLIDES = [
     "notes": "2027 SCOUT Manual, Task 2.3, p. 25. The cargo payload is built of 3 inch and 1/2 inch PVC with a rope as the carrying mechanism. The port is 2 inch PVC with a 3 inch to 2 inch reducer bushing at the top. The vehicle must maneuver the payload into the port; success is the payload no longer touching the ROV and inserted. The payload weighs under 10 N in water. Where the 1/2 inch pipe sits on the payload and how big the pieces are is our guess."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger, Task 2.4",
@@ -506,6 +520,7 @@ const SLIDES = [
     "notes": "Students do part 1. The key is in the lesson page."
   },
   {
+    "rangerOnly": true,
     "kind": "image",
     "wide": true,
     "kicker": "Ranger",
@@ -522,6 +537,7 @@ const SLIDES = [
     "notes": "2027 RANGER Manual, Task 2.4, p. 41: a camera inside the 4 inch pipe faces upward and feeds a monitor on the surface; it is a simple color camera. The tag on the end of the payload's pipe is an AprilTag, a printed pattern a computer can find and measure. The drawing's pattern is our own stand-in and is not a valid AprilTag. The pictures show the idea a program can use: where the tag sits tells you which way to steer, and how big it looks tells you how far away it is. The manual says the vehicle's own cameras may be blocked by the payload, which is why the bay camera is used."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger",
     "title": "Bring your own camera?",
@@ -535,6 +551,7 @@ const SLIDES = [
     "notes": "2027 RANGER Manual, Task 2.4, pp. 41 to 42. A team may build and bring its own camera and bay. The camera must be inside a pipe 4 inches in diameter or smaller, fixed at least 15 cm inside it; the bay must be under 60 cm tall; the base may not extend more than 25 cm from the center of the pipe, so it is under 50 cm across; the pipe must be opaque so the camera has no other views. The team supplies everything, including the base, the weight and the wire. A company-built camera counts as an independent sensor and must be powered from the surface. Tell the station judge at the start of the 5 minute setup."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger",
     "title": "Hands-off means hands-off",
@@ -931,6 +948,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

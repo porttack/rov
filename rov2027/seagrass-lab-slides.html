@@ -192,6 +192,19 @@ permalink: /rov2027/seagrass-lab-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -451,6 +464,7 @@ const SLIDES = [
     "notes": "Push for numbers in the evidence line and the light idea in the reasoning line."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger's sample",
     "title": "Does cloudy water stay put?",
@@ -839,6 +853,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (

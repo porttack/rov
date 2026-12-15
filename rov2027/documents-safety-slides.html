@@ -192,6 +192,19 @@ permalink: /rov2027/documents-safety-slides/
     color: #b25e00;
   }
 
+  .ranger-badge {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background: #b25e00;
+    border-radius: 14px;
+    padding: 2px 12px;
+    z-index: 3;
+  }
+
   .slide-counter-badge {
     position: absolute;
     bottom: 18px;
@@ -435,6 +448,7 @@ const SLIDES = [
     ]
   },
   {
+    "rangerOnly": true,
     "kind": "points",
     "kicker": "Ranger: documents",
     "title": "Ranger: documents and their points",
@@ -482,6 +496,7 @@ const SLIDES = [
     ]
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger: Initial Safety and Documentation Review (20 points)",
     "title": "Lose points for these",
@@ -495,6 +510,7 @@ const SLIDES = [
     "notes": "The review is worth 20 points. Penalty points are deducted if companies do not submit all required documentation by the date, exceed the file size or page limit, use the wrong naming, do not submit PDFs, leave the fuse or the full load amps off the SID, lack the meter-readout photo, use fluid power or a non-ROV device without the documentation, or do not show compliance with all the specifications (2027 RANGER Manual, Part 2, p. 64). Late, oversize, misnamed or split submissions lose points (DOC-012, 2027 RANGER Manual, Part 5, p. 106). Scout teams should check what their regional requires."
   },
   {
+    "rangerOnly": true,
     "kind": "bullets",
     "kicker": "Ranger: safety and workmanship",
     "title": "Pass or fail, and 50 points",
@@ -508,6 +524,7 @@ const SLIDES = [
     "notes": "Companies have up to three chances to pass the safety inspection and one workmanship inspection; workmanship issues cost points but the company still gets its blue PASSED card (2027 RANGER Manual, Part 2, pp. 65 to 66). A company that fails the third inspection cannot do the underwater product demonstration but can still do the engineering and communication parts. At the World Championship a company that does not arrive for its inspection after checking in is inspected in absentia, loses all 50 workmanship points and fails the first safety inspection, with two more attempts to pass. Companies without a JSEA are not allowed to compete in the product demonstration (2027 RANGER Manual, Part 2, p. 57)."
   },
   {
+    "rangerOnly": true,
     "kind": "points",
     "kicker": "Ranger: build",
     "title": "Ranger: size and weight (60 points)",
@@ -572,6 +589,7 @@ const SLIDES = [
     "notes": "The overview gives safety 10 points; the text I read describes a pass or fail inspection and does not say how the 10 points are earned, so check the Onsite Safety Inspection Score Sheet (2027 SCOUT Manual, Overview, pp. 4 to 5; Part 2, pp. 32 to 35). Companies can be re-inspected twice, and failing the third inspection means disqualification from the underwater competition. The examples of violations are from the manual's list from previous competitions."
   },
   {
+    "rangerOnly": true,
     "kind": "points",
     "kicker": "Ranger: dates",
     "title": "Ranger: the dates that matter",
@@ -971,6 +989,7 @@ function App() {
         <ScaledStage slide={slide} aspect={aspect} index={i} />
         <div className="click-zone left" onClick={prev} title="Previous slide"></div>
         <div className="click-zone right" onClick={next} title="Next slide"></div>
+        {slide.rangerOnly && <div className="ranger-badge">R: Ranger only</div>}
         <div className="slide-counter-badge">{i + 1} / {list.length}</div>
       </div>
       {showNotes && (
