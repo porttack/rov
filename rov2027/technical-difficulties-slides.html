@@ -472,17 +472,18 @@ const SLIDES = [
     "kind": "image",
     "wide": true,
     "kicker": "Ranger",
-    "title": "How does a vehicle know it is alone?",
+    "title": "How could a vehicle know it is alone?",
     "image": "/assets/img/rov2027/watchdog-timeline.svg",
     "alt": "Messages arrive every half second then stop; after two seconds of silence the vehicle assumes communications are lost",
-    "credit": "Our drawing, with made-up numbers.",
+    "credit": "Our drawing of idea 1, with made-up numbers.",
     "bullets": [
-      "The surface sends a message every half second",
-      "If none comes for 2 seconds, assume it is lost",
-      "Too short a wait: one late message and it thrusts by mistake",
-      "Too long: it takes longer to surface"
+      "Idea 1: watch for silence, no message for a set time",
+      "Idea 2: watch a link signal from the tether",
+      "Idea 3: start a timer before the cut (the 10 point way)",
+      "Idea 4: know nothing and float up (the 5 point way)",
+      "Add your own"
     ],
-    "notes": "The manual does not tell teams how to detect the loss; it says the program should recognize that communications have been lost and that the ROV is no longer receiving signals or instructions. A common way is a watchdog or heartbeat: the surface sends a message at a steady rate, and the vehicle decides communications are lost if none arrives for a set time. The half second and the two seconds are made up. The trade-off is the discussion: how long to wait before deciding."
+    "notes": "The manual does not tell teams how to detect the loss; it says the program should recognize that communications have been lost and that the ROV is no longer receiving signals or instructions. One idea, shown in the drawing, is a watchdog or heartbeat: the surface sends a message at a steady rate, and the vehicle decides communications are lost if none arrives for a set time. The half second and the two seconds are made up. The trade-off is the discussion: how long to wait before deciding. Ask the question first and let students propose their own before you show this slide. The drawing shows one of several ideas, with made-up numbers. Then ask for a fifth, and which two they would try first and why."
   },
   {
     "kind": "bullets",
@@ -564,11 +565,11 @@ const SLIDES = [
     "title": "Which tier would you aim for?",
     "bullets": [
       "Buoyancy: easy and slow, 5 points",
-      "Initiate: needs a timer, 10 points",
-      "Autonomous: needs a watchdog, 20 points",
-      "What would the watchdog look at?"
+      "Initiate: a timer you start first, 10 points",
+      "Autonomous: the vehicle notices by itself, 20 points",
+      "What could it look at to notice?"
     ],
-    "notes": "Take two or three plans and ask for reasoning. A team can build the buoyancy version first and add the timer and then the watchdog. Ask what could go wrong with each: the thrusters starting while a diver's hand is nearby, a false alarm while piloting, a program that is running before communications are cut (which would make it an initiate-program run)."
+    "notes": "Take two or three plans and ask for reasoning. A team could start with the simplest tier and add more, or aim straight for the top; ask them to say why. Ask what could go wrong with each: the thrusters starting while a diver's hand is nearby, a false alarm while piloting, a program that is running before communications are cut (which would make it an initiate-program run)."
   },
   {
     "kind": "bullets",

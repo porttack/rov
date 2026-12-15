@@ -64,6 +64,7 @@ plugins:
 
 exclude:
   - CLAUDE.md
+  - todo.md
   - README.md
   - Gemfile
   - Gemfile.lock

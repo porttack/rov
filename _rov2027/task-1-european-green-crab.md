@@ -140,7 +140,7 @@ Students can:
 1. Arrows: plankton to clams; eelgrass to small fish (dashed, shelter); young clams to green crab; eelgrass to green crab (wavy, damaged by).
 2. Triple the crabs: young clams go down (more eaten). Eelgrass goes down (more digging). Small fish go down because they lose the eelgrass they hide in.
 3. The small fish take two steps: crab to eelgrass, then eelgrass to fish.
-4. Open. Reasonable risks: the trap swings and tips over, it gets knocked out of the square, the mesh snags. Reasonable ROV answers: a hook or gripper that matches the U-bolt, approaching from above, a slow approach.
+4. Open. Reasonable risks: the trap swings and tips over, it gets knocked out of the square, the mesh snags. Reasonable ROV answers include several ways to hold a U-bolt (a hook, a claw, a loop of rope), approaching from above, and a slow approach.
 
 **Worksheet, page 2**
 

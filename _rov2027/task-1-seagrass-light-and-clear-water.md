@@ -104,7 +104,7 @@ The manual does not say. What it does say is what has to be true at the end: the
   <figcaption>Four places to hold it. Our drawing from the manual's description, not to scale.</figcaption>
 </figure>
 
-Slide 17 and page 2 of the worksheet put the drawing in front of students and ask where they would grab it and what could go wrong at release. Things to listen for, not to hand out: a pinch gripper on the branch or the run, a hook or pin into an opening, a cup or scoop, a fork under the run. Trade-offs to draw out: approach angle, whether the pipe cleaners snag, whether the tee tips or drags on release, whether it can be pushed into place instead of carried, and how little a pilot can see through one camera.
+Slide 17 and page 2 of the worksheet put the drawing in front of students and ask where they would grab it and what could go wrong at release. Let them propose their own first. If the room is stuck, offer a menu of three or more with "add your own" and do not rank them: a pinch or claw on the branch or the run, a hook or pin into an opening, a cup, scoop or net, a fork under the run, pushing it with a flat plate or the nose, something of their own. Trade-offs to draw out: approach angle, whether the pipe cleaners snag, whether the tee tips or drags on release, whether it can be pushed into place instead of carried, and how little a pilot can see through one camera.
 
 ## If you were not in class
 
@@ -124,7 +124,7 @@ Students can:
 1. Say why seagrass beds matter: nursery for young fish and crabs, shoreline protection, carbon storage.
 2. Explain why a plant needs light, and why cloudy water limits how deep it can grow.
 3. Plot made-up survey data, draw a line by eye, and predict inside and beyond the data.
-4. Say what has to end up where (inside the black square, and staying there), and propose where a gripper would hold a seedling and why.
+4. Say what has to end up where (inside the black square, and staying there), and propose where the vehicle would hold a seedling and why, and compare two or three different ways to hold it.
 5. Count green squares in two grids and say how much a bed recovered.
 
 ## Materials
@@ -188,7 +188,7 @@ Students can:
 ## Going further
 
 - Do the [Cloudy Water Lab]({{ '/rov2027/task-1-cloudy-water-lab/' | relative_url }}) to measure how cloudiness changes how far light gets through.
-- Sketch a gripper for one of the grab points. Which of the three squares' rules does it make hardest?
+- Sketch two or three different ways a vehicle could hold one of the grab points. Which of the three squares' rules does each make hardest?
 - Ranger: the transect rope has ten numbers a camera must read. What would you need on the vehicle to read all ten?
 
 Sources: [2027 SCOUT Manual, MATE ROV Competition, Task 1.1, pp. 10 and 20 to 21](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=11). [2027 RANGER Manual, Task 1.1, pp. 26 to 28](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=27). Paraphrased. Photos: Olivier Dugornay / Ifremer and Karim saari, CC BY 4.0, via Wikimedia Commons. Video: Washington State Department of Natural Resources, on YouTube.

@@ -156,7 +156,7 @@ Clips by number, person then program: TP for clips 1, 2, 6, 9 and 11. FP for cli
 ## Going further
 
 - Try a different rule on the same 12 clips. Does it raise recall and lower precision? That tradeoff is the whole story.
-- Run the same check on a short clip of MATE's practice video by hand, then with a threshold program written in Python. Do it on the team's own computer.
+- Run the same check on a short clip of MATE's practice video by hand, then try two or three different approaches (your eye, a brightness rule, a motion rule, something else) and compare how each does.
 - Write the 5 point explanation for the program as a one page document and have a partner try to follow it.
 
 Sources: [2027 RANGER Manual, MATE ROV Competition, Task 1.2, pp. 29 to 30](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=30). Paraphrased.

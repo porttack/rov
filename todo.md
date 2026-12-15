@@ -1,0 +1,94 @@
+# rov: todo and concerns
+
+Not published (listed in `exclude` in `_config.yml`). Updated 2026-12-14. Locations are files in this repo unless another repo is named.
+
+## Concerns
+
+### 1. The mentor line (MATE's rule about adult help)
+
+The rule and how we apply it are in `CLAUDE.md`, "The mentor line". MATE: adults "teach and advise" but do not "complete the work for the
+students" and may not write or edit the vehicle's code (2027 Scout Manual p. 43, Ranger Manual p. 87). Our test: ideating with three or more
+alternatives is fine, a single named answer is not, and no code or spec for their vehicle.
+
+**Fixed 2026-12-14 (single mechanisms turned into menus or questions)**
+
+| Where | What it was | Now |
+|---|---|---|
+| `rov2027/fumble-slides.html` (plan slide) | "a hook, a net, a gripper?" | a menu with "something else" |
+| `rov2027/seagrass-slides.html`, `seagrass-worksheet.html`, `_rov2027/task-1-seagrass-light-and-clear-water.md`, `assets/img/rov2027/prop-seedling-grab-points.svg` | "the gripper" | "the vehicle"; a menu offered after students propose their own |
+| `_rov2027/task-2-solar-panel-pit-stop.md`, `rov2027/solar-panel-slides.html`, `solar-panel-worksheet.html` | "a hook on your vehicle's arm", "hook, gripper" | a menu, "one other way" |
+| `_rov2027/task-2-sgant-call-in-the-play.md` | "your vehicle's gripper" | "your way of holding the SGANT" |
+| `rov2027/crab-slides.html`, `_rov2027/task-1-european-green-crab.md` | "a hook or gripper" | a menu |
+| `rov2027/cargo-docking-slides.html`, `cargo-docking-worksheet.html`, `cargo-docking-organizer.html`, `_rov2027/task-2-cargo-docking.md` | the steering formula as "the rule" | idea A and idea B among several; a person driving is another; no Python suggestion |
+| `rov2027/technical-difficulties-slides.html` (slides 8, 13), `-worksheet.html`, `-organizer.html`, `watchdog-timeline.svg`, `_rov2027/task-2-technical-difficulties.md` | "needs a watchdog" | four ideas for noticing, one drawn; no build order; no Python suggestion |
+| `_rov2027/task-1-midwater-you-make-the-call.md` (going further) | "a threshold program in Python" | two or three approaches to compare |
+| `rov2027/float-lab-slides.html`, `float-lab-organizer.html` | "Hook a sensor to a Pico" | "Read a sensor" |
+| turbidity pages: `rov2027/seagrass-slides.html` (slide 10), `seagrass-lab-slides.html`, `cloudy-water-organizer.html`, `assets/img/rov2027/turbidity-two-ways.svg`, `_rov2027/task-1-cloudy-water-lab.md` | "a syringe or pump" | removed; the two ways are a question about alternatives |
+
+**Still open (the author's call)**
+
+- Cargo Docking: the steering formula and the made-up numbers (`cargo-docking-worksheet.html` Part 3, `cargo-docking-organizer.html` Part 4, slide 12). The author judged ideas of this kind acceptable. If a judge asks: students still choose, implement and justify it.
+- Technical Difficulties: the watchdog as the one worked example (slide 8, worksheet Part 3, organizer Part 3).
+- Cloudy Water Lab: the Pico photoresistor code snippet (`_rov2027/task-1-cloudy-water-lab.md`, "Give cloudiness a number"; slide 8; worksheet page 2; organizer). It is a classroom example, but a student could reuse it for the turbidity sensor.
+- Water column slides, last slide: a link to a learn problem, "Write a float's brain and its judge in Python" (`rov2027/water-column-slides.html`). It is a simulation exercise, not the team's float code.
+- Crab worksheet page 2: a Python loop for the trapping model (`rov2027/crab-worksheet.html`). It is a model, not vehicle code.
+- Mid-water slide 11 lists detection features (brightness, size, color, movement). It is already a menu.
+- Everything marked "teacher notes" (speaker notes, answer keys, draft notes) is on a public page. Do not rely on it to hold back a single answer.
+- Advice given to the author in conversation (hook mounting, a sampler, where to put a probe) is not on any page. Keep it that way.
+
+### 2. Facts to check against the manuals
+
+- Ranger Task 1 lists 125 points but its items add to 120 (`_rov2027/task-1-summary-where-the-points-are.md`, `deep-sea-relay-*`, `task1-summary-*`). Task 2 lists 155; my items add to about 150 (`task2-summary-*`). The Ranger summary organizers leave totals off for this reason.
+- Ranger cargo payload: the manual's text calls the payload's pipe 2 inch in one place and 1 inch in another (`_rov2027/task-2-cargo-docking.md`, draft notes).
+- Cargo Docking, worksheet Run E (a pilot touches the controls during an autonomous attempt, then flies it in by hand) is scored 10: the author's reading of the manual is not confirmed.
+- Scout node: the Scout manual text mentions a milk crate (`_rov2027/task-1-deep-sea-relay.md`). It looks like a leftover from the Ranger text.
+- How to collect a turbidity sample, and what a vehicle may carry up: not in the manual. Ask MATE or the regional coordinator before building anything.
+- The turbidity sensor may be an independent sensor (Ranger p. 61, rules p. 74): surface powered, 12 V, 3 A, a SID.
+- Ranger Technical Difficulties is Task 2.6. The Ranger text and the watchdog timing in our pages are made up (the sheets say so).
+
+### 3. Prop pictures are guesses
+
+MATE's 2027 prop building instructions are not out yet. Every prop drawing is labelled as a guess; recheck all of them when MATE publishes. The 2026 Scout instructions (in `attic/` of `learn` and `macros2`, CC BY-NC-ND) were used as a model for the seagrass and seedling tees, the Scout sensor and the connector. Drawings: `assets/img/rov2027/prop-*.svg`, `layout-*.svg`, `placement-in-or-out.svg`, `solar-*.svg`, `sgant-slot-lock.svg`, `fumble-sequence.svg`, `cargo-camera-view.svg`, `float-*.svg`, `turbidity-two-ways.svg`.
+
+Known stale art: `rov2027/seagrass-worksheet.html` has an inline drawing of the seedling grab points that still shows the old dense-blades seedling, not the redrawn one.
+
+### 4. Videos nobody has watched
+
+Embedded from YouTube; only checked that they can be embedded. Watch and correct the slide bullets before using.
+
+| Lesson | Video id(s) |
+|---|---|
+| Seagrass | `OVw3HgxwsLM` (Washington DNR eelgrass meadow) |
+| Green Crab | `LV-ZeeZad4w` |
+| Mid-water | `Aqyk30L3E1A`, `jwt_JU3lhSo` |
+| Find the Eye | `ZP2Nj9gcWq8` |
+| Deep Sea Relay | `mlV7C7klUV0`, `lMfnwZiPp2s` |
+| Solar Panel Pit Stop | `5Hvmv1VFRkE` |
+| Orbital Fumble | `1vXdRUIZ_EM`, `8qB-tvEnVrU` |
+| Cargo Docking | `yGB5lNmKfeM` |
+| SGANT | `ScAtmwgIXwU` (which spacewalk it shows is unconfirmed) |
+| Zero-G seminar | `ipyaOQ3Jg-k` |
+
+### 5. Draft status and voice
+
+- Every lesson is `draft: true` (set for the collection in `_config.yml`). The seagrass lesson was reviewed on 2026-12-14; what is left is in its draft notes: watch the video, read the notes and key in your own voice, try it with students.
+- Every lesson has "DRAFT NOTES" in an HTML comment. All wording is Claude's until the author rewrites it in his own voice. None of it has been taught.
+- No standards are on these pages. Alignment belongs in the learn repo's carrier files.
+- Slide decks, worksheets and organizers are separate pages with no shared template, so they carry no Draft mark. The lesson page banner says so.
+
+## Todo
+
+- Decide the PAUSE bars in the slide decks (the author wants to think about it). The newest decks (Technical Difficulties, the seminar) have none.
+- Per-class worksheets: some sheets say "Scouts do parts 1 and 4" in the lesson text. Decide whether each class gets its own sheet.
+- Move lessons from `/rov2027/<name>/` to `/2027/...`? The class lists are already at `/2027/scoutlessons/` and `/2027/rangerlessons/`.
+- Per-class one-line descriptions on the Scout and Ranger lists (the shared ones mention Ranger on the Scout list).
+- Organizers: all lessons except the Zero-G seminar have one. Some organizer blanks were added by hand after the generator ran (seagrass Part 8, cloudy water Part 7); the generator script is not in the repo.
+- Update the simulator props where the author wants it (`macros2`, `nodes/rov_sim/web/missions/common/props2027.js`); the Scout sensor base, the crab trap size and what the claw and nose can grab were left alone.
+- Photo or video for Technical Difficulties (none found); a breaker or plug video for Solar Panel Pit Stop (none found).
+- Seagrass and cloudy water: try the salty-milk layer in a glass before class and adjust the amounts (the notes say they are a guess).
+
+## Other repos (not this one)
+
+- `learn`: the untracked `rov/resources.md` still breaks the local build; the privacy page does not mention YouTube in slide decks.
+- `porttack.com`: a Google API key is still public in `aibias.html` and `aimodelcheck.html` and needs revoking.
+- `working-in-python` (python.porttack.com): the privacy page needs `cd jb && ./build.sh`.

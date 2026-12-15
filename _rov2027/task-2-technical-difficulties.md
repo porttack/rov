@@ -8,10 +8,10 @@ task: 2
 classes: [ranger]
 slides: /rov2027/technical-difficulties-slides/
 slides_label: "Slides"
-subtitle: "One period, Ranger: cut the vehicle's communications and have it surface by itself, by program or by buoyancy, then signal. Points, a watchdog timer, buoyancy arithmetic and a plan. Two printable pages."
+subtitle: "One period, Ranger: cut the vehicle's communications and have it surface by itself, by program or by buoyancy, then signal. Points, ideas for noticing the loss (one worked as an example), buoyancy arithmetic and a plan. Two printable pages."
 source: original
 extra_links:
-  - { label: "Worksheet: score the runs, the watchdog, buoyancy (2 pages)", url: /rov2027/technical-difficulties-worksheet/ }
+  - { label: "Worksheet: score the runs, one idea for noticing, buoyancy (2 pages)", url: /rov2027/technical-difficulties-worksheet/ }
 ---
 
 <!-- DRAFT NOTES (delete before publishing)
@@ -32,7 +32,7 @@ On a real mission an ROV can lose its connection to the surface, and nobody can 
 
 <figure>
   <img src="{{ '/assets/img/rov2027/watchdog-timeline.svg' | relative_url }}" alt="Messages arrive every half second then stop; after two seconds of silence the vehicle assumes communications are lost" style="max-width: 100%; height: auto;">
-  <figcaption>A watchdog timer. Our drawing, with made-up numbers.</figcaption>
+  <figcaption>One idea for noticing, a watchdog timer. Our drawing, with made-up numbers.</figcaption>
 </figure>
 
 ## The task in the manual
@@ -56,7 +56,7 @@ Students can:
 
 1. Say what each part of Task 2.6 is worth and the most a team can score.
 2. Tell the three surfacing methods apart and score a run.
-3. Explain how a watchdog timer can tell a vehicle that communications are lost, and the trade-off in how long to wait.
+3. Compare ways a vehicle could tell that communications are lost, and the trade-off in how long to wait if it watches for silence.
 4. Work out the net lift of a vehicle and how long it takes to rise.
 5. Choose which surfacing method to build first and say why.
 
@@ -73,7 +73,7 @@ Students can:
 
 **The task and the points (12 min).** Slides 4 to 7 and 9 to 10. The protocol, the blue square, the three surfacing methods, the signal, and the points.
 
-**The watchdog (10 min).** Slide 8. How a vehicle knows it is alone.
+**Noticing the loss (10 min).** Slide 8. Four ideas for how a vehicle could know it is alone, one drawn out.
 
 **Score the runs (8 min).** Worksheet Part 1.
 
@@ -119,7 +119,7 @@ Students can:
 
 ## Going further
 
-- Write the watchdog in a few lines of Python with a list of message times, and find when it decides.
+- Compare two or three ways a program could notice the loss, and say how each could give a false alarm.
 - Float a weighted bottle in a tank and measure how fast it rises. Is it more or less than 0.1 m/s?
 - Look at the Zero-G seminar's reading on lost communications and say which of its ideas this task tests.
 

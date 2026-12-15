@@ -114,7 +114,7 @@ Students can:
 4. Run D: 15.
 5. Run E: 10. The link points are lost.
 6. Run F: 15. The points come back when it is installed again.
-7. Open. Thruster guards, cables, a gripper that has not fully let go, or a tether that catches the SGANT.
+7. Open. Thruster guards, cables, a hook or claw that has not fully let go, or a tether that catches the SGANT.
 
 **Part 2.**
 
@@ -142,7 +142,7 @@ Students can:
 ## Going further
 
 - Make a slot in a piece of cardboard and a section of dowel. Find out how far the dowel can be off line and still go through.
-- Measure how much play your vehicle's gripper has. Is it more than 4.5 mm?
+- Measure how much play your vehicle's way of holding the SGANT has (a claw, a hook, something else). Is it more than 4.5 mm?
 - Draw the path your vehicle takes to back away without touching the cable.
 
 Sources: [2027 SCOUT Manual, Task 2.4, pp. 25 to 26](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=26); [2027 RANGER Manual, Task 2.5, p. 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=43). Paraphrased.

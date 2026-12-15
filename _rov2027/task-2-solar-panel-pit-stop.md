@@ -155,7 +155,7 @@ Students can:
 
 ## Going further
 
-- Cut a strip of cardboard to model the panel and two dowels 3.5 cm apart to model the frame. Try to install the panel with a hook on your vehicle's arm.
+- Cut a strip of cardboard to model the panel and two dowels 3.5 cm apart to model the frame. Try to install the panel with two or three different ways of holding the U-bolt (a hook, a claw, a loop of rope, something else) and compare them.
 - Time each of the seven steps in a pool. Which two are the slowest? Is the install worth three times a normal step in time?
 
 Sources: [2027 SCOUT Manual, Task 2.1, pp. 23 to 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=24); [2027 RANGER Manual, Task 2.1, pp. 34 to 36](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=35). Paraphrased.

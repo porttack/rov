@@ -8,11 +8,11 @@ task: 2
 classes: [scout, ranger]
 slides: /rov2027/cargo-docking-slides/
 slides_label: "Slides"
-subtitle: "One period: carry a cargo payload into a docking bay. Scout gets 10 points. Ranger gets 10 by hand or 20 hands-off, guided by a camera in the bay and a printed tag. Scoring, camera rules, and a steering rule a program could follow. Two printable pages."
+subtitle: "One period: carry a cargo payload into a docking bay. Scout gets 10 points. Ranger gets 10 by hand or 20 hands-off, guided by a camera in the bay and a printed tag. Scoring, camera rules, and ideas for how a program could use the tag. Two printable pages."
 source: original
 extra_links:
   - { label: "Graphic organizer: fill in as we go (2 pages)", url: /rov2027/cargo-docking-organizer/ }
-  - { label: "Worksheet: scores, camera rules, steering by the tag (2 pages)", url: /rov2027/cargo-docking-worksheet/ }
+  - { label: "Worksheet: scores, camera rules, ideas for using the tag (2 pages)", url: /rov2027/cargo-docking-worksheet/ }
 ---
 
 <!-- DRAFT NOTES (delete before publishing)
@@ -20,7 +20,7 @@ extra_links:
 - The Ranger text calls the payload's pipe 2 inch in one place and 1 inch in another. I don't know which; check the manual or MATE.
 - I did not read what the Scout manual says if the payload comes out of the port. The sheet does not ask.
 - Run E on the worksheet (a pilot touches the controls during an autonomous attempt, then flies it in by hand) is scored 10 in the key. That is my reading of the manual (a hand insertion is 10); please check it with MATE or the regional rules.
-- Not from the manual and made up: the picture width (640 pixels), the tag width (40 pixels at 1 m) and the steering formula. They are there to practice the idea of a program. The tag in the drawing is a stand-in, not MATE's AprilTag.
+- Not from the manual and made up: the picture width (640 pixels), the tag width (40 pixels at 1 m) and the steering formula. They are there to practice a couple of ideas for a program; they are two ideas among several, not the answer, and the sheet and slides say so. The tag in the drawing is a stand-in, not MATE's AprilTag.
 - Photo: NASA Johnson Space Center, public domain (Wikimedia Commons; licence read today). One YouTube video (VideoFromSpace, 'Robotic arm catch! Space station astronauts pick up a Cygnus spacecraft'). I did not watch it; I only checked that it embeds, and the slide bullets come from its title. Please watch it before class. I did not find a good video about AprilTags.
 - The drawings (Scout props, Ranger props, camera view) are ours, from the manual's words, not to scale.
 - Standards are not on this page and none were checked. Nothing here has been tried with students, and no step was run.
@@ -78,7 +78,7 @@ Students can:
 
 1. Say what each class earns in this task and what happens to the points if the payload comes out.
 2. Work out the size limits for a company-built bay.
-3. Use a tag's position and size in a picture to decide how to steer and how far away it is.
+3. Try out ideas for using a tag's position and size in a picture, and come up with others.
 4. Say what the program should do when it loses the tag.
 5. Choose how to carry the payload and what to practice first.
 
@@ -148,7 +148,7 @@ Students can:
 ## Going further
 
 - Print a square pattern, hold it in front of a camera at 1 m and 0.5 m, and measure its width in pixels. Does the width go as 1 divided by the distance?
-- Write the steering rule in a few lines of Python and try it on a list of tag positions.
+- Compare two or three ways a program could use the tag, and say what each does when the tag is lost.
 - The manual says additional corrugated plastic may be added to the payload to hide the vehicle's view. How would you change your plan if the cameras on the vehicle were blocked?
 
 Sources: [2027 SCOUT Manual, Task 2.3, p. 25](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [2027 RANGER Manual, Task 2.4, pp. 41 to 43](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=42). Paraphrased.

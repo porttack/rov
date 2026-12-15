@@ -104,20 +104,26 @@ Working rules for anything written here that a student might read:
 
 - Teach the science, math and computing behind a task (density, turbidity, pressure, coordinates, precision and recall, control ideas). Explain
   what the manual says and what it scores. That is the educational role.
-- Do not hand students the design of their own vehicle, tool or program. Pose the problem as a question, let them propose, and keep any
-  worked-out answer in the teacher notes and the answer key, not on a student slide, sheet or organizer. The seedling grab points lesson is
-  the model: it asks, and leaves the answers to the students.
-- Do not name a specific mechanism for a company-built part (a gripper, a sampler, a syringe, a pump, a hook mounting) on a student-facing page.
-  Alternatives are the students' job to think of and defend (MATE wants them to evaluate alternatives and justify choices).
-- Never write code for the team's vehicle or float. A worked example of a general idea, on made-up numbers, is teaching; code that would
-  run on their robot is not.
+- **Ideating is fine; answering is not.** MATE wants students to evaluate alternatives and justify their choices, and its own overview
+  material shows a capable vehicle. Offering a menu of ideas helps them ideate. So when a page touches how a team might do something (hold a
+  prop, take a sample, notice a lost link, use a camera), do it like this:
+  - Students propose their own first. Show the menu second, so it does not anchor them.
+  - Offer three or more alternatives, and at least two. Include one unobvious one (for example, "push it" or "no mechanism").
+  - Say "add your own", and do not rank the options or call one the best.
+  - Ask them to choose one and say why. The engineering presentation will ask the same.
+  - One named mechanism, alone, on a student page ("the gripper", "a syringe", "the watchdog") is a single answer. Turn it into a menu or
+    into a question.
+- A worked example of one idea, on made-up numbers, is teaching when it is labelled as one idea among several.
+- Never write code for the team's vehicle or float. Do not give a build order or a spec.
+- Teacher-only text (speaker notes, answer keys, draft notes) is still on a public page. Do not rely on "hold back" for anything that would
+  be a single answer.
 - If new content would propose a design, an algorithm or a build detail for a competition task, flag it to the author before adding it.
 - Advice to the author in conversation is advisory input to a mentor. It is not a spec, and it does not go onto a page for students.
 
-Decisions so far (2026-12-14): the "Two ways to measure it" turbidity slide stays as a question about alternatives, and the syringe and pump
-wording was removed from it. The author judged the Cargo Docking steering rule (a tag's position and size, with made-up numbers) acceptable,
-because leading students toward an algorithm is not the same as giving them code, and they still implement it. That is his call, and the
-lesson's teacher notes should say so if a judge ever asks.
+Decisions so far (2026-12-14): the author judged that leading students toward an idea, with several alternatives on the table, is ideation and
+not giving the answer, because they still choose, build and implement it. Applied to the Fumble, Seagrass, Solar, SGANT, Green Crab, Cargo
+Docking, Technical Difficulties, Mid-water and Float Lab pages the same day. The syringe and pump wording was removed from the turbidity pages.
+Open concerns and where they are: `todo.md`.
 
 ## Privacy
 
