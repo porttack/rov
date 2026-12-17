@@ -33,6 +33,6 @@ Material for running an ROV program, for the MATE ROV Competition.
 ## Elsewhere
 
 - [SLV ROV](https://slvrov.porttack.com/): the program's calendar, newsletter and year view, and how the class runs.
-- [Learn](https://learn.porttack.com/): computer science and robotics pathways, and the standards alignment.
+- [learn.porttack.com](https://learn.porttack.com/): computer science and robotics pathways, and the standards alignment.
 - [ROV Robotics](/rovrobotics/) (archive): sprints, pool days, design decision records and 40 lesson cards. It went unused and most of it is a rough draft.
 - [Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, with how finished each piece is.
