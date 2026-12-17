@@ -8,6 +8,7 @@ DRAFT NOTES, delete before publishing
 - Checked today: both materovcompetition.org class pages load, and the two manual PDFs answer 200. The PDFs are direct links to MATE's file host, which can change; if one breaks, the class pages still list the current manuals.
 - The sentence about each class page listing more documents is from the two pages as they were today (Floats preview mission, competition briefing, scoring rubrics).
 - Added 2026-12-17: the Scout ROV Curriculum bullet (just "To be determined") and a new description of the ROV 2027 bullet. Check that the wording sounds like you.
+- Added 2026-12-17: a picture of the simulator's ring game (a screenshot of the Pool Rings 2026 mission) linking to it.
 -->
 
 Material for running an ROV program, for the MATE ROV Competition.
@@ -20,7 +21,9 @@ Material for running an ROV program, for the MATE ROV Competition.
 
 ## Practice
 
-- **[ROV Pool simulator](https://rovsim.porttack.com/).** Drive a practice ROV in your browser with the keyboard or a micro:bit or Pico, with missions for the Scout and Ranger tasks.
+- **[ROV Pool simulator](https://rovsim.porttack.com/).** Drive a practice ROV in your browser with the keyboard or a micro:bit or Pico, with missions for the Scout and Ranger tasks. Start with the [pool ring game](https://rovsim.porttack.com/app/?mission=rings2026).
+
+<p><a href="https://rovsim.porttack.com/app/?mission=rings2026"><img src="{{ '/assets/img/sim-ring-game.jpg' | relative_url }}" alt="The ROV Pool simulator: a small white ROV in a tiled pool with a red ring floating near it" style="max-width: 100%; width: 480px; height: auto; border-radius: 6px;"></a></p>
 
 ## The competition
 
