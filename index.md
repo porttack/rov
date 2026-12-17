@@ -1,6 +1,5 @@
 ---
 layout: home
-title: ROV
 ---
 <!--
 DRAFT NOTES, delete before publishing
