@@ -520,3 +520,18 @@ h3.rov-sub-h { font-size: 1.05rem; font-weight: 600; margin: 1.2em 0 0.2em; colo
 .comp-table { font-size: .9em; }
 .comp-table th, .comp-table td { padding: .3em .5em; }
 .comp-table td.dot, .comp-table th:nth-child(n+2) { text-align: center; }
+
+// The site title, in Quantico Bold (SIL Open Font License; the licence text is
+// beside the font in assets/fonts). Served from this site, never from a font host.
+@font-face {
+  font-family: "Quantico";
+  src: url("/assets/fonts/Quantico-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+.site-header .site-title, .site-header .site-title:visited {
+  font-family: "Quantico", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
