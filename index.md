@@ -36,6 +36,7 @@ Material for running an ROV program, for the MATE ROV Competition.
 - [Blue Trail Engineering](/bluetrail/): their servo kit, connectors, tech tips and datasheets.
 - [SparkFun](/sparkfun/): the Pi Servo pHAT guides and their electronics tutorials.
 - [DFRobot](/dfrobot/): their wiki pages for the turbidity, temperature and conductivity sensors.
+- [Adafruit](/adafruit/): their servo driver, Pico, temperature sensor and tools guides.
 
 ## Software
 
