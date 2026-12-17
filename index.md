@@ -30,12 +30,18 @@ Material for running an ROV program, for the MATE ROV Competition.
 - **MATE's class pages:** [Scout](https://materovcompetition.org/scout) and [Ranger](https://materovcompetition.org/ranger). Each lists the manual, the Floats preview mission, the competition briefing and the scoring rubrics.
 - **The 2027 manuals (PDF, from MATE):** [Scout](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf) and [Ranger](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf). We link to them and do not copy them.
 
+## Vendors
+
+- [Blue Robotics guides](/bluerobotics/): Blue Robotics' own guides to tubes, penetrators, O-rings, cameras, depth sensors and the other parts students keep using.
+- [Blue Trail Engineering](/bluetrail/): their servo kit, connectors, tech tips and datasheets.
+
+## Software
+
+- [ROS 2](/ros2/): the project's own installation, tutorials and concepts pages, and micro-ROS for the Pico.
+
 ## Elsewhere
 
 - [SLV ROV](https://slvrov.porttack.com/): the program's calendar, newsletter and year view, and how the class runs.
 - [learn.porttack.com](https://learn.porttack.com/): computer science and robotics pathways, and the standards alignment.
-- [Blue Robotics guides](/bluerobotics/): Blue Robotics' own guides to tubes, penetrators, O-rings, cameras, depth sensors and the other parts students keep using.
-- [Blue Trail Engineering](/bluetrail/): their servo kit, connectors, tech tips and datasheets.
-- [ROS 2](/ros2/): the project's own installation, tutorials and concepts pages, and micro-ROS for the Pico.
 - [ROV Robotics](/rovrobotics/) (archive): sprints, pool days, design decision records and 40 lesson cards. It went unused and most of it is a rough draft.
 - [Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, with how finished each piece is.
