@@ -35,6 +35,7 @@ Material for running an ROV program, for the MATE ROV Competition.
 - [Blue Robotics guides](/bluerobotics/): Blue Robotics' own guides to tubes, penetrators, O-rings, cameras, depth sensors and the other parts students keep using.
 - [Blue Trail Engineering](/bluetrail/): their servo kit, connectors, tech tips and datasheets.
 - [SparkFun](/sparkfun/): the Pi Servo pHAT guides and their electronics tutorials.
+- [DFRobot](/dfrobot/): their wiki pages for the turbidity, temperature and conductivity sensors.
 
 ## Software
 
