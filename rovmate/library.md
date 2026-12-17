@@ -7,9 +7,9 @@ permalink: /rovmate/library/
 <p class="rov-back"><a href="{{ '/rovmate/' | relative_url }}">&larr; ROV Scout Journey</a></p>
 
 
-Everything in SeaMATE's AngelFish General Guide, in the guide's order. A slide deck links to a page here with its text, and to the original on Google; a document or PDF links to the original. The times are the guide's own for each part, not for each deck.
+Everything in MATE's [AngelFish ROV Guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (the guide SeaMATE's AngelFish kit comes with), in the guide's order. The slide decks, documents and PDFs are MATE's and SeaMATE's, not ours: we link to the originals and show a deck's text only to make it easy to read. A slide deck links to a page here with its text, and to the original on Google; a document or PDF links to the original. The times are the guide's own for each part, not for each deck.
 
-**Where these fit.** The [ROV Scout Journey](/rovmate/) uses most of this in eleven sessions, and the [materials list](/rovmate/materials/) says what to buy. SeaMATE sells the [AngelFish kit and teaching materials](https://seamate.org/collections/angelfish-rovs) this guide was written for. The 2027 [Scout and Ranger lessons](/2027/scoutlessons/) are separate: they cover the competition tasks, not the build.
+**Where these fit.** Our own [ROV Scout Journey](/rovmate/) is a plan built on top of this material. The [materials list](/rovmate/materials/) says what to buy, and SeaMATE sells the [AngelFish kit and teaching materials](https://seamate.org/collections/angelfish-rovs). The 2027 [Scout and Ranger lessons](/2027/scoutlessons/) are separate: they cover the competition tasks, not the build.
 
 {% for sec in site.data.rovmate_library.sections %}
 {% assign items = site.data.rovmate_library.items | where: "section", sec.id %}
