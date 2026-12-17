@@ -22,6 +22,7 @@ permalink: /rovmate/library/
     {% elsif it.kind == "deck" %}{{ it.title }} <span class="rov-meta">the link no longer works</span>
     {% elsif it.source_url and it.source_url != "" %}<a href="{{ it.source_url }}">{{ it.title }}</a>
     {% else %}{{ it.title }}{% endif %}
+    {% assign vids = site.data.rovmate_videos[it.id] %}{% for v in vids %}<br><span class="rov-kind">Video</span> <a href="{{ v.url }}">{{ v.title }}</a> <span class="rov-meta">{{ v.minutes }} minutes</span>{% endfor %}
   </li>
 {% endfor %}
 </ul>

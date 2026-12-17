@@ -1,0 +1,6 @@
+# Videos that MATE's decks and documents point to, by library item id.
+# Kept by hand (the library data is generated). Not every video is listed yet.
+tool-management:
+  - title: "Stan Wyman on tools and ROVs in his middle school classroom"
+    minutes: 23
+    url: "https://vimeo.com/431246321/7b77439737"
