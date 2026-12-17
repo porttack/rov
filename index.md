@@ -15,15 +15,15 @@ Material for running an ROV program, for the MATE ROV Competition.
 
 ## Curriculum
 
-- <img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a spacesuit working underwater in a very large training pool" title="NASA, public domain, via Wikimedia Commons" style="float: right; width: 200px; height: auto; margin: 0 0 0.5em 1em; border-radius: 6px;">**[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+- <a href="{{ '/rov2027/ocean-problems-slides/' | relative_url }}" style="float: right; margin: 0 0 0.5em 1em;"><img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a spacesuit working underwater in a very large training pool. Opens the overview slides, The Problems Behind the Tasks." title="NASA, public domain, via Wikimedia Commons. Opens the overview slides." style="display: block; width: 200px; height: auto; border-radius: 6px;"></a>**[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
 - **[Scout ROV Curriculum](/scout-curriculum/).** To be determined.
 - **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks as text outlines, each with a link to the original slides. The [ROV Scout Journey](/rovmate/) is eleven sessions for a first team that use them, and [what to order](/rovmate/materials/) lists the kit.
 
 ## Practice
 
-- **[ROV Pool simulator](https://rovsim.porttack.com/).** Drive a practice ROV in your browser with the keyboard or a micro:bit or Pico, with missions for the Scout and Ranger tasks. Start with the [pool ring game](https://rovsim.porttack.com/app/?mission=rings2026).
+**[ROV Pool simulator](https://rovsim.porttack.com/).** Drive a practice ROV in your browser with the keyboard or a micro:bit or Pico, with missions for the Scout and Ranger tasks. Start with the [pool ring game](https://rovsim.porttack.com/app/?mission=rings2026).
 
-<p><a href="https://rovsim.porttack.com/app/?mission=rings2026"><img src="{{ '/assets/img/sim-ring-game.jpg' | relative_url }}" alt="The ROV Pool simulator: a small white ROV in a tiled pool with a red ring floating near it" style="max-width: 100%; width: 480px; height: auto; border-radius: 6px;"></a></p>
+<p style="text-align: center;"><a href="https://rovsim.porttack.com/app/?mission=rings2026"><img src="{{ '/assets/img/sim-ring-game.jpg' | relative_url }}" alt="The ROV Pool simulator: a small white ROV in a tiled pool with a red ring floating near it" style="display: block; margin: 0 auto; width: 100%; height: auto; border-radius: 6px;"></a></p>
 
 ## The competition
 
