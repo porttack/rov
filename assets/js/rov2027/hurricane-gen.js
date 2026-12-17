@@ -190,7 +190,7 @@ export function describeMove(m) {
 }
 
 // Everything one practice set needs. mode: full | eye | plot | predict | convert
-export function generateSet(rng, { region = "any", mode = "full", precision = "1" } = {}) {
+export function generateSet(rng, { region = "any", mode = "full", precision = "1", grid = "10" } = {}) {
   const pick = region === "any" ? rng.pick(REGION_IDS) : region;
   const prec = precision === "10" ? 10 : 1;
   const storm = { region: pick, ...REGIONS[pick] };
@@ -198,6 +198,7 @@ export function generateSet(rng, { region = "any", mode = "full", precision = "1
   storm.name = rng.pick(names);
   storm.mode = mode;
   storm.prec = prec;
+  storm.grid = grid === "30" || grid === "none" ? grid : "10";
   const set = { storm };
   if (mode === "convert") {
     set.convert = convertQuestions(rng.fork(2), pick);

@@ -32,6 +32,16 @@ mountGenerator({
       ],
     },
     {
+      name: "grid",
+      label: "The map",
+      default: "10",
+      choices: [
+        ["10", "Marks every 10 minutes"],
+        ["30", "A mark at the half degree only"],
+        ["none", "Degree lines only: estimate the minutes"],
+      ],
+    },
+    {
       name: "precision",
       label: "Positions",
       default: "1",
@@ -42,7 +52,7 @@ mountGenerator({
     },
   ],
   render(rng, opts) {
-    const set = generateSet(rng, { region: opts.region, mode: opts.mode, precision: opts.precision });
+    const set = generateSet(rng, { region: opts.region, mode: opts.mode, precision: opts.precision, grid: opts.grid });
     renderSet(set, root.querySelector(".puzzle-questions"), root.querySelector(".puzzle-key"), { land: window.LAND });
   },
 });

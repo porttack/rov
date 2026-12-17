@@ -33,6 +33,7 @@ extra_links:
 - Added 2026-12-14: two hurricane-eye satellite pictures (NOAA, public domain; licences read from Wikimedia Commons that day) and a YouTube video (not watched by me, only checked that it can be embedded; the channel looks like a re-upload of NASA footage, which I did not confirm). The deck gained two slides (4 and 5), so every later slide number moved up by two. The old text said sixteen slides; the deck already had 23 before this.
 - Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
 - Open questions from the teacher, 2026-12-15. The manual does not say how the competition map is divided (whole degrees, ticks, or minutes), whether a ruler or other tool may be used to read between the lines, or whether the 5 arcminutes is a box (each of latitude and longitude within 5 arcminutes) or a distance; the text says both values must be within 5 arcminutes of the proper location, so I treat it as a box. The practice examples are on the Competition Class page (not seen by me). The tick marks on our worksheet maps are made up. The eye is worth 10 points for Scout and 5 for Ranger.
+- Restructured 2026-12-15 at the teacher's request: the eye is the Scout and Ranger task, with the points for each class stated, and the Ranger steps are in an R box. The three practice-map styles are our guesses; the manual does not describe the map's marks, and I could not open MATE's practice examples (the Competition Class page lists them without a link in the text I could read).
 -->
 
 Task 2 has a job that has nothing to do with the robot. The team gets a map of the Pacific with a hurricane on it and has one try to say where the eye is, in latitude and longitude, within 5 arcminutes. The points are all or nothing, so before we build anything, we spend a period on how to read a map.
@@ -57,17 +58,45 @@ The trick is that kids already know most of it. It is the coordinate plane from 
 
 ## The task in the manual
 
-**Both classes.** At the start of the run the team gets a map with longitude and latitude lines and a hurricane with a clear eye. They report **both** values to the station judge in degrees, minutes and seconds, and each must be within 5 arcminutes of the true position. They get one try. The manual's own example is 18°28'N, 153°11'W. ([2027 SCOUT Manual, Task 2.2, p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [2027 RANGER Manual, Task 2.3, p. 37](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=38).)
+**The eye (both classes).** At the start of the run the team gets a map with longitude and latitude lines and a hurricane with a clear eye. They report **both** values to the station judge in degrees, minutes and seconds, and each must be within 5 arcminutes of the true position. They get one try. The manual's own example is 18°28'N, 153°11'W. ([2027 SCOUT Manual, Task 2.2, p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [2027 RANGER Manual, Task 2.3, p. 37](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=38).)
 
-**Scout** scores the eye reading at 10 of Task 2's 50 points, and stops there.
+**Points.** Scout: the eye reading is worth 10 of Task 2's 50 points, and that is all of Scout's hurricane task. Ranger: the eye reading is worth 5 of Task 2's 155 points.
 
-**Ranger** scores it at 5 points and adds two more steps ([2027 RANGER Manual, Task 2.3, pp. 38 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39)), up to 15 more points:
+<details class="ranger-box" markdown="1" open>
+<summary><span class="rbadge">R</span> Ranger only: the data sheet, the track and the AI graphic</summary>
+
+**Ranger** adds two more steps ([2027 RANGER Manual, Task 2.3, pp. 38 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39)), up to 15 more points:
 
 1. The team then gets a data sheet of 8 latitude and longitude points, in degrees and minutes, with wind speed, pressure and sea surface temperature. They plot all 8 in mapping software and show the judge (5 points).
 2. They make a track image with each point's wind speed and a Saffir-Simpson key (5 points).
 3. They write an AI prompt from the data and show the judge a graphic of the hurricane's predicted path, with at least four estimated points past the last one (5 points).
 
-The skill underneath is the same in both classes, so the two worksheets below serve both. Ranger classes add a day for plotting and predicting, described in [Ranger: plotting and predicting](#ranger-plotting-and-predicting) below.
+Ranger classes add a day for plotting and predicting, described in [Ranger: plotting and predicting](#ranger-plotting-and-predicting) below.
+
+</details>
+
+The skill underneath the eye reading is the same in both classes, so the two worksheets below serve both.
+
+## What the map might look like
+
+The manual says only that the map has longitude and latitude lines. It does not say how they are spaced, whether there are marks for minutes, or whether a ruler may be used. MATE's practice examples (listed under Product Demonstration Resources on the Competition Class page) are the place to see the real thing; I could not open them. These three maps are our guesses at what it could look like, all with the manual's own example, 18°28'N, 153°11'W.
+
+<div class="fig-row">
+<figure>
+  <img src="{{ '/assets/img/rov2027/eye-map-10.svg' | relative_url }}" alt="A map with lines each degree and marks every 10 minutes, with the eye of a hurricane" style="max-width: 100%; height: auto;">
+  <figcaption>Marks every 10 minutes: read the nearest mark, then judge the last few minutes.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/eye-map-30.svg' | relative_url }}" alt="A map with lines each degree and a mark only at the half degree, with the eye of a hurricane" style="max-width: 100%; height: auto;">
+  <figcaption>A mark at the half degree only (30 minutes): estimate between the marks.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/rov2027/eye-map-none.svg' | relative_url }}" alt="A map with only whole-degree lines, with the eye of a hurricane" style="max-width: 100%; height: auto;">
+  <figcaption>Degree lines only: estimate the minutes.</figcaption>
+</figure>
+</div>
+
+On the third map the gap between two lines is one degree, which is 60 minutes. If the eye is a third of the way from the 18°N line to the 19°N line, it is about 20 minutes, so 18°20'N. Five minutes of error is allowed on each value, so a careful estimate is enough. [Hurricane Path Practice]({{ '/rov2027/hurricane-practice/' | relative_url }}) makes fresh sets in any of these three styles: pick "Read the eye" and choose the map style.
 
 ## Learning goals
 

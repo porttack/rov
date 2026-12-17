@@ -7,8 +7,9 @@ let uid = 0;
 const cap = (s) => s[0].toUpperCase() + s.slice(1);
 const blank = (w = "6em") => `<span class="hp-blank" style="min-width:${w}"></span>`;
 
-// ---- maps: black and white, equal degrees across and up, ticks every 10 minutes ----
-export function mapSVG({ win, land, eye, points = [], predicted = [], numbered = true }) {
+// ---- maps: black and white, equal degrees across and up. grid: "10" ticks every 10 minutes, "30" a mark at the half degree, "none" degree lines only ----
+const gridNote = (g) => g === "30" ? "The longer mark halfway between two lines is 30 minutes. Estimate the rest." : g === "none" ? "There are only whole-degree lines, so estimate the minutes between them (60 minutes make a degree). A ruler helps on this sheet." : "The short marks are 10 minutes apart.";
+export function mapSVG({ win, land, eye, points = [], predicted = [], numbered = true, grid = "10" }) {
   const id = `hp${++uid}`;
   const L = 58, T = 12, B = 38, R = 14, P = 470;
   const W = L + P + R, H = T + P + B;
@@ -50,8 +51,9 @@ export function mapSVG({ win, land, eye, points = [], predicted = [], numbered =
     const lp = parts(lonMin, "lon"), ap = parts(latMin, "lat");
     s += `<text x="${gx}" y="${T + P + 18}" font-size="13" font-weight="700" text-anchor="middle">${lp.deg}°${lp.hemi}</text>`;
     s += `<text x="${L - 7}" y="${gy + 4.5}" font-size="13" font-weight="700" text-anchor="end">${ap.deg}°${ap.hemi}</text>`;
-    if (k < span) {
+    if (k < span && grid !== "none") {
       for (let m = 1; m < 6; m++) {
+        if (grid === "30" && m !== 3) continue;
         const len = m === 3 ? 11 : 6;
         const tx = x(lonMin + m * 10), ty = y(latMin + m * 10);
         s += `<line x1="${tx}" y1="${T + P}" x2="${tx}" y2="${T + P - len}" stroke="#222" stroke-width="1.5"/>`;
@@ -150,9 +152,9 @@ export function renderSet(set, questionsEl, keyEl, { land } = {}) {
 
   if (mode === "eye") {
     q += header(set, "Read the eye");
-    q += `<p class="hp-rule">Each map shows the eye of a ${s.type} (the circle with a dot). Write its <strong>latitude</strong> (up the side) and <strong>longitude</strong> (along the bottom) in degrees and minutes. The short marks are 10 minutes apart. Anything within 5′ counts as right. ${prec}</p>`;
+    q += `<p class="hp-rule">Each map shows the eye of a ${s.type} (the circle with a dot). Write its <strong>latitude</strong> (up the side) and <strong>longitude</strong> (along the bottom) in degrees and minutes. ${gridNote(s.grid)} Anything within 5′ counts as right. ${prec}</p>`;
     set.eyes.forEach((e, i) => {
-      q += `<section class="hp-part hp-eyepart"><h3>Map ${i + 1}</h3>${mapSVG({ win: e.win, land, eye: e.eye })}<p class="hp-ans">Latitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")} &nbsp; Longitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")}</p></section>`;
+      q += `<section class="hp-part hp-eyepart"><h3>Map ${i + 1}</h3>${mapSVG({ grid: s.grid, win: e.win, land, eye: e.eye })}<p class="hp-ans">Latitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")} &nbsp; Longitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")}</p></section>`;
     });
     key(`<ol>${set.eyes.map((e, i) => `<li>Map ${i + 1}: ${latStr(e.eye.latMin)}, ${lonStr(e.eye.lonMin)} (${fmtDec(e.eye.latMin)}, ${fmtDec(e.eye.lonMin)}). Anything within 5′ of both counts.</li>`).join("")}</ol>`);
     return fill(questionsEl, keyEl, q, k);
@@ -177,7 +179,7 @@ export function renderSet(set, questionsEl, keyEl, { land } = {}) {
   const t = set.track;
   q += header(set, mode === "full" ? "A whole storm, step by step" : mode === "plot" ? "Plot the track" : "Categories and a prediction");
   if (mode === "full") {
-    q += `<section class="hp-part hp-eye"><h3>1. Find the eye</h3><p class="hp-rule">Write the latitude and longitude of the eye (the circle with a dot) in degrees and minutes. The short marks are 10 minutes apart. Anything within 5′ counts. ${prec}</p>${mapSVG({ win: set.eyeWin, land, eye: set.eye })}<p class="hp-ans">Latitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")} &nbsp; Longitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")}</p></section>`;
+    q += `<section class="hp-part hp-eye"><h3>1. Find the eye</h3><p class="hp-rule">Write the latitude and longitude of the eye (the circle with a dot) in degrees and minutes. ${gridNote(s.grid)} Anything within 5′ counts. ${prec}</p>${mapSVG({ grid: s.grid, win: set.eyeWin, land, eye: set.eye })}<p class="hp-ans">Latitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")} &nbsp; Longitude ${blank("2.5em")}° ${blank("2.5em")}′ ${blank("2em")}</p></section>`;
   }
   q += `<section class="hp-part hp-datapart"><h3>${mode === "full" ? "2. The data sheet" : "The data sheet"}</h3><p class="hp-rule">${mode === "full" ? "Row 1 is the same place as the eye you just found. Did you match it? " : ""}A weather satellite sends a reading every two hours. Wind speed, pressure and sea surface temperature are for the eye.</p>${dataTable(set, { category: mode !== "plot" })}</section>`;
   if (mode === "full") {
@@ -191,7 +193,7 @@ export function renderSet(set, questionsEl, keyEl, { land } = {}) {
     q += `<section class="hp-part"><h3>5. Names</h3>${namesBox(s)}<ol class="hp-q"><li>In ${s.label}, this storm is called a ${blank("7em")}.</li><li>The winds spin ${blank("9em")} around the eye here.</li></ol></section>`;
   }
   if (mode === "full" || mode === "plot") {
-    q += `<section class="hp-part hp-plotpart"><h3>${mode === "full" ? "6. Plot the track" : "1. Plot the track"}</h3><p class="hp-rule">Plot rows 1 to 8 with a dot and its row number, then connect them in order. Read each latitude and longitude against the grid and the 10 minute marks.</p>${mapSVG({ win: set.win, land, numbered: false })}<ol class="hp-q"><li>Which way does the storm head at first (rows 1 to 2)? ${blank("7em")} And at the end (rows 7 to 8)? ${blank("7em")}</li><li>From row 1 to row 8 the eye moved ${blank("3em")}′ ${blank("6em")} (north or south) and ${blank("3em")}′ ${blank("6em")} (east or west).</li></ol></section>`;
+    q += `<section class="hp-part hp-plotpart"><h3>${mode === "full" ? "6. Plot the track" : "1. Plot the track"}</h3><p class="hp-rule">Plot rows 1 to 8 with a dot and its row number, then connect them in order. Read each latitude and longitude against the grid and the 10 minute marks.</p>${mapSVG({ grid: s.grid, win: set.win, land, numbered: false })}<ol class="hp-q"><li>Which way does the storm head at first (rows 1 to 2)? ${blank("7em")} And at the end (rows 7 to 8)? ${blank("7em")}</li><li>From row 1 to row 8 the eye moved ${blank("3em")}′ ${blank("6em")} (north or south) and ${blank("3em")}′ ${blank("6em")} (east or west).</li></ol></section>`;
   }
   if (mode === "full" || mode === "predict") {
     q += `<section class="hp-part"><h3>${mode === "full" ? "7. Where next?" : "2. Where next?"}</h3><p class="hp-rule">A straight-line guess keeps going the way the last step went. Last step: row 8 minus row 7. Write that step, then add it again and again to make four more points.</p><p class="hp-ans">The last step was ${blank("3em")}′ ${blank("6em")} (north or south) and ${blank("3em")}′ ${blank("6em")} (east or west).</p><table class="hp-conv"><tr><th>Guess</th><th>Latitude</th><th>Longitude</th></tr>${[1, 2, 3, 4].map((n) => `<tr><td>${n}</td><td></td><td></td></tr>`).join("")}</table></section>`;
@@ -217,7 +219,7 @@ export function renderSet(set, questionsEl, keyEl, { land } = {}) {
     key(`<p><strong>Where next:</strong> last step ${Math.abs(b.latMin - a.latMin)}′ ${b.latMin - a.latMin >= 0 ? "north" : "south"} and ${Math.abs(b.lonMin - a.lonMin)}′ ${b.lonMin - a.lonMin >= 0 ? "east" : "west"}. Guesses: ${set.predicted.map((p, i) => `${i + 1}. ${dm(p)}`).join("; ")}.</p>`);
   }
   if (mode === "full") key(`<p><strong>Names:</strong> ${s.type}; ${spin}.</p>`);
-  key(`<div class="hp-keymap">${mapSVG({ win: set.win, land, points: t, predicted: mode === "plot" ? [] : set.predicted })}</div>`);
+  key(`<div class="hp-keymap">${mapSVG({ grid: s.grid, win: set.win, land, points: t, predicted: mode === "plot" ? [] : set.predicted })}</div>`);
   key(`<p class="hp-small">To see it on the Hurricane Map Tool, paste these rows into the data box:</p><pre class="hp-csv">${tool(t)}</pre>`);
   return fill(questionsEl, keyEl, q, k);
 }
