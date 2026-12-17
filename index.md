@@ -7,7 +7,7 @@ DRAFT NOTES, delete before publishing
 - Reorganized by Claude, 2026-12-13, at your direction: two curricula, the simulator, the competition links, and everything else under Elsewhere. The wording is mine; rewrite it in your own voice.
 - Checked today: both materovcompetition.org class pages load, and the two manual PDFs answer 200. The PDFs are direct links to MATE's file host, which can change; if one breaks, the class pages still list the current manuals.
 - The sentence about each class page listing more documents is from the two pages as they were today (Floats preview mission, competition briefing, scoring rubrics).
-- Added 2026-12-17: the Scout ROV Curriculum bullet (to be written) and a new description of the ROV 2027 bullet, from your own words. Check that the wording sounds like you.
+- Added 2026-12-17: the Scout ROV Curriculum bullet (to be determined; a refinement of MATE's decks and a set of core competencies, per you) and a new description of the ROV 2027 bullet. Check that the wording sounds like you.
 -->
 
 Material for running an ROV program, for the MATE ROV Competition.
@@ -16,7 +16,7 @@ Material for running an ROV program, for the MATE ROV Competition.
 
 - **[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
 - **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks as text outlines, each with a link to the original slides. The [ROV Scout Journey](/rovmate/) is eleven sessions for a first team that use them, and [what to order](/rovmate/materials/) lists the kit.
-- **Scout ROV Curriculum.** Still to be written. I am not completely comfortable teaching from MATE's slide decks, so this is what I am working toward: a first-year curriculum for new Scout teams that stands on its own. Until it exists, the Scout Journey above is the starting point.
+- **Scout ROV Curriculum.** To be determined. I expect it to be a refinement of MATE's slide decks, built around a set of core competencies for a first-year Scout team. Until it exists, the Scout Journey above is the starting point.
 
 ## Practice
 
