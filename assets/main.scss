@@ -516,3 +516,7 @@ h3.rov-sub-h { font-size: 1.05rem; font-weight: 600; margin: 1.2em 0 0.2em; colo
 .rov-fold { margin: 1.2em 0; }
 .rov-fold > summary { cursor: pointer; font-size: 1.3em; }
 @media print { .rov-fold > * { display: block; } }
+
+.comp-table { font-size: .9em; }
+.comp-table th, .comp-table td { padding: .3em .5em; }
+.comp-table td.dot, .comp-table th:nth-child(n+2) { text-align: center; }
