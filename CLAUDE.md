@@ -60,6 +60,7 @@ slvrov.porttack.com for as long as those links circulate.
 
 ## Layout, styles and standards
 
+- The hamburger menu on every page (like learn.porttack.com's) is `_includes/site-menu.html` (called from the local `_includes/header.html`), its links are in `_data/site_menu.yml` (`external: true` marks a link that leaves this site) and its CSS is at the end of `assets/main.scss`. Add a new top-level page there. Standalone pages (slides, worksheets, organizers) have no layout and no menu.
 - ROV 2027 lessons are the `rov2027` collection (`_rov2027/`, address `/rov2027/<name>/`, layout `lesson`). There is no `/rov2027/` index (removed 2026-12-14, the user: a launch page makes the site deep). The lists are `/2027/scoutlessons/` and `/2027/rangerlessons/` (`2027/scoutlessons.md`, `2027/rangerlessons.md`; the year is in the address because the lists change every year, and `/2027/` is left free to become an aggregator later), both built by `_includes/class-lessons.html` from a lesson's `classes:` front matter. `code: "2.3 / 2.4"` means Scout 2.3 and Ranger 2.4 (Scout first); a plain code is the same in both. Each entry shows Teach (lesson plan, slides) and Students (worksheet); a Ranger page uses `slides_ranger` when a lesson has one.
   Slides and other self-contained pages are plain files with a `permalink`. The old "Why We Float" lesson was
   retired on 2026-12-13 (its addresses under `/lessons/` forward to the 2027 float lesson); there is no

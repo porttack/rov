@@ -8,14 +8,14 @@ DRAFT NOTES, delete before publishing
 - Checked today: both materovcompetition.org class pages load, and the two manual PDFs answer 200. The PDFs are direct links to MATE's file host, which can change; if one breaks, the class pages still list the current manuals.
 - The sentence about each class page listing more documents is from the two pages as they were today (Floats preview mission, competition briefing, scoring rubrics).
 - Added 2026-12-17: the Scout ROV Curriculum bullet (just "To be determined") and a new description of the ROV 2027 bullet. Check that the wording sounds like you.
-- Added 2026-12-17: a picture of the simulator's ring game (a screenshot of the Pool Rings 2026 mission) linking to it.
+- Added 2026-12-17: a NASA photo of an astronaut training underwater beside the first Curriculum bullet (the 2027 theme: from the deep sea to outer space), and a picture of the simulator's ring game (a screenshot of the Pool Rings 2026 mission) linking to it.
 -->
 
 Material for running an ROV program, for the MATE ROV Competition.
 
 ## Curriculum
 
-- **[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+- <img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a spacesuit working underwater in a very large training pool" title="NASA, public domain, via Wikimedia Commons" style="float: right; width: 200px; height: auto; margin: 0 0 0.5em 1em; border-radius: 6px;">**[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
 - **[Scout ROV Curriculum](/scout-curriculum/).** To be determined.
 - **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks as text outlines, each with a link to the original slides. The [ROV Scout Journey](/rovmate/) is eleven sessions for a first team that use them, and [what to order](/rovmate/materials/) lists the kit.
 

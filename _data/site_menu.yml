@@ -1,0 +1,35 @@
+# Links in the hamburger menu on every page (this site's pages first, then
+# places outside it). Order here is the order they render in.
+# external: true marks a link that leaves this site.
+- title: Home
+  url: /
+- title: ROV 2027 Scout
+  url: /2027/scoutlessons/
+- title: ROV 2027 Ranger
+  url: /2027/rangerlessons/
+- title: Scout ROV Curriculum
+  url: /scout-curriculum/
+- title: MATE's slide decks
+  url: /rovmate/library/
+- title: ROV Scout Journey
+  url: /rovmate/
+- title: RANGER 2027 Manual Navigator
+  url: /ranger2027/
+- title: Hurricane Map Tool
+  url: /rov2027/maptool/
+- title: Everything we have for ROV
+  url: /resources/
+- title: Privacy
+  url: /privacy/
+- title: ROV Pool simulator
+  url: https://rovsim.porttack.com/
+  external: true
+- title: SLV ROV
+  url: https://slvrov.porttack.com/
+  external: true
+- title: Learn
+  url: https://learn.porttack.com/
+  external: true
+- title: porttack.com
+  url: https://porttack.com/
+  external: true

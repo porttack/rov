@@ -1,0 +1,9 @@
+<!-- Local override of minima's header: the site title and the hamburger menu
+     (site.data.site_menu), the same menu as learn.porttack.com. Minima's own
+     page links (just "ROV") are left out because the menu replaces them. -->
+<header class="site-header" role="banner">
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    {%- include site-menu.html -%}
+  </div>
+</header>

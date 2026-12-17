@@ -492,3 +492,23 @@ h3.rov-sub-h { font-size: 1.05rem; font-weight: 600; margin: 1.2em 0 0.2em; colo
 .ranger-box { border: 2px solid #b25e00; border-radius: 6px; padding: .4rem .9rem; margin: 1rem 0; background: #fff8ee; }
 .ranger-box > summary { cursor: pointer; font-weight: 700; color: #8a4a00; }
 .rbadge { display: inline-block; min-width: 1.5em; height: 1.5em; line-height: 1.5em; text-align: center; border-radius: .8em; background: #b25e00; color: #fff; font-size: .8em; font-weight: 700; margin-right: .3em; padding: 0 .3em; }
+
+/* The hamburger menu, the same idea as learn.porttack.com. */
+.site-menu {
+  position: absolute;
+  top: 0.5em;
+  right: 0.7em;
+  right: unquote("max(0.7em, calc((100vw - #{$content-width}) / 2 + 0.7em))");
+  z-index: 10;
+  .site-menu-trigger { position: absolute; opacity: 0; pointer-events: none; }
+  .site-menu-icon { position: relative; z-index: 2; display: block; font-size: 1.3em; line-height: 1; padding: 0.2em 0.4em; border-radius: 4px; color: $grey-color-dark; cursor: pointer; user-select: none; &:hover { background: $grey-color-light; } }
+  .site-menu-backdrop { display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 1; cursor: default; }
+  .site-menu-trigger:checked ~ .site-menu-backdrop { display: block; }
+  .site-menu-panel { display: none; position: absolute; top: 100%; right: 0; margin-top: 0.3em; min-width: 8em; z-index: 2; background: $background-color; border: 1px solid $grey-color-light; border-radius: 4px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); max-height: calc(100vh - 4rem); overflow-y: auto;
+    a { display: block; padding: 0.5em 1em; color: $text-color; text-decoration: none; white-space: nowrap; &:hover { background: $grey-color-light; } }
+    a.site-menu-external::after { content: " \2197"; color: $grey-color; }
+  }
+  .site-menu-trigger:checked ~ .site-menu-panel { display: block; }
+  .site-menu-trigger:focus ~ .site-menu-icon { outline: 2px solid $grey-color-dark; }
+}
+@media print { .site-menu { display: none; } }
