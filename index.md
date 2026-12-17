@@ -36,5 +36,6 @@ Material for running an ROV program, for the MATE ROV Competition.
 - [learn.porttack.com](https://learn.porttack.com/): computer science and robotics pathways, and the standards alignment.
 - [Blue Robotics guides](/bluerobotics/): Blue Robotics' own guides to tubes, penetrators, O-rings, cameras, depth sensors and the other parts students keep using.
 - [Blue Trail Engineering](/bluetrail/): their servo kit, connectors, tech tips and datasheets.
+- [ROS 2](/ros2/): the project's own installation, tutorials and concepts pages, and micro-ROS for the Pico.
 - [ROV Robotics](/rovrobotics/) (archive): sprints, pool days, design decision records and 40 lesson cards. It went unused and most of it is a rough draft.
 - [Everything we have for ROV](/resources/): an inventory of every ROV resource across these sites, with how finished each piece is.
