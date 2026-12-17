@@ -15,8 +15,8 @@ Material for running an ROV program, for the MATE ROV Competition.
 ## Curriculum
 
 - **[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual. One list for each class, with the lesson plan and slides for the teacher and printable sheets for students. Each list links to its manual. Also the [Hurricane Map Tool](/rov2027/maptool/) and [Hurricane Path Practice](/rov2027/hurricane-practice/). Next year's competition gets its own section and this one stays as an archive.
+- **[Scout ROV Curriculum](/scout-curriculum/).** To be determined.
 - **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks as text outlines, each with a link to the original slides. The [ROV Scout Journey](/rovmate/) is eleven sessions for a first team that use them, and [what to order](/rovmate/materials/) lists the kit.
-- **Scout ROV Curriculum.** To be determined.
 
 ## Practice
 
