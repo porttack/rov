@@ -1,6 +1,132 @@
 # Videos that MATE's decks and documents point to, by library item id.
-# Kept by hand (the library data is generated). Not every video is listed yet.
+# Titles and lengths are Vimeo's own; none has been watched yet. Not every video MATE links is here (the competition recaps are left out). Kept by hand.
 tool-management:
   - title: "Stan Wyman on tools and ROVs in his middle school classroom"
     minutes: 23
     url: "https://vimeo.com/431246321/7b77439737"
+using-tools:
+  - title: "Using Manual Wire Strippers"
+    minutes: 2.6
+    url: "https://vimeo.com/861799434"
+  - title: "Using Automatic Wire Strippers"
+    minutes: 3
+    url: "https://vimeo.com/861793509"
+  - title: "Using PVC Cutters"
+    minutes: 1.6
+    url: "https://vimeo.com/861802935"
+  - title: "Using A Ratcheting Crimper"
+    minutes: 3.3
+    url: "https://vimeo.com/862611651"
+switches:
+  - title: "ROV Building Tutorial 2A -- Basic Circuitry with DPDT Switch"
+    minutes: 1.6
+    url: "https://vimeo.com/64323120"
+  - title: "ROV Building Tutorial 2B -- Wiring a Motor to Run in Forward or Reverse"
+    minutes: 4.8
+    url: "https://vimeo.com/64335287"
+  - title: "ROV Building Tutorial 2C -- Three Switches Controlling Three Motors"
+    minutes: 1.8
+    url: "https://vimeo.com/64335288"
+solder-seal:
+  - title: "Solder and Seal Connectors 2020"
+    minutes: 3.8
+    url: "https://vimeo.com/432665477/5303c66233"
+power-wire:
+  - title: "AF PF Creating Your Power Cord"
+    minutes: 4.2
+    url: "https://vimeo.com/462390014/cbb8b0ef04"
+  - title: "AF PF Testing the Power Cord"
+    minutes: 2.5
+    url: "https://vimeo.com/462391297/5dabc04d89"
+control-box:
+  - title: "AngelFish Mounting the Switches"
+    minutes: 1.9
+    url: "https://vimeo.com/448323673/208350a798"
+  - title: "AngelFish Preparing the Wires 1"
+    minutes: 3.3
+    url: "https://vimeo.com/448324032/f2ea5f4a9d"
+  - title: "AngelFish Testing the Wires 1"
+    minutes: 1.6
+    url: "https://vimeo.com/448325280/a9d8914f08"
+  - title: "AngelFish Attaching Wires to the Switch 1"
+    minutes: 3.2
+    url: "https://vimeo.com/448325610/e02220a5e2"
+  - title: "AngelFish Testing the Wires 2"
+    minutes: 1.7
+    url: "https://vimeo.com/448325976/6284135d87"
+  - title: "AngelFish Creating the Jumper Wires"
+    minutes: 3.6
+    url: "https://vimeo.com/448326463/fe310fdbbe"
+  - title: "AngelFish Testing the Jumper Wires 1"
+    minutes: 1.4
+    url: "https://vimeo.com/448326804/369c29b47e"
+  - title: "AngelFish Attaching the Jumper Wires"
+    minutes: 3.6
+    url: "https://vimeo.com/448327318/618c02d06d"
+  - title: "AngelFish Testing the Jumper Wires 2"
+    minutes: 1.5
+    url: "https://vimeo.com/448327711/2a8c664495"
+  - title: "AngelFish Adding the Strain Relief"
+    minutes: 2.4
+    url: "https://vimeo.com/448328432/f7eab0aeb0"
+  - title: "AngelFish Powering the Control Box"
+    minutes: 4.1
+    url: "https://vimeo.com/448328815/5b6bd2132f"
+  - title: "AngelFish Testing Power in the Control Box"
+    minutes: 2.1
+    url: "https://vimeo.com/448329082/a9569ea8cd"
+tether-connect:
+  - title: "AngelFish Attaching the Tether Wires"
+    minutes: 6.6
+    url: "https://vimeo.com/448330006/8334838a3e"
+  - title: "AngelFish Testing the Control Box 1"
+    minutes: 4.9
+    url: "https://vimeo.com/448331529/e38aaf3573"
+  - title: "AngelFish Closing the Control Box"
+    minutes: 1.4
+    url: "https://vimeo.com/448331770/f0ac7d3221"
+  - title: "AngelFish Testing the Completed Control Box 2"
+    minutes: 2.1
+    url: "https://vimeo.com/448332100/40d88c98ac"
+propellers:
+  - title: "Attaching Propellers to the Motors"
+    minutes: 7.6
+    url: "https://vimeo.com/461891032/d2fa00bc51"
+tether-cross:
+  - title: "Creating the Tether Management Cross"
+    minutes: 4.5
+    url: "https://vimeo.com/461889529/aae1d46a2a"
+motors:
+  - title: "Connecting the Tether to the Motors Using Solder & Seal"
+    minutes: 8.3
+    url: "https://vimeo.com/461893184/42e3287260"
+  - title: "PufferFish: Connecting the Motors to the Tether"
+    minutes: 9.5
+    url: "https://vimeo.com/471740984/c790c3a241"
+  - title: "Closing the Tether Management Cross"
+    minutes: 3.1
+    url: "https://vimeo.com/471747782/83cb618579"
+tracing-voltage:
+  - title: "Testing Voltage in a Simple Circuit"
+    minutes: 6.2
+    url: "https://vimeo.com/434126629/397cb0c747"
+  - title: "Testing a DPDT Switch"
+    minutes: 2.7
+    url: "https://vimeo.com/434128340/0d80151bfc"
+hydraulics:
+  - title: "Pneumatics: Compliance"
+    minutes: 2.2
+    url: "https://vimeo.com/462392062/c1f635a58b"
+  - title: "Pneumatics: Locking Gripper"
+    minutes: 1.5
+    url: "https://vimeo.com/462392858/f86f250417"
+  - title: "Pneumatics: Water Sampler"
+    minutes: 2.4
+    url: "https://vimeo.com/462393439/72f01d56e2"
+  - title: "Pneumatics: Filling the Tube with Water"
+    minutes: 4.3
+    url: "https://vimeo.com/462394540/1af88690e0"
+bag-howto:
+  - title: "How to use MATE's Loaner ROV Kits with Students"
+    minutes: 16.3
+    url: "https://vimeo.com/112331198"
