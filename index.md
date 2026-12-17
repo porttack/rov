@@ -16,6 +16,7 @@ Material for running an ROV program, for the MATE ROV Competition.
 
 - <a href="{{ '/rov2027/ocean-problems-slides/' | relative_url }}" style="float: right; margin: 0 0 0.5em 1em; text-align: center; font-size: 0.85em;"><img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a spacesuit working underwater in a very large training pool. Opens the overview slides, The Problems Behind the Tasks." title="NASA, public domain, via Wikimedia Commons. Opens the overview slides." style="display: block; width: 200px; height: auto; border-radius: 6px;">(overview)</a>**[ROV 2027 Scout](/2027/scoutlessons/)** and **[ROV 2027 Ranger](/2027/rangerlessons/).** Lessons about this year's competition: how the tasks are structured, the real-world problems and applications behind them, and where each one shows up in the manual.
 - **[Scout ROV Curriculum](/scout-curriculum/).** To be determined.
+- **[Blue Robotics guides](/bluerobotics/).** Tubes, penetrators, O-rings, cameras, depth sensors and the other parts students keep using, with Blue Robotics' own guides to each.
 - **[MATE's slide decks](/rovmate/library/).** The AngelFish teaching decks: a link to the original slides, and a transcript of each.
 
 ## Practice
