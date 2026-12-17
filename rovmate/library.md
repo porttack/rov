@@ -9,10 +9,12 @@ permalink: /rovmate/library/
 
 Everything in SeaMATE's AngelFish General Guide, in the guide's order. A slide deck links to a page here with its text, and to the original on Google; a document or PDF links to the original. The times are the guide's own for each part, not for each deck.
 
+**Where these fit.** The [ROV Scout Journey](/rovmate/) uses most of this in eleven sessions, and the [materials list](/rovmate/materials/) says what to buy. SeaMATE sells the [AngelFish kit and teaching materials](https://seamate.org/collections/angelfish-rovs) this guide was written for. The 2027 [Scout and Ranger lessons](/2027/scoutlessons/) are separate: they cover the competition tasks, not the build.
+
 {% for sec in site.data.rovmate_library.sections %}
 {% assign items = site.data.rovmate_library.items | where: "section", sec.id %}
 {% if items.size > 0 %}
-## {{ sec.title }}
+{% if sec.title contains "Standards" %}<details class="rov-fold"><summary><strong>{{ sec.title }}</strong></summary>{% else %}## {{ sec.title }}{% endif %}
 {% if sec.guide_time != "" %}<p class="legend-note">The guide allows {{ sec.guide_time }}.</p>{% endif %}
 <ul class="rov-items">
 {% for it in items %}
@@ -25,5 +27,6 @@ Everything in SeaMATE's AngelFish General Guide, in the guide's order. A slide d
   </li>
 {% endfor %}
 </ul>
+{% if sec.title contains "Standards" %}</details>{% endif %}
 {% endif %}
 {% endfor %}

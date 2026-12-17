@@ -512,3 +512,7 @@ h3.rov-sub-h { font-size: 1.05rem; font-weight: 600; margin: 1.2em 0 0.2em; colo
   .site-menu-trigger:focus ~ .site-menu-icon { outline: 2px solid $grey-color-dark; }
 }
 @media print { .site-menu { display: none; } }
+
+.rov-fold { margin: 1.2em 0; }
+.rov-fold > summary { cursor: pointer; font-size: 1.3em; }
+@media print { .rov-fold > * { display: block; } }
