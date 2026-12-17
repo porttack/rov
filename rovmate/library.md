@@ -6,7 +6,7 @@ permalink: /rovmate/library/
 
 
 
-**Reference:** MATE's [AngelFish ROV Guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide). Everything below is from it, in the guide's order. The slide decks, documents and PDFs are MATE's and SeaMATE's, not ours: every link goes to the original. The times are the guide's own for each part, not for each deck.
+**Reference:** MATE's [AngelFish ROV Guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide). Everything below is from it, in the guide's order. The slide decks, documents and PDFs are MATE's and SeaMATE's, not ours: the first link on each is always the original. Beside each deck is a link to its text, laid out as an outline you can read through before using the slides. The times are the guide's own for each part, not for each deck.
 
 {% for sec in site.data.rovmate_library.sections %}
 {% assign items = site.data.rovmate_library.items | where: "section", sec.id %}
@@ -17,7 +17,8 @@ permalink: /rovmate/library/
 {% for it in items %}
   <li class="rov-item rov-{{ it.kind }}">
     <span class="rov-kind">{% if it.kind == "deck" %}Slides{% elsif it.kind == "doc" %}Document{% else %}PDF{% endif %}</span>
-    {% if it.kind == "deck" and it.source_url and it.source_url != "" %}<a href="{{ it.source_url }}">{{ it.title }}</a>
+    {% if it.kind == "deck" and it.page %}<a href="{{ it.source_url }}">{{ it.title }}</a> <a class="rov-out" href="{{ it.page | relative_url }}">text of the slides</a> <span class="rov-meta">{{ it.slides }} slides</span>
+    {% elsif it.kind == "deck" and it.source_url and it.source_url != "" %}<a href="{{ it.source_url }}">{{ it.title }}</a>
     {% elsif it.kind == "deck" %}{{ it.title }} <span class="rov-meta">the link no longer works</span>
     {% elsif it.source_url and it.source_url != "" %}<a href="{{ it.source_url }}">{{ it.title }}</a>
     {% else %}{{ it.title }}{% endif %}
