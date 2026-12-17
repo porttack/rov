@@ -19,11 +19,17 @@ source: original
 - The standards line is from memory (grade 7 Common Core ELA). The carrier file in this repo's _standards/carriers has no entry for this lesson yet.
 - Not viewed in a browser.
 - Added 2026-12-14: two NASA photos (Canadarm2 with Dextre; Robonaut 2 and an astronaut; both public domain, licences read from Wikimedia Commons that day) and a YouTube video (not watched by me, only checked that it can be embedded). They are illustrations of robots working where people can not easily go; the reading itself is unchanged. I looked for a photo of a bomb disposal robot and did not use it.
+- Added 2026-12-15, at the teacher's request: the NASA Neutral Buoyancy Laboratory photo (public domain) and the story that MATE has held its competition in that pool. The manual gives no year. Years I found on web pages I have not opened: 2005, 2011 and 2016 (2006 was planned); the list may be longer. Ask MATE before telling students a year.
 -->
 
 
 
 The 2027 Scout manual makes a pitch to the students building its ROVs. The small underwater robots they build, it says, are a model for robots that could work outside the space station, so astronauts don't have to take the spacewalk. Before I say anything about it, my students read a short summary of that section and argue about when a robot should go instead of a person. This class doesn't know each other well yet, so we start with a warm-up that costs nobody anything.
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a white spacesuit working at a training mock-up underwater in a very large pool" style="max-width: 100%; max-height: 520px; width: auto; height: auto;">
+  <figcaption>An astronaut training in the Neutral Buoyancy Laboratory at NASA Johnson Space Center, 6.2 million gallons of water. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:NASA_Neutral_Buoyancy_Laboratory_Astronaut_Training.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 <div class="fig-row">
 <figure>

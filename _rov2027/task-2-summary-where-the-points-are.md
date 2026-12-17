@@ -22,6 +22,7 @@ source: original
 - The 2.6 autonomous tiers are summarized from the task list and the navigator data; read the full description before the team relies on them.
 - Added 2026-12-14: three prop drawings (the solar panel and its frame, the cargo payload and the docking bay, the SGANT and its port) and a slide for each in both decks. They follow the 2027 SCOUT Manual's descriptions (pp. 23 to 26). I did not read the Ranger-only Task 2 props (the breaker and LEDs, the dropped tool, the loss-of-communications task), so they are not drawn. Which end of the payload goes into the bay, and the exact shapes, are guesses.
 - Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only rows are tagged R. The manual references and points were added from the manuals' printed pages and have not been checked line by line. Minutes are the old plan's.
+- Added 2026-12-15, at the teacher's request: the NASA Neutral Buoyancy Laboratory photo (public domain) and the story that MATE has held its competition in that pool. The manual gives no year. Years I found on web pages I have not opened: 2005, 2011 and 2016 (2006 was planned); the list may be longer. Ask MATE before telling students a year.
 -->
 
 This is the summary of Task 2, Zero-G Training Camp: From Sea to Space. It names every step the way the manual does, with its points. Scout and Ranger have separate slides and tables.
@@ -51,6 +52,13 @@ Students can:
 2. Say which steps have autonomous or timing tiers.
 3. Say how a team loses the points for a step, and how to earn them back.
 4. Choose which steps to do first and give a reason.
+
+Task 2 puts space jobs in a pool for a reason: water is how astronauts train. NASA's Neutral Buoyancy Laboratory holds 6.2 million gallons, and a person floating at neutral buoyancy feels something like weightlessness. MATE says it has staged earlier space-themed tasks in that same pool ([Scout p. 7](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=8); [Ranger p. 9](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=10)).
+
+<figure>
+  <img src="{{ '/assets/img/rov2027/nbl-astronaut-training-nasa.jpg' | relative_url }}" alt="An astronaut in a white spacesuit working at a training mock-up underwater in a very large pool" style="max-width: 100%; max-height: 520px; width: auto; height: auto;">
+  <figcaption>An astronaut training in the Neutral Buoyancy Laboratory at NASA Johnson Space Center, 6.2 million gallons of water. NASA, public domain, <a href="https://commons.wikimedia.org/wiki/File:NASA_Neutral_Buoyancy_Laboratory_Astronaut_Training.jpg">via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 ## Plan
 
