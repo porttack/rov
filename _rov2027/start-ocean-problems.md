@@ -55,7 +55,7 @@ Slides and rows marked <span class="rbadge">R</span> are Ranger only; a Scout cl
 | The midwater is huge and hard to count | organisms in video transects | an idea only | a program that finds species (25) |
 | The seafloor needs power and data | pressure and tilt of the seafloor, for volcano forecasts | install a node and a sensor (20) | node, sensor, generator, leveling (45) |
 | Hurricanes need better forecasts | position and path from satellite images | find the eye (10) | eye, data sheet, track, AI graphic (20) |
-| Space jobs are dangerous | what a robot can do outside a station | panel, docking, SGANT (40) | adds the dropped tool and lost communications (155 in all of Task 2) |
+| Space jobs are dangerous | what a robot can do outside a station | solar panel 20, cargo docking 10, antenna 10 (40) | adds the dropped tool and lost communications (155 in all of Task 2) |
 | The global ocean needs watching | temperature, light and chemistry down a column of water | float, temperature, graph (50) | float, hold a depth, temperature and light (70) |
 
 <details class="ranger-box" markdown="1" open>

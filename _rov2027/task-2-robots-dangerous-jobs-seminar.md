@@ -70,7 +70,7 @@ Specific to this seminar:
 
 - **Slides:** [sixteen slides]({{ '/rov2027/seminar-slides/' | relative_url }}) to project: the warm-up, the three corners, the questions one at a time, and the exit ticket. Add `?outline=1` for the notes.
 - **Handout:** [print the two-sided handout with this seminar's questions and three choices filled in](https://porttack.com/socratic-seminar-handout/?topic=Robots%20and%20Dangerous%20Jobs&a=A%20robot%2C%20always&b=A%20robot%20first%2C%20then%20a%20person&c=A%20trained%20person&entry=Name%20one%20job%20you%20would%20happily%20hand%20to%20a%20robot%20and%20one%20you%20would%20not.%20What%20makes%20the%20difference%3F&exit=Write%20one%20rule%20for%20when%20a%20person%20should%20go%20instead%20of%20a%20robot.&lite=1). The front is the entry ticket; the back is the observer organizer and the exit ticket.
-- **Reading and questions:** below. Students can also read the original, 2027 SCOUT Manual, pp. 13 to 15.
+- **Reading and questions:** below. Students can also read the original, [2027 SCOUT Manual, pp. 13 to 15](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=14).
 
 <style>
 .seminar-reading{border:1px solid rgba(128,128,128,.35);border-radius:8px;margin:1.5rem 0;overflow:hidden;font-style:normal;}
@@ -141,7 +141,7 @@ function seminarPlainCopy(text,done){
 }
 </script>
 
-(Source: 2027 SCOUT Manual, MATE ROV Competition, "Mission Task #2: Zero-G Training Camp: From Sea to Space," pp. 13 to 15. Paraphrased. The one quotation is under 25 words.)
+(Source: [2027 SCOUT Manual, MATE ROV Competition, "Mission Task #2: Zero-G Training Camp: From Sea to Space," pp. 13 to 15](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=14). Paraphrased. The one quotation is under 25 words.)
 
 ## Setup for this seminar
 

@@ -56,11 +56,11 @@ The trick is that kids already know most of it. It is the coordinate plane from 
 
 ## The task in the manual
 
-**Both classes.** At the start of the run the team gets a map with longitude and latitude lines and a hurricane with a clear eye. They report **both** values to the station judge in degrees, minutes and seconds, and each must be within 5 arcminutes of the true position. They get one try. The manual's own example is 18°28'N, 153°11'W. (2027 SCOUT Manual, Task 2.2, p. 24; 2027 RANGER Manual, Task 2.3, p. 37.)
+**Both classes.** At the start of the run the team gets a map with longitude and latitude lines and a hurricane with a clear eye. They report **both** values to the station judge in degrees, minutes and seconds, and each must be within 5 arcminutes of the true position. They get one try. The manual's own example is 18°28'N, 153°11'W. ([2027 SCOUT Manual, Task 2.2, p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25); [2027 RANGER Manual, Task 2.3, p. 37](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=38).)
 
 **Scout** scores the eye reading at 10 of Task 2's 50 points, and stops there.
 
-**Ranger** scores it at 5 points and adds two more steps (pp. 38 to 41), up to 15 more points:
+**Ranger** scores it at 5 points and adds two more steps ([2027 RANGER Manual, Task 2.3, pp. 38 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39)), up to 15 more points:
 
 1. The team then gets a data sheet of 8 latitude and longitude points, in degrees and minutes, with wind speed, pressure and sea surface temperature. They plot all 8 in mapping software and show the judge (5 points).
 2. They make a track image with each point's wind speed and a Saffir-Simpson key (5 points).
@@ -152,13 +152,13 @@ Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scou
 
 This is a second day, for Ranger classes. Scouts stop at the eye reading, and a Scout class that finishes early can try it too.
 
-**The data sheet.** Once the team has reported the eye, right or wrong, the judge hands over eight points, one every two hours. Each row has the time, latitude and longitude in degrees and minutes, wind speed in km/h, pressure in millibars and sea surface temperature in degrees C. It comes on a USB-A thumb drive as a .csv and an .xls, and on paper (2027 RANGER Manual, p. 38). The manual prints a sample sheet that starts at 30°13'N, 76°35'W.
+**The data sheet.** Once the team has reported the eye, right or wrong, the judge hands over eight points, one every two hours. Each row has the time, latitude and longitude in degrees and minutes, wind speed in km/h, pressure in millibars and sea surface temperature in degrees C. It comes on a USB-A thumb drive as a .csv and an .xls, and on paper ([2027 RANGER Manual, p. 38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39)). The manual prints a sample sheet that starts at 30°13'N, 76°35'W.
 
 **The tool.** The [Hurricane Map Tool]({{ '/rov2027/maptool/' | relative_url }}) is one page where students do all of it: type or paste the eight rows, see the points plotted with each one's wind speed and the Saffir-Simpson key, and get the AI prompt written from their data. It also saves a .kml that opens in Google Earth. Nothing is stored, so students download what they want to keep. Its checklist follows the three scored items, so a student can see what a judge will look for.
 
 {% include maptool-embed.html view="plot" query="&example=1" title="The data sheet from the manual, plotted in the Hurricane Map Tool" height="560" width="1100" %}
 
-**A caution about the tool.** The manual names Google Earth, ArcGIS Earth, NASA WorldWind and Marble, and says another program is allowed (p. 38). I have not asked MATE whether a page like ours counts. Until someone does, a team that wants to be safe should open the .kml in Google Earth and show the judge that.
+**A caution about the tool.** The manual names Google Earth, ArcGIS Earth, NASA WorldWind and Marble, and says another program is allowed ([Ranger p. 38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=39)). I have not asked MATE whether a page like ours counts. Until someone does, a team that wants to be safe should open the .kml in Google Earth and show the judge that.
 
 **The period (about 50 minutes).**
 
@@ -174,4 +174,4 @@ This is a second day, for Ranger classes. Scouts stop at the eye reading, and a 
 
 **Slides.** Slides 18 to 23 of [the slides]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) are the Ranger day, marked with a small R. Slides 21 to 23 hold the live tool.
 
-Sources: 2027 SCOUT Manual, MATE ROV Competition, Task 2.2, p. 24. 2027 RANGER Manual, Task 2.3, pp. 37 to 41. Paraphrased. Slide photo: Hurricane Lane from the International Space Station, August 21, 2018, NASA, public domain, via Wikimedia Commons.
+Sources: [2027 SCOUT Manual, MATE ROV Competition, Task 2.2, p. 24](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=25). [2027 RANGER Manual, Task 2.3, pp. 37 to 41](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=38). Paraphrased. Slide photo: Hurricane Lane from the International Space Station, August 21, 2018, NASA, public domain, via Wikimedia Commons.
