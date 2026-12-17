@@ -42,6 +42,7 @@ Material for running an ROV program, for the MATE ROV Competition.
 ## Software
 
 - [ROS 2](/ros2/): the project's own installation, tutorials and concepts pages, and micro-ROS for the Pico.
+- [MediaMTX](/mediamtx/): the live video server, with its install, camera and WebRTC pages.
 
 ## Elsewhere
 
