@@ -11,16 +11,6 @@
   url: /scout-curriculum/
 - title: MATE's slide decks
   url: /rovmate/library/
-- title: Blue Robotics guides
-  url: /bluerobotics/
-- title: Blue Trail Engineering
-  url: /bluetrail/
-- title: Adafruit
-  url: /adafruit/
-- title: DFRobot
-  url: /dfrobot/
-- title: SparkFun
-  url: /sparkfun/
 - title: ROS 2
   url: /ros2/
 - title: ROV Scout Journey
