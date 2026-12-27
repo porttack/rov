@@ -8,9 +8,9 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}?slides=1-7) | 1 to 7 |
+| Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}?slides=1-7) | Eelgrass and cloudy water. Left out: the water sample, collecting and planting, and points. [Full deck]({{ '/rov2027/seagrass-slides/' | relative_url }}) |
 
 ### Rules and pages
 

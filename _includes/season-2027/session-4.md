@@ -8,11 +8,11 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (the water column) | [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}?slides=1-9) | 1 to 9 |
-| After the requirements list | [Task 3 summary, Scout]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}?slides=1-5) | 1 to 5, to check their lists |
-| Fast groups | [Float Lab]({{ '/rov2027/float-lab-slides/' | relative_url }}?slides=1-3) | 1 to 3, the Cartesian diver |
+| Ocean opener (the water column) | [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}?slides=1-9) | How a float profiles, and graphing temperature. Left out: light and depth, holding a depth, and points. [Full deck]({{ '/rov2027/water-column-slides/' | relative_url }}) |
+| After the requirements list | [Task 3 summary, Scout]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}?slides=1-5) | The float requirements. Left out: float planning and the closing sentence. [Full deck]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}) |
+| Fast groups | [Float Lab]({{ '/rov2027/float-lab-slides/' | relative_url }}?slides=1-3) | The Cartesian diver. Left out: the thermocline, sensors and points. [Full deck]({{ '/rov2027/float-lab-slides/' | relative_url }}) |
 
 ### Float pages
 

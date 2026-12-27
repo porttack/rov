@@ -8,9 +8,9 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (green crab) | [Green Crab]({{ '/rov2027/crab-slides/' | relative_url }}?slides=1-8) | 1 to 8 |
+| Ocean opener (green crab) | [Green Crab]({{ '/rov2027/crab-slides/' | relative_url }}?slides=1-8) | The green crab story. Left out: the trap swap, the trapping model and points. [Full deck]({{ '/rov2027/crab-slides/' | relative_url }}) |
 
 ### Pages
 
@@ -25,10 +25,6 @@ Inspection: pp. 34 to 35 and 37 to 42. The diagram rule is on p. 35. The spec sh
 - A disconnected system stops within 5 seconds (p. 40).
 - Strain relief where wires and tether enter; zip ties, tape and glue do not count (pp. 41 to 42).
 - Spec sheet, one page, 20 points (pp. 49 to 50).
-
-### Rules
-
-Scouts may not use lasers, so skip the laser slides.
 
 ### Season references
 

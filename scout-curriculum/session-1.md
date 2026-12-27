@@ -14,10 +14,8 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -45,10 +43,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -58,8 +54,6 @@ What is inside changes each year.
 {% include season-2027/session-1.md %}
 
 </details>
-
----
 
 ## Print
 
@@ -74,14 +68,14 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
 | Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
 | Setup | [Workspace and workmanship]({{ '/scout-curriculum/workspace-slides/' | relative_url }}) | All |
 | Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
-| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-11) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | 1 to 11 |
-| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=12,13), the two worked examples | 12 and 13 |
-| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=14-18) | 14 to 18 |
+| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-11) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | Sink, float, density and measuring volume. Left out: the examples, trim and pressure, which come later today. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=12,13), the two worked examples | Only the two worked examples. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=14-18) | Only the end: trimming, trapped air, and pressure and depth. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
 
 ## Have ready
 
@@ -106,14 +100,14 @@ Times are a guide. Keep the order.
 | About | Block | What happens |
 |---|---|---|
 | 25 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
-| 20 min | Ocean opener | This season's topic (see This season, above) |
+| 25 min | Ocean opener | This season's topic (see This season, above) |
 | 15 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 30 min | Measure | Part 2 and the table. Groups take different parts and share results. |
 | 15 min | Break | |
 | 15 min | Table talk | First time: show the slides, go first yourself, then take volunteers. [Page and topics]({{ '/scout-curriculum/table-talk/' | relative_url }}) |
 | 35 min | A task from the manual | This season's first task (see This season, above). Each group reads one part and teaches it. |
 | 20 min | Predict again | Count the parts on a robot and fill out the table. |
-| 40 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
+| 35 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
 | 25 min | Retro and clean up | Each team fills in its retro, then runs the card. Checker first, then the parent. |
 
 ## Facilitator notes
@@ -154,7 +148,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 
 | AngelFish item | What it is | When |
 |---|---|---|
-| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Check the laser slides against This season, above |
+| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk |
 | [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
 | [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Instead of our buoyancy slides, with [its organizer]({{ '/scout-curriculum/buoyancy-organizer-seamate/' | relative_url }}) |
 

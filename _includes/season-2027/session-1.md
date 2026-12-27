@@ -10,18 +10,18 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}?slides=1-8,14,15) | 1 to 8, 14, 15 |
-| Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=1-9) | 1 to 9 |
+| Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}?slides=1-8,14,15) | How floats work, and why: the worldwide float program. Left out: comparing real data, points and the pool activity. [Full deck]({{ '/rov2027/floats-slides/' | relative_url }}) |
+| Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=1-9) | The story and the points. Left out: run planning and the closing sentence. [Full deck]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) |
 
 ### Ocean opener
 
-**Float opener.** The slide link shows just the twenty minute set. Use the PAUSE bars with page 1 of the float organizer: parts 1 to 3 match slides 1 to 8. Collect it and hand it back in session 4 for page 2. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
+**Float opener.** The slides include the worldwide float program, which is why any of this matters, so allow about 25 minutes. Use the PAUSE bars with page 1 of the float organizer: parts 1 to 3 go with the first half, on how one float works. Collect it and hand it back in session 4 for page 2. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
 
 ### The task
 
-**Task 1.** Slides 1 to 4 are the ocean story. At slides 6 and 7 they fill in the points. The link leaves out the team talk and exit ticket; the organizer and the retro cover them. Then give each group one part of page 2 to read in the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), printed pages 20 to 22, and explain standing up:
+**Task 1.** The slides tell the ocean story, then show the points, and students fill them in on the organizer. Then give each group one part to read in the 2027 SCOUT Manual, [starting at page 20](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21) (pages 20 to 22). Each group writes on the back of its [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}) and explains its part standing up:
 
 | Part | Steps |
 |---|---|
@@ -29,15 +29,24 @@
 | Green crabs | Deploy the new trap, return the old one |
 | Seafloor observatory | Node, sensor, connection |
 
+The deck ends with a [team talk slide]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=10) (plan your run) and an [exit ticket slide]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=11) (one sentence). Neither has a worksheet. The back of the organizer asks much the same, so use them only if there is time. They are not the team retro, which each team fills in at clean-up.
+
 With fewer than three groups, you or another adult read the parts left over with whoever finishes first. Keep the unanswered questions for session 4. Scoring across all tasks and safety inspection move to session 2.
 
 ### Season answer key
 
-**Organizer.** Seagrass: collect 10 (5 each), plant 10 (5 per square). Crab trap: deploy 5, return 5. Observatory: node 10, sensor 5, connect 5. Task 1 total 50. (2027 SCOUT Manual, pp. 20 to 22.)
+**Task 1 organizer** (2027 SCOUT Manual, pp. 20 to 22)
 
-### Rules
-
-Scouts may not use lasers, so skip the laser slides in the safety deck.
+| Part | Step | Points |
+|---|---|---|
+| Seagrass | Collect two seagrasses (5 each) | 10 |
+| Seagrass | Plant the seedlings (5 per square) | 10 |
+| Green crabs | Deploy the new trap | 5 |
+| Green crabs | Return the old trap | 5 |
+| Seafloor observatory | Install the node | 10 |
+| Seafloor observatory | Install the sensor | 5 |
+| Seafloor observatory | Connect the sensor | 5 |
+| **Total** | | **50** |
 
 ### Season references
 

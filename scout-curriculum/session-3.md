@@ -14,10 +14,8 @@ To do: standards, date. -->
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -38,10 +36,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -53,8 +49,6 @@ What is inside changes each year.
 
 </details>
 
----
-
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-3-sheet/' | relative_url }}), front and back, one per student
@@ -64,7 +58,7 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
 | Seal and strain relief | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | As a reminder, if needed |
 

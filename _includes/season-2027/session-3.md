@@ -8,10 +8,10 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}?slides=1-7) | 1 to 7 |
-| Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}?slides=1-8) | 1 to 8, after the groups have read |
+| Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}?slides=1-7) | The opening story. Left out: the breaker and plug, carrying the panel, points and team planning. [Full deck]({{ '/rov2027/solar-panel-slides/' | relative_url }}) |
+| Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}?slides=1-8) | The story and the points. Left out: run planning and the closing sentence. [Full deck]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) |
 
 ### The task
 

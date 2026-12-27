@@ -14,10 +14,8 @@ To do: standards, date. -->
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -41,10 +39,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -54,8 +50,6 @@ What is inside changes each year.
 {% include season-2027/session-6.md %}
 
 </details>
-
----
 
 ## Print
 
@@ -69,9 +63,9 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Short lesson | [Troubleshooting slides]({{ '/scout-curriculum/angelfish-troubleshooting-pictures/' | relative_url }}?slides=1,4-8,10-18,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000)) | All |
+| Short lesson | [Troubleshooting slides]({{ '/scout-curriculum/angelfish-troubleshooting-pictures/' | relative_url }}?slides=1,4-8,10-18,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000)) | The four steps and three faults (fault slides reworded). Left out: when to troubleshoot, a repeated diagram and the closing recap. |
 
 ## Order early
 
@@ -133,7 +127,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 | [Basic Electrical Troubleshooting - AngelFish](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) | Slides, 19 | Teacher preparation, or four slides in the short lesson |
 | [Tracing Voltage through the AngelFish ROV](https://docs.google.com/presentation/d/e/2PACX-1vSh6ZvZqiBwSFxakRX8xcAEMhnHJlqfrmDLYztcvP94ZT4adHUYwgkqycv0LsUaVdbqfLYQSk_DmmxJ/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/tracing-voltage/' | relative_url }})) | Slides, 34 | A fault nobody can find |
 | [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Trim, if anyone needs the idea again |
-| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Poolside reminders. Skip the laser slides. |
+| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Poolside reminders. |
 
 The kit material has no piloting practice. The drive drills on the sheet are ours.
 

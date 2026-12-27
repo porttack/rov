@@ -8,9 +8,9 @@
 
 ### Season slides
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (hurricane eyes) | [Find the Eye]({{ '/rov2027/find-the-eye-slides/' | relative_url }}?slides=1-18) | 1 to 18 |
+| Ocean opener (hurricane eyes) | [Find the Eye]({{ '/rov2027/find-the-eye-slides/' | relative_url }}?slides=1-18) | Finding the eye on a map. Left out: map projections, the manual data sheet and the AI prompt (Scouts skip these). [Full deck]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) |
 
 ### Pages
 

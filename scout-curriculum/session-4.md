@@ -14,10 +14,8 @@ To do: standards, date. -->
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -36,10 +34,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -50,8 +46,6 @@ What is inside changes each year.
 {% include season-2027/session-4.md %}
 
 </details>
-
----
 
 ## Print
 
@@ -64,7 +58,7 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
 
 ## Order early

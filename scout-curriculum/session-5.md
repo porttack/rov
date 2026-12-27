@@ -14,10 +14,8 @@ To do: standards, date. -->
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -38,10 +36,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -51,8 +47,6 @@ What is inside changes each year.
 {% include season-2027/session-5.md %}
 
 </details>
-
----
 
 ## Print
 
@@ -65,9 +59,9 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Short lesson | [System diagrams slides]({{ '/scout-curriculum/angelfish-sid-pictures/' | relative_url }}?slides=1,3-10,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vSdOTp_vwrL4_MWoJAcH-Ie3tAfcRIGo64UoMPmeB01K1r1oFjVR20UaeuqBqRxvtBp9BcmQkprV6j6/pub?start=false&loop=false&delayms=3000)) | All. To show what a diagram is, not to copy. |
+| Short lesson | [System diagrams slides]({{ '/scout-curriculum/angelfish-sid-pictures/' | relative_url }}?slides=1,3-10,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vSdOTp_vwrL4_MWoJAcH-Ie3tAfcRIGo64UoMPmeB01K1r1oFjVR20UaeuqBqRxvtBp9BcmQkprV6j6/pub?start=false&loop=false&delayms=3000)) | Nearly all. Left out: the last slide, a very complex diagram. To show what a diagram is, not to copy. |
 
 ## Order early
 
@@ -135,7 +129,7 @@ The kit videos and slides show the AngelFish robot. Yours is your own design, so
 
 ### For students
 
-- [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) (SeaMATE slides). Check the laser slides against This season, above.
+- [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) (SeaMATE slides).
 
 ### For teachers
 

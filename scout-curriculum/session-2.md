@@ -14,10 +14,8 @@ To do: standards, date. -->
 
 This session teaches two things: skills and this season's competition.
 
----
-
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong> (click to fold)</summary>
+<summary><strong>1. Skills</strong></summary>
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
@@ -33,10 +31,8 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 
 </details>
 
----
-
 <details open markdown="1" id="this-season-2027">
-<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+<summary><strong>2. This season: 2027</strong></summary>
 
 What is inside changes each year.
 
@@ -48,8 +44,6 @@ What is inside changes each year.
 
 </details>
 
----
-
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-2-sheet/' | relative_url }}), front and back, one per student
@@ -59,9 +53,9 @@ What is inside changes each year.
 
 Do not print these.
 
-| When | Deck | Slides |
+| When | Deck | What you will see |
 |---|---|---|
-| Short lesson | [Multimeter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)) | All |
+| Short lesson | [Multimeter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)) | Volts and ohms. Left out: lead storage, standing the meter, amps and the repeated warning. |
 | Reversing switch | [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) | After students have drawn their own |
 | Power wire | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})), [Power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/power-wire/' | relative_url }})) | As needed |
 
@@ -87,7 +81,7 @@ Do not print these.
 |---|---|---|
 | 20 min | Setup | Duty card. New student gets the safety talk and a partner. |
 | 20 min | Ocean opener | This season's topic (see This season, above) |
-| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)) |
+| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | Volts and ohms. Left out: lead storage, standing the meter, amps and the repeated warning. |
 | 35 min | Meter stations | Sheet Part 1 |
 | 30 min | Reversing switch | Sheet Part 2. [Switches](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) |
 | 15 min | Break and food | |
