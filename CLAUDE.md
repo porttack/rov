@@ -186,6 +186,10 @@ a new kind of page arrives. The FERPA and children's wording is a legal claim co
 - **Never mix sources on one page.** A page is entirely original or entirely
   adapted from one source. Each page declares `source:` in front matter and the
   layout renders its attribution footer; do not hand-write attribution.
+  **One exception (the author, 2026-12-27):** `scout-curriculum/buoyancy-slides.html` mixes our slides with
+  MATE's ROV Buoyancy slides (captured pictures) and puts our text on MATE's slide background. Both are
+  CC BY-NC-SA 4.0. It keeps MATE's licence slide, which says what was changed; keep that slide, and give its
+  number in any `?slides=` link to the end of the deck. No MATE logo on our slides.
 - **MATE's AngelFish slide decks are CC BY-NC-SA 4.0.** Checked 2026-12-13 in
   the saved decks themselves: each carries "Educational Resources by MATE are
   licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0

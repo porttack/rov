@@ -368,6 +368,15 @@ permalink: /scout-curriculum/buoyancy-slides/
   .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
   .outline-tag { font-size: 13px; font-weight: 700; margin-left: 12px; padding: 2px 8px; border: 1.5px solid #1b1f23; border-radius: 4px; vertical-align: middle; }
   sup.ssup { font-size: 0.6em; font-weight: 700; color: #fff; background: #2a7ae2; border-radius: 4px; padding: 0.05em 0.4em; margin-left: 0.5em; vertical-align: 0.5em; }
+  /* MATE's slide background (blue and colored stripe), used under our own text
+     so the combined deck looks like one deck. MATE ROV Buoyancy, CC BY-NC-SA 4.0. */
+  .stage.stage { --accent: #0b2265; --muted: #24344d; --border: #5b9bc0;
+    background: #97d7f3 url(/assets/img/angelfish/troubleshooting/stripe.jpg) left center / 120px 100% no-repeat;
+    padding-left: 168px; }
+  .stage .slide-title { color: #0b2265; }
+  .stage.stage.full-slide { position: relative; padding: 0; background-image: none; }
+  .full-slide img { width: 100%; height: 100%; object-fit: contain; object-position: left center; display: block; clip-path: inset(0 4px 0 0); }
+  .full-caption { position: absolute; right: 14px; top: 250px; width: 250px; margin: 0; font-size: 18px; line-height: 1.4; }
 </style>
 </head>
 <body>
@@ -415,6 +424,12 @@ const SLIDES = [
     "notes": "Positively buoyant floats, negatively buoyant sinks, neutrally buoyant stays put. A robot that hangs can be driven up and down by its motors. Many pilots like it very slightly positive, so it comes up if the power fails."
   },
   {
+    "kind": "full",
+    "title": "The goal for buoyancy",
+    "image": "/assets/img/angelfish/buoyancy/03.jpg",
+    "notes": "MATE ROV Buoyancy, slide 3, CC BY-NC-SA 4.0. Ask: what does your ROV do in the water now, and how do you know?"
+  },
+  {
     "kind": "bullets",
     "kicker": "Play",
     "title": "Change one thing at a time",
@@ -450,6 +465,12 @@ const SLIDES = [
       "1 mL of fresh water weighs 1 g"
     ],
     "notes": "This is Archimedes' principle. Strictly, grams measure mass, and the push is a force in newtons. For comparing, grams on both sides works."
+  },
+  {
+    "kind": "full",
+    "title": "Buoyancy, ballast and density",
+    "image": "/assets/img/angelfish/buoyancy/05.jpg",
+    "notes": "MATE ROV Buoyancy, slide 5, CC BY-NC-SA 4.0. The duck shows the two forces. Ask which arrow wins when it floats."
   },
   {
     "kind": "image",
@@ -490,6 +511,12 @@ const SLIDES = [
     "notes": "Weight in grams against volume in mL, in fresh water. Students can use this on every row of their table."
   },
   {
+    "kind": "full",
+    "title": "Ballast and flotation",
+    "image": "/assets/img/angelfish/buoyancy/07.jpg",
+    "notes": "MATE ROV Buoyancy, slide 7, CC BY-NC-SA 4.0. Have them name something on their own robot that is ballast, and something that is flotation."
+  },
+  {
     "kind": "bullets",
     "kicker": "Try it",
     "title": "A part: 90 g, takes up 60 mL",
@@ -508,9 +535,15 @@ const SLIDES = [
     "image": "/assets/img/scout/measure-volume.svg",
     "alt": "A part lowered on a thread into a cup of water on a scale, and the reading goes from 0 to 50 grams",
     "bullets": [
-      "Grams on the scale = volume in cm\u00b3"
+      "Grams on the scale = volume in cm³"
     ],
-    "notes": "This is Part 2 of your sheet. Do it live once after the animation. If the part touches the cup, the scale reads the part's weight too and the number is wrong. Example: this made-up part reads 50 g, so its volume is 50 cm\u00b3. If it weighs 150 g, weight divided by volume is 3."
+    "notes": "This is Part 2 of your sheet. Do it live once after the animation. If the part touches the cup, the scale reads the part's weight too and the number is wrong. Example: this made-up part reads 50 g, so its volume is 50 cm³. If it weighs 150 g, weight divided by volume is 3."
+  },
+  {
+    "kind": "full",
+    "title": "Volume of common shapes",
+    "image": "/assets/img/angelfish/buoyancy/11.jpg",
+    "notes": "MATE ROV Buoyancy, slide 11, CC BY-NC-SA 4.0. Cylinder is the one they will use most: pipe and noodle."
   },
   {
     "kind": "image",
@@ -520,7 +553,7 @@ const SLIDES = [
     "image": "/assets/img/scout/example-sinks.svg",
     "alt": "A table adding the weight and volume of four 10 cm pipes and four elbows, with a net of minus 56.8, so it sinks",
     "bullets": [
-      "How many \u00d7 one",
+      "How many × one",
       "Then add each column"
     ],
     "notes": "This is a practice frame, not your robot. Work the first row aloud, then let them call out the second. It matches the buoyancy table on the sheet. Weight and volume of one come from the sheet."
@@ -550,6 +583,18 @@ const SLIDES = [
     "notes": "Weight added on purpose is ballast. Foam is flotation. Flotation high and weight low keeps the robot upright. Change one thing, then test again."
   },
   {
+    "kind": "full",
+    "title": "Rigid flotation: capped pipe",
+    "image": "/assets/img/angelfish/buoyancy/16.jpg",
+    "notes": "MATE ROV Buoyancy, slide 16, CC BY-NC-SA 4.0. One way among several. Ask what else could work."
+  },
+  {
+    "kind": "full",
+    "title": "Rigid flotation: carved foam",
+    "image": "/assets/img/angelfish/buoyancy/18.jpg",
+    "notes": "MATE ROV Buoyancy, slide 18, CC BY-NC-SA 4.0. Another way. Ask what is good and bad about each."
+  },
+  {
     "kind": "bullets",
     "kicker": "Traps",
     "title": "Air inside or water inside?",
@@ -574,6 +619,12 @@ const SLIDES = [
     "notes": "1 atmosphere is the push of the air above us. Every 10 m of water adds about one more. Air in a balloon or soft bag shrinks as pressure grows, which is Boyle's law: twice the pressure, half the size. Foam is partly solid, so it shrinks less than a balloon. The pool is shallow, so the change is smaller than in the ocean."
   },
   {
+    "kind": "full",
+    "title": "Water pressure increases with depth",
+    "image": "/assets/img/angelfish/buoyancy/15.jpg",
+    "notes": "MATE ROV Buoyancy, slide 15, CC BY-NC-SA 4.0. Point at the air volume column. How deep is our water?"
+  },
+  {
     "kind": "image",
     "wide": true,
     "kicker": "Going deeper",
@@ -594,6 +645,13 @@ const SLIDES = [
       "The tank is not the ocean"
     ],
     "notes": "A mL of seawater weighs about 1.025 g. A 3 kg robot with 3 liters of volume gains about 75 g of lift in the ocean."
+  },
+  {
+    "kind": "full",
+    "title": "Licence",
+    "image": "/assets/img/angelfish/buoyancy/02.jpg",
+    "notes": "MATE ROV Buoyancy, slide 2, CC BY-NC-SA 4.0. Keep this slide. MATE asks for it.",
+    "caption": "Slides with the colored stripe are MATE's or use MATE's background. This deck combines MATE's ROV Buoyancy slides (some left out, order changed) with our own, under the same licence."
   }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
@@ -670,7 +728,7 @@ function renderBullets(bullets, ranger) {
   return (
     <ul>
       {bullets.map((b, i) => (
-        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href}>{b.text}</a> : b.text)}</li>
+        <li key={i}>{typeof b === "string" ? b : (b.href ? <a href={b.href} target="_blank" rel="noopener">{b.text}</a> : b.text)}</li>
       ))}
     </ul>
   );
@@ -723,6 +781,14 @@ function Stage({ slide, aspect, index }) {
             </div>
           </div>
         ) : text}
+      </div>
+    );
+  }
+  if (slide.kind === "full") {
+    return (
+      <div className={"stage full-slide " + arClass}>
+        <img src={slide.image} alt={slide.title} />
+        {slide.caption && <p className="full-caption">{slide.caption}</p>}
       </div>
     );
   }

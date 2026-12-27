@@ -73,9 +73,10 @@ Do not print these.
 | Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
 | Setup | [Workspace and workmanship]({{ '/scout-curriculum/workspace-slides/' | relative_url }}) | All |
 | Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
-| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-11) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | Sink, float, density and measuring volume. Left out: the examples, trim and pressure, which come later today. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
-| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=12,13), the two worked examples | Only the two worked examples. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
-| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=14-18) | Only the end: trimming, trapped air, and pressure and depth. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-15) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | Sink, float, density and measuring volume, with MATE's pictures mixed in. Left out: the examples, trim and pressure, which come later today. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| During Measure, or any time | [Buoyancy simulator](https://phet.colorado.edu/sims/html/buoyancy-basics/latest/buoyancy-basics_all.html){:target="_blank" rel="noopener"} (PhET) | Blocks you drag into water. Opens in a new window. |
+| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=16,17), the two worked examples | Only the two worked examples. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=18-26) | Only the end: trimming, flotation examples, trapped air, and pressure and depth. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
 
 ## Have ready
 
