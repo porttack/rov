@@ -368,6 +368,31 @@ permalink: /scout-curriculum/competency-slides/
   .credit { margin: 8px 0 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
   .outline-tag { font-size: 13px; font-weight: 700; margin-left: 12px; padding: 2px 8px; border: 1.5px solid #1b1f23; border-radius: 4px; vertical-align: middle; }
   sup.ssup { font-size: 0.6em; font-weight: 700; color: #fff; background: #2a7ae2; border-radius: 4px; padding: 0.05em 0.4em; margin-left: 0.5em; vertical-align: 0.5em; }
+  .lead { font-size: 28px; line-height: 1.4; margin: 0 0 24px; }
+  .icon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 28px; font-size: 25px; line-height: 1.2; }
+  .icon-grid div { display: flex; align-items: center; gap: 16px; }
+  .icon-grid img { width: 78px; height: 78px; flex: 0 0 auto; }
+  .skill-list { columns: 2; column-gap: 48px; margin: 0; padding-left: 1.5em; font-size: 24px; line-height: 1.25; }
+  .skill-list li { break-inside: avoid; margin-bottom: 22px; }
+  .skill-list span { display: inline-block; vertical-align: middle; margin-right: 10px; }
+  .skill-list img { width: 40px; height: 40px; margin-right: 6px; vertical-align: middle; }
+  .skill-cols { display: flex; gap: 40px; align-items: flex-start; }
+  .skill-items { flex: 1 1 auto; list-style: none; margin: 0; padding: 0; font-size: 29px; line-height: 1.3; }
+  .skill-items li { display: flex; gap: 14px; margin-bottom: 14px; }
+  .skill-side { flex: 0 0 330px; font-size: 21px; line-height: 1.2; }
+  .skill-side h2 { font-size: 18px; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .skill-side p { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+  .skill-side img { width: 54px; height: 54px; flex: 0 0 auto; }
+  .skill-key { font-size: 20px; color: var(--muted); margin: 14px 0 0; }
+  .stage.cover-stage { position: relative; padding: 0; overflow: hidden; color: #fff; }
+  .cover-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .cover-stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, rgba(0,0,0,0.85), rgba(0,0,0,0) 55%); }
+  .cover-text { position: absolute; left: 56px; bottom: 52px; z-index: 1; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
+  .cover-text .kicker { color: #ffd27a; margin-bottom: 8px; }
+  .cover-text .slide-title { font-size: 62px; margin: 0 0 8px; }
+  .cover-text .slide-subtitle { font-size: 30px; margin: 0; }
+  .cover-stage .photo-credit { position: absolute; right: 16px; bottom: 10px; z-index: 1; margin: 0; font-size: 13px; text-shadow: 0 1px 4px #000; }
+  .cover-stage .photo-credit a { color: #fff; }
 </style>
 </head>
 <body>
@@ -382,184 +407,725 @@ permalink: /scout-curriculum/competency-slides/
 const DECK_TITLE = "Scout ROV: What You Will Learn";
 const LESSON_HREF = "/scout-curriculum/draft/";
 const SLIDES = [
- {
-  "kind": "title",
-  "kicker": "MATE ROV Scout",
-  "title": "What you will learn",
-  "subtitle": "For students and families",
-  "notes": "About 10 minutes. These are the season's goals. Nobody arrives knowing all of them."
- },
- {
-  "kind": "bullets",
-  "kicker": "The season",
-  "title": "Eleven things to get good at",
-  "bullets": [
-   "Workspace. Engineering. Electricity",
-   "Motion. Vehicle design. Troubleshooting",
-   "Tools. Teamwork. Communication",
-   "The ocean. The float"
-  ],
-  "notes": "The next slides take one at a time."
- },
- {
-  "kind": "bullets",
-  "kicker": "1 of 11",
-  "title": "Workmanship and workspace",
-  "bullets": [
-   "Keep people safe around water and power",
-   "Set up and clean up without being asked",
-   "Build neatly, with no sharp edges"
-  ],
-  "notes": "Ask a parent: what does a safe work area look like where you work?"
- },
- {
-  "kind": "bullets",
-  "kicker": "Workmanship and workspace",
-  "title": "Plan a job before doing it: a JSEA",
-  "bullets": [
-   "Write the job as steps",
-   "Find what could hurt someone at each step",
-   "Choose a safeguard, and who does it",
-   "First remove the danger. Then design around it. Then wear protection",
-   "Practice on our pool deck: setup to pack-up"
-  ],
-  "notes": "JSEA stands for Jobsite Safety and Environment Analysis. RANGER companies going to the World Championship hand one in, and some regionals may ask (2027 RANGER Manual, pp. 57 to 59). It covers deck and dive operations, not shop safety. Students find the steps and hazards themselves."
- },
- {
-  "kind": "bullets",
-  "kicker": "2 of 11",
-  "title": "Engineering process",
-  "bullets": [
-   "Read the manual and say what it asks",
-   "Compare ideas and say why you chose one",
-   "Build, test, change, test again"
-  ],
-  "notes": "The judges ask teams to explain their choices."
- },
- {
-  "kind": "bullets",
-  "kicker": "3 of 11",
-  "title": "Electricity and wiring",
-  "bullets": [
-   "Measure with a meter",
-   "Use switches and fuses",
-   "Make connections that stay dry and do not pull apart"
-  ],
-  "notes": "Voltage here is low, but water and power still deserve respect."
- },
- {
-  "kind": "bullets",
-  "kicker": "4 of 11",
-  "title": "Motion and control",
-  "bullets": [
-   "Run motors both ways",
-   "Change their speed with a motor controller",
-   "Draw how the signal gets to the motor"
-  ],
-  "notes": "Do not name a part choice as the answer. Teams compare and choose."
- },
- {
-  "kind": "bullets",
-  "kicker": "5 of 11",
-  "title": "Vehicle design and buoyancy",
-  "bullets": [
-   "Use hand tools well",
-   "Predict whether something floats",
-   "Balance a robot so it sits the way you want"
-  ],
-  "notes": "Session 1 starts this with a prediction and a water test."
- },
- {
-  "kind": "bullets",
-  "kicker": "6 of 11",
-  "title": "Testing and troubleshooting",
-  "bullets": [
-   "Find a fault one step at a time",
-   "Test in water",
-   "Write down what you tried"
-  ],
-  "notes": "Something not working is normal. Finding out why is the skill."
- },
- {
-  "kind": "bullets",
-  "kicker": "7 of 11",
-  "title": "Sensors, payload and tools",
-  "bullets": [
-   "Choose a tool or camera for a job",
-   "Drive the robot with control",
-   "Handle the tether so it does not tangle or pull"
-  ],
-  "notes": "Everyone gets time trying this before roles are chosen. Do not name a tool as the answer."
- },
- {
-  "kind": "bullets",
-  "kicker": "8 of 11",
-  "title": "Teamwork and organization",
-  "bullets": [
-   "Do your duty without being asked",
-   "Keep the binder, boxes and tools in order",
-   "Plan who does what, and help a teammate who is stuck"
-  ],
-  "notes": "Setup and clean-up duties and the team retro are where this shows."
- },
- {
-  "kind": "bullets",
-  "kicker": "9 of 11",
-  "title": "Communication and documentation",
-  "bullets": [
-   "Explain your robot and your choices out loud",
-   "Listen and ask good questions",
-   "Write and draw what you did, so others can follow"
-  ],
-  "notes": "The competition scores a presentation and written documents. Table talk is practice."
- },
- {
-  "kind": "bullets",
-  "kicker": "10 of 11",
-  "title": "Ocean and mission",
-  "bullets": [
-   "Say why each task exists",
-   "Connect it to real ocean work",
-   "Say what the data means"
-  ],
-  "notes": "Every session opens with about 20 minutes on this."
- },
- {
-  "kind": "bullets",
-  "kicker": "11 of 11",
-  "title": "Float",
-  "bullets": [
-   "Explain how something sinks and rises",
-   "Power it safely from the surface",
-   "Collect temperatures and graph them"
-  ],
-  "notes": "The competition float is Task 3."
- },
- {
-  "kind": "bullets",
-  "kicker": "Badges: what I am looking for",
-  "title": "How we know you have it",
-  "bullets": [
-   "0. Not yet",
-   "1. I have heard it explained",
-   "2. I have seen it done",
-   "3. I have done it with help",
-   "4. I can do it on my own",
-   "Star: I have taught someone else, using EDGE"
-  ],
-  "notes": "These are learner levels: where you are with a skill. EDGE is how we teach, so the two do not line up one to one. Levels are earned by showing, not by worksheets. A blank means not yet."
- },
- {
-  "kind": "bullets",
-  "kicker": "For families",
-  "title": "Students build the robot",
-  "bullets": [
-   "Adults teach and advise",
-   "Students design, wire, build and fix",
-   "Ask: what did you try? What happens next?"
-  ],
-  "notes": "MATE's rule: adults limit their input to educational and inspirational roles and do not work on the vehicle or its code (2027 SCOUT Manual, p. 43)."
- }
+  {
+    "kind": "cover",
+    "kicker": "MATE ROV Scout",
+    "title": "What you will learn",
+    "subtitle": "For students and families",
+    "notes": "About 10 minutes. These are the season's goals. Nobody arrives knowing all of them. The picture is NOAA's Deep Discoverer on the ship Okeanos Explorer. Ask: what are those two people doing?",
+    "image": "/assets/img/deep-discoverer.jpg",
+    "alt": "A large remotely operated vehicle on a ship's deck at sunset. One person in a hard hat stands on a ladder against it and another stands on the deck.",
+    "credit": "Deep Discoverer. NOAA Office of Ocean Exploration and Research, CC BY-SA 4.0 (cropped)."
+  },
+  {
+    "kind": "icons",
+    "kicker": "MATE's skills",
+    "title": "ROV skills",
+    "lead": "MATE, who run the competition, name the skills they want students to build. The green ones are about the robot and the work of building it. These come first for us.",
+    "icons": [
+      [
+        "vehicle",
+        "Vehicle Design, Buoyancy, Propulsion"
+      ],
+      [
+        "systems",
+        "System Design"
+      ],
+      [
+        "structure",
+        "Structure"
+      ],
+      [
+        "control",
+        "Control/Electrical"
+      ],
+      [
+        "sensors",
+        "Sensors, Payload, Tools"
+      ],
+      [
+        "safety",
+        "Safety"
+      ],
+      [
+        "presentation",
+        "Technical Presentation"
+      ],
+      [
+        "project",
+        "Project Management"
+      ],
+      [
+        "society",
+        "Technology and Society"
+      ]
+    ],
+    "notes": "Icons and names from the 2027 SCOUT Manual, p. 3."
+  },
+  {
+    "kind": "icons",
+    "kicker": "MATE's skills",
+    "title": "Employability skills",
+    "lead": "The orange ones are skills you use in any job. You practice them along the way.",
+    "icons": [
+      [
+        "communication",
+        "Communication"
+      ],
+      [
+        "creativity",
+        "Creativity"
+      ],
+      [
+        "entrepreneurship",
+        "Entrepreneurship"
+      ],
+      [
+        "autonomy",
+        "Autonomy"
+      ],
+      [
+        "obstacles",
+        "Obstacles"
+      ],
+      [
+        "intellectual",
+        "Intellectual Development"
+      ],
+      [
+        "critical",
+        "Critical Thinking and Problem Solving"
+      ],
+      [
+        "knowledge",
+        "Content Knowledge"
+      ],
+      [
+        "teamwork",
+        "Teamwork/Collaboration"
+      ]
+    ],
+    "notes": "Icons and names from the 2027 SCOUT Manual, p. 3."
+  },
+  {
+    "kind": "skills",
+    "kicker": "Our skills",
+    "title": "Ten things to get good at",
+    "skills": [
+      [
+        "Workmanship and workspace",
+        [
+          [
+            "safety",
+            "Safety"
+          ]
+        ]
+      ],
+      [
+        "Engineering process",
+        [
+          [
+            "systems",
+            "System Design"
+          ]
+        ]
+      ],
+      [
+        "Electrical and wiring",
+        [
+          [
+            "control",
+            "Control/Electrical"
+          ],
+          [
+            "systems",
+            "System Design"
+          ]
+        ]
+      ],
+      [
+        "Control and motion",
+        [
+          [
+            "control",
+            "Control/Electrical"
+          ],
+          [
+            "vehicle",
+            "Vehicle Design, Buoyancy, Propulsion"
+          ]
+        ]
+      ],
+      [
+        "Vehicle design and buoyancy",
+        [
+          [
+            "vehicle",
+            "Vehicle Design, Buoyancy, Propulsion"
+          ],
+          [
+            "structure",
+            "Structure"
+          ]
+        ]
+      ],
+      [
+        "Testing and troubleshooting",
+        [
+          [
+            "safety",
+            "Safety"
+          ],
+          [
+            "systems",
+            "System Design"
+          ]
+        ]
+      ],
+      [
+        "Sensors, payload and tools",
+        [
+          [
+            "sensors",
+            "Sensors, Payload, Tools"
+          ],
+          [
+            "systems",
+            "System Design"
+          ]
+        ]
+      ],
+      [
+        "Teamwork and organization",
+        [
+          [
+            "project",
+            "Project Management"
+          ]
+        ]
+      ],
+      [
+        "Communication and documentation",
+        [
+          [
+            "presentation",
+            "Technical Presentation"
+          ]
+        ]
+      ],
+      [
+        "Ocean and mission",
+        [
+          [
+            "society",
+            "Technology and Society"
+          ]
+        ]
+      ]
+    ],
+    "notes": "The pictures are the MATE ROV skills that go with each one. The matching is ours, not MATE's. The next slides take one skill at a time."
+  },
+  {
+    "kind": "skill",
+    "kicker": "1 of 10",
+    "title": "Workmanship and workspace",
+    "rov": [
+      [
+        "safety",
+        "Safety"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Wear glasses and closed toe shoes, and tie back hair, without being told"
+      ],
+      [
+        "●",
+        "Control your body and voice, and use tools the way they are made"
+      ],
+      [
+        "●",
+        "Say the rules for water and power, and follow them"
+      ],
+      [
+        "●",
+        "Cut PVC with fingers clear"
+      ],
+      [
+        "●",
+        "Trim zip ties so nothing is sharp"
+      ],
+      [
+        "○",
+        "Keep propellers covered and clear of hands"
+      ],
+      [
+        "○",
+        "Find a safety problem on a robot before the inspector does"
+      ]
+    ],
+    "notes": "Ask a parent: what does a safe work area look like where you work?"
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Workmanship and workspace",
+    "title": "Plan a job before doing it: a JSEA",
+    "bullets": [
+      "Write the job as steps",
+      "Find what could hurt someone at each step",
+      "Choose a safeguard, and who does it",
+      "First remove the danger. Then design around it. Then wear protection",
+      "Practice on our pool deck: setup to pack-up"
+    ],
+    "notes": "JSEA stands for Jobsite Safety and Environment Analysis. RANGER companies going to the World Championship hand one in, and some regionals may ask (2027 RANGER Manual, pp. 57 to 59). It covers deck and dive operations, not shop safety. Students find the steps and hazards themselves."
+  },
+  {
+    "kind": "skill",
+    "kicker": "2 of 10",
+    "title": "Engineering process",
+    "rov": [
+      [
+        "systems",
+        "System Design"
+      ]
+    ],
+    "also": [
+      [
+        "creativity",
+        "Creativity"
+      ],
+      [
+        "knowledge",
+        "Content Knowledge"
+      ],
+      [
+        "intellectual",
+        "Intellectual Development"
+      ]
+    ],
+    "items": [
+      [
+        "●",
+        "Find a rule in the manual and give its page"
+      ],
+      [
+        "●",
+        "Say in my own words what a task asks for"
+      ],
+      [
+        "○",
+        "Turn a task into a list of things the robot must do"
+      ],
+      [
+        "○",
+        "Offer two or more ideas for one job"
+      ],
+      [
+        "○",
+        "Say why my team chose one idea"
+      ],
+      [
+        "○",
+        "Test, change and test again"
+      ]
+    ],
+    "notes": "The judges ask teams to explain their choices."
+  },
+  {
+    "kind": "skill",
+    "kicker": "3 of 10",
+    "title": "Electrical and wiring",
+    "rov": [
+      [
+        "control",
+        "Control/Electrical"
+      ],
+      [
+        "systems",
+        "System Design"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Set the meter and read the supply voltage"
+      ],
+      [
+        "●",
+        "Check with the meter whether a wire is connected end to end"
+      ],
+      [
+        "●",
+        "Say what the fuse protects, and find it"
+      ],
+      [
+        "●",
+        "Strip a wire without cutting the strands"
+      ],
+      [
+        "○",
+        "Crimp a Powerpole that survives a tug"
+      ],
+      [
+        "○",
+        "Seal a joint with solder-shrink, with no copper showing"
+      ],
+      [
+        "○",
+        "Trace power from the supply to one motor on the SID"
+      ]
+    ],
+    "notes": "Voltage here is low, but water and power still deserve respect."
+  },
+  {
+    "kind": "skill",
+    "kicker": "4 of 10",
+    "title": "Control and motion",
+    "rov": [
+      [
+        "control",
+        "Control/Electrical"
+      ],
+      [
+        "vehicle",
+        "Vehicle Design, Buoyancy, Propulsion"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Run a motor both ways and say what changed"
+      ],
+      [
+        "●",
+        "Connect a motor controller and check it before powering"
+      ],
+      [
+        "○",
+        "Change motor speed and describe the signal in my own words"
+      ],
+      [
+        "○",
+        "Show which motor moves the robot which way"
+      ],
+      [
+        "○",
+        "Plug a servo in and move it"
+      ],
+      [
+        "○",
+        "Wire a switch that reverses a motor"
+      ],
+      [
+        "○",
+        "Draw an H-circuit and explain how it reverses a motor"
+      ],
+      [
+        "○",
+        "Fix a motor that runs backwards"
+      ]
+    ],
+    "notes": "Do not name a part choice as the answer. Teams compare and choose."
+  },
+  {
+    "kind": "skill",
+    "kicker": "5 of 10",
+    "title": "Vehicle design and buoyancy",
+    "rov": [
+      [
+        "vehicle",
+        "Vehicle Design, Buoyancy, Propulsion"
+      ],
+      [
+        "structure",
+        "Structure"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Predict float or sink, then test it"
+      ],
+      [
+        "●",
+        "Say why something sinks or rises"
+      ],
+      [
+        "●",
+        "Measure the volume of a part with water and a scale"
+      ],
+      [
+        "○",
+        "Fill out a buoyancy table and compare it to the water test"
+      ],
+      [
+        "○",
+        "Trim a robot so it sits level"
+      ],
+      [
+        "○",
+        "Cut and fit a frame from a sketch"
+      ],
+      [
+        "○",
+        "Say why a thruster is where it is"
+      ]
+    ],
+    "notes": "Session 1 starts this with a prediction and a water test."
+  },
+  {
+    "kind": "skill",
+    "kicker": "6 of 10",
+    "title": "Testing and troubleshooting",
+    "rov": [
+      [
+        "safety",
+        "Safety"
+      ],
+      [
+        "systems",
+        "System Design"
+      ]
+    ],
+    "also": [
+      [
+        "critical",
+        "Critical Thinking and Problem Solving"
+      ],
+      [
+        "obstacles",
+        "Obstacles"
+      ]
+    ],
+    "items": [
+      [
+        "●",
+        "Say what should happen before I test"
+      ],
+      [
+        "●",
+        "Change one thing at a time"
+      ],
+      [
+        "○",
+        "Find a planted electrical fault with the meter"
+      ],
+      [
+        "○",
+        "Find a leak or loose joint before it goes in the water"
+      ],
+      [
+        "○",
+        "Write down what failed, what I tried and what happened"
+      ]
+    ],
+    "notes": "Something not working is normal. Finding out why is the skill."
+  },
+  {
+    "kind": "skill",
+    "kicker": "7 of 10",
+    "title": "Sensors, payload and tools",
+    "rov": [
+      [
+        "sensors",
+        "Sensors, Payload, Tools"
+      ],
+      [
+        "systems",
+        "System Design"
+      ]
+    ],
+    "also": [
+      [
+        "teamwork",
+        "Teamwork/Collaboration"
+      ]
+    ],
+    "items": [
+      [
+        "●",
+        "Run the check with my team before power goes on"
+      ],
+      [
+        "○",
+        "Drive to a spot and stop there"
+      ],
+      [
+        "○",
+        "Do one task prop three times in a row"
+      ],
+      [
+        "○",
+        "Feed and recover the tether without tangles"
+      ],
+      [
+        "○",
+        "Call out what I see so the pilot can act on it"
+      ],
+      [
+        "○",
+        "Record data from a sensor or a test"
+      ]
+    ],
+    "notes": "Everyone gets time trying this before roles are chosen. Do not name a tool as the answer."
+  },
+  {
+    "kind": "skill",
+    "kicker": "8 of 10",
+    "title": "Teamwork and organization",
+    "rov": [
+      [
+        "project",
+        "Project Management"
+      ]
+    ],
+    "also": [
+      [
+        "teamwork",
+        "Teamwork/Collaboration"
+      ],
+      [
+        "autonomy",
+        "Autonomy"
+      ],
+      [
+        "entrepreneurship",
+        "Entrepreneurship"
+      ]
+    ],
+    "items": [
+      [
+        "●",
+        "Do my duty without being reminded"
+      ],
+      [
+        "●",
+        "Put my tools away at the hourly reset"
+      ],
+      [
+        "●",
+        "Put the ROV and float back in their boxes, dry"
+      ],
+      [
+        "○",
+        "Ask for help by saying which EDGE step I need"
+      ],
+      [
+        "○",
+        "Help a teammate without taking the tool"
+      ],
+      [
+        "○",
+        "Keep the team binder in order"
+      ]
+    ],
+    "notes": "Setup and clean-up duties and the team retro are where this shows."
+  },
+  {
+    "kind": "skill",
+    "kicker": "9 of 10",
+    "title": "Communication and documentation",
+    "rov": [
+      [
+        "presentation",
+        "Technical Presentation"
+      ]
+    ],
+    "also": [
+      [
+        "communication",
+        "Communication"
+      ]
+    ],
+    "items": [
+      [
+        "●",
+        "Add an entry to the team retro"
+      ],
+      [
+        "●",
+        "Give a one minute table talk, standing"
+      ],
+      [
+        "●",
+        "Explain one part of our robot to an adult"
+      ],
+      [
+        "●",
+        "Ask a question that gets a useful answer"
+      ],
+      [
+        "●",
+        "Draw a diagram someone else can follow"
+      ]
+    ],
+    "notes": "The competition scores a presentation and written documents. Table talk is practice."
+  },
+  {
+    "kind": "skill",
+    "kicker": "10 of 10",
+    "title": "Ocean and mission",
+    "rov": [
+      [
+        "society",
+        "Technology and Society"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Name this season's tasks and what each is about"
+      ],
+      [
+        "●",
+        "Say the ocean problem behind one task"
+      ],
+      [
+        "○",
+        "Explain one task to someone new"
+      ],
+      [
+        "○",
+        "Say what our temperature data shows"
+      ],
+      [
+        "○",
+        "Connect one task to a real job"
+      ]
+    ],
+    "notes": "Every session opens with about 20 minutes on this."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "Badges: what I am looking for",
+    "title": "How we know you have it",
+    "bullets": [
+      "0. Not yet",
+      "1. I have heard it explained",
+      "2. I have seen it done",
+      "3. I have done it with help",
+      "4. I can do it on my own",
+      "Star: I have taught someone else, using EDGE"
+    ],
+    "notes": "These are learner levels: where you are with a skill. EDGE is how we teach, so the two do not line up one to one. Levels are earned by showing, not by worksheets. A blank means not yet."
+  },
+  {
+    "kind": "bullets",
+    "kicker": "For families",
+    "title": "Students build the robot",
+    "bullets": [
+      "Adults teach and advise",
+      "Students design, wire, build and fix",
+      "Ask: what did you try? What happens next?"
+    ],
+    "notes": "MATE's rule: adults limit their input to educational and inspirational roles and do not work on the vehicle or its code (2027 SCOUT Manual, p. 43)."
+  }
 ];
 const { useState, useEffect, useRef, useCallback } = React;
 
@@ -663,6 +1229,8 @@ function PauseBar({ minutes, slideKey }) {
   );
 }
 
+function iconSrc(ic) { return "/assets/img/mate-icons/" + ic[0] + ".png"; }
+
 function TitleText({ slide }) {
   return <React.Fragment>{slide.title}</React.Fragment>;
 }
@@ -703,6 +1271,56 @@ function Stage({ slide, aspect, index }) {
           </div>
           <div className="slide-body">{renderBullets(slide.bullets, slide.ranger)}</div>
         </div>
+      </div>
+    );
+  }
+  if (slide.kind === "cover") {
+    return (
+      <div className={"stage cover-stage " + arClass}>
+        <img src={slide.image} alt={slide.alt} />
+        <div className="cover-text">
+          <p className="kicker">{slide.kicker}</p>
+          <h1 className="slide-title">{slide.title}</h1>
+          <p className="slide-subtitle">{slide.subtitle}</p>
+        </div>
+        <p className="photo-credit">{slide.credit} <a href="https://commons.wikimedia.org/wiki/File:Deep_Discoverer_on_NOAA_Ship_Okeanos_Explorer.jpg" target="_blank" rel="noopener">Source</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">licence</a>.</p>
+      </div>
+    );
+  }
+  if (slide.kind === "icons") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <p className="lead">{slide.lead}</p>
+        <div className="icon-grid">{slide.icons.map(ic => <div key={ic[0]}><img src={iconSrc(ic)} alt="" /><span>{ic[1]}</span></div>)}</div>
+      </div>
+    );
+  }
+  if (slide.kind === "skills") {
+    return (
+      <div className={"stage compact " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <ol className="skill-list">{slide.skills.map(k => <li key={k[0]}><span>{k[0]}</span>{k[1].map(ic => <img key={ic[0]} src={iconSrc(ic)} alt={ic[1]} title={ic[1]} />)}</li>)}</ol>
+      </div>
+    );
+  }
+  if (slide.kind === "skill") {
+    return (
+      <div className={"stage compact skill-stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title">{slide.title}</h1>
+        <div className="skill-cols">
+          <ul className="skill-items">{slide.items.map(it => <li key={it[1]}><b>{it[0]}</b>{it[1]}</li>)}</ul>
+          <div className="skill-side">
+            <h2>ROV skills</h2>
+            {slide.rov.map(ic => <p key={ic[0]}><img src={iconSrc(ic)} alt="" />{ic[1]}</p>)}
+            {slide.also.length > 0 && <h2>Also employability</h2>}
+            {slide.also.map(ic => <p key={ic[0]}><img src={iconSrc(ic)} alt="" />{ic[1]}</p>)}
+          </div>
+        </div>
+        <p className="skill-key">● for every Scout &nbsp; ○ going further</p>
       </div>
     );
   }
@@ -805,6 +1423,11 @@ function OutlineCard({ slide, heading }) {
       <h2>{heading}</h2>
       {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
       {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
+      {slide.lead && <p className="outline-bullets">{slide.lead}</p>}
+      {slide.icons && <p className="outline-bullets">{slide.icons.map(ic => ic[1]).join("; ")}</p>}
+      {slide.skills && <ol className="outline-bullets">{slide.skills.map(k => <li key={k[0]}>{k[0]}</li>)}</ol>}
+      {slide.items && <p className="outline-bullets">MATE skills: {slide.rov.concat(slide.also).map(ic => ic[1]).join("; ")}</p>}
+      {slide.items && <ul className="outline-bullets">{slide.items.map(it => <li key={it[1]}>{it[0] + " " + it[1]}</li>)}</ul>}
       <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
     </div>
   );

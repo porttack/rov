@@ -19,14 +19,13 @@ Core is what a Scout should get to. Stretch is for those ready for more.
 | # | Competency | Core | Stretch |
 |---|---|---|---|
 | 1 | Safety and workmanship | Deck and shop habits, setup and cleanup, no sharps, shrouded props, neat control box | Running the team's own inspection check |
-| 2 | Electricity and wiring | Voltage, current, ground, conductivity, switches, fuses, system diagram (SID), crimps, Powerpoles, heat shrink, solder-shrink connectors, waterproofing, strain relief, tether | DC-DC (step-down only), power budget, soldering |
-| 3 | Motion and control | Motors and thrusters, voltage reversal, motor controllers, variable speed with PWM, servos | H-bridge internals, physical computing |
+| 2 | Electrical and wiring | Voltage, current, ground, conductivity, switches, fuses, system diagram (SID), crimps, Powerpoles, heat shrink, solder-shrink connectors, waterproofing, strain relief, tether | DC-DC (step-down only), power budget, soldering |
+| 3 | Control and motion | Motors and thrusters, voltage reversal, motor controllers, variable speed with PWM, servos | H-bridge internals, physical computing |
 | 4 | Mechanical and buoyancy | Frame, hand tools, buoyancy and trim, thruster placement | 3D design, fluid power |
 | 5 | Testing and troubleshooting | Multimeter, finding a fault one step at a time, testing in water | Keeping a test log |
 | 6 | Engineering process | Reading the manual and interpreting requirements, comparing alternatives, design and iteration | Project management, build vs. buy |
 | 7 | Operating, teamwork and communication | Piloting, tether handling, team player, organization, presentation and speaking | Technical documentation, leading a demo run |
 | 8 | Ocean and mission | Why each task exists, the real work it models, what the data means | Connecting a task to current research |
-| 9 | Float | Ways to sink and rise, surface power and its fuse, the float's SID, temperature readings, a temperature against depth graph | A program that runs the profile on its own |
 
 ## The first sessions
 
@@ -54,7 +53,7 @@ Sessions 6 to 9: first water with the new robot, payload and float, then two pra
 | Competency | Earlier ten | Journey sessions | SeaMATE slides | X Academy workbook |
 |---|---|---|---|---|
 | Safety and workmanship | Yes, no cleanup | Taught (1, 4) | Taught, cleanup thin | Short safety list |
-| Electricity and wiring | Yes | Taught (2-4) | Strong | Ohm's law, voltage drop, power budget, fuse, tether |
+| Electrical and wiring | Yes | Taught (2-4) | Strong | Ohm's law, voltage drop, power budget, fuse, tether |
 | Motors and reversing | Yes | Taught (3-4), on/off switches | Taught | Taught |
 | Variable speed, motor controllers, servos | No | No | None found | Strong |
 | Mechanical and buoyancy | Yes | Taught (2, 4) | Strong | Strong, with a buoyancy table and torque |
@@ -65,7 +64,6 @@ Sessions 6 to 9: first water with the new robot, payload and float, then two pra
 | Presentation and speaking | Yes | Outline (10, 11) | None found | Mentioned only |
 | Teamwork, organization, project management | Yes | Company naming in 2, outline (9) | For mentors | Small teams, thin |
 | Ocean and mission | No | Thin (1), outline (11) | Older practice mission | None |
-| Float | No | Outline (7, 8) | None found | None (has a temperature sensor lesson) |
 
 ## The earlier draft: ten competencies
 

@@ -19,21 +19,21 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Testing and troubleshooting**
+**6. Testing and troubleshooting**
 
 - ● Say what should happen before I test
 - ● Change one thing at a time
 - ○ Find a planted electrical fault with the meter
 - ○ Find a leak or loose joint before it goes in the water
 
-**Sensors, payload and tools**
+**7. Sensors, payload and tools**
 
 - ● Run the check with my team before power goes on
 - ○ Drive to a spot and stop there
 - ○ Feed and recover the tether without tangles
 - ○ Call out what I see so the pilot can act on it
 
-**Vehicle design and buoyancy**
+**5. Vehicle design and buoyancy**
 
 - ○ Trim a robot so it sits level
 

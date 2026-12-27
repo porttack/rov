@@ -19,24 +19,24 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Teamwork and organization**
+**8. Teamwork and organization**
 
 - ● Do my duty without being reminded
 - ● Put my tools away at the hourly reset
 - ● Put the ROV and float back in their boxes, dry
 
-**Workmanship and workspace**
+**1. Workmanship and workspace**
 
 - ● Say the rules for water and power, and follow them
 
-**Vehicle design and buoyancy**
+**5. Vehicle design and buoyancy**
 
 - ● Predict float or sink, then test it
 - ● Measure the volume of a part with water and a scale
 - ○ Fill out a buoyancy table and compare it to the water test
 - ○ Trim a robot so it sits level
 
-**Communication and documentation**
+**9. Communication and documentation**
 
 - ● Add an entry to the team retro
 - ● Give a one minute table talk, standing

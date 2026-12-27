@@ -19,18 +19,18 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Motion and control**
+**4. Control and motion**
 
 - ● Connect a motor controller and check it before powering
 - ● Run a motor both ways and say what changed
 - ○ Change motor speed and describe the signal in my own words
 - ○ Fix a motor that runs backwards
 
-**Electricity and wiring**
+**3. Electrical and wiring**
 
 - ○ Seal a joint with solder-shrink, with no copper showing
 
-**Engineering process**
+**2. Engineering process**
 
 - ● Say in my own words what a task asks for
 

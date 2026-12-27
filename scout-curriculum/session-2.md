@@ -19,7 +19,7 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Electricity and wiring**
+**3. Electrical and wiring**
 
 - ● Set the meter and read the supply voltage
 - ● Check with the meter whether a wire is connected end to end
@@ -27,6 +27,9 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 - ● Strip a wire without cutting the strands
 - ○ Crimp a Powerpole that survives a tug
 - ○ Seal a joint with solder-shrink, with no copper showing
+
+**4. Control and motion**
+
 - ○ Wire a switch that reverses a motor
 
 </details>

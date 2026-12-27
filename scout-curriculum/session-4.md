@@ -19,7 +19,7 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Engineering process**
+**2. Engineering process**
 
 - ● Find a rule in the manual and give its page
 - ○ Turn a task into a list of things the robot must do
@@ -27,10 +27,9 @@ These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checkl
 - ○ Say why my team chose one idea
 - ○ Test, change and test again
 
-**Float**
+**5. Vehicle design and buoyancy**
 
 - ● Say why something sinks or rises
-- ● Say where the float gets its power and what fuse it needs
 
 </details>
 

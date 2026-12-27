@@ -19,18 +19,18 @@ This session teaches two things: skills and this season's competition.
 
 These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
 
-**Communication and documentation**
+**9. Communication and documentation**
 
 - ● Draw a diagram someone else can follow
 
-**Workmanship and workspace**
+**1. Workmanship and workspace**
 
 - ● Cut PVC with fingers clear
 - ● Trim zip ties so nothing is sharp
 - ○ Keep propellers covered and clear of hands
 - ○ Find a safety problem on a robot before the inspector does
 
-**Electricity and wiring**
+**3. Electrical and wiring**
 
 - ○ Trace power from the supply to one motor on the SID
 
