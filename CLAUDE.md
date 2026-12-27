@@ -131,7 +131,7 @@ Open concerns and where they are: `todo.md`.
 One per skill on `scout-curriculum/skills-checklist.html`, modeled on the general idea of Scout merit badge workbooks
 (looked at 2026-12-27: http://usscouts.org/mb/worksheets/list.asp). Those are copyrighted by the U.S. Scouting Service
 Project and the requirements by BSA: **never copy their wording, requirements or layout files**. Write our own.
-First example: `scout-curriculum/safety-workbook.html`.
+First example: `scout-curriculum/workmanship-workbook.html`.
 
 **Length.** As long as the skill needs; the two page limit does not apply to workbooks (the author, 2026-12-27). Print
 front and back, so end on an even page. Check for clipping with a headless print-to-PDF.
@@ -162,7 +162,16 @@ star item for teaching someone with EDGE. A line for an adult at home.
 **Rules.** Give writing room in proportion to the answer. Do not print answers. Cite manual pages. Nothing risky at home:
 no cutting, soldering, opening or plugging in without the teacher; say so on the page. The mentor line still applies: a
 workbook asks students for their ideas and never supplies a design for a competition task. First aid and safety facts
-come from a source the student names, not from us. No personal or family details the student would not want collected.
+come from a source the student looks up, not from us. The sheet does not ask them to name it (the author, 2026-12-27). No personal or family details the student would not want collected.
+
+## Scout: general material and the season
+
+The Scout sessions, skills and workbooks are meant to be used again next year. Keep what belongs to one season (tasks, props,
+theme slides and organizers) apart from the general skill material, and put it in the year column on
+`scout-curriculum/skills.md`. There, "Slides" means the author's own decks and "MATE slides" means SeaMATE and AngelFish
+decks (the author, 2026-12-27).
+Each session plan (`session-N.md`) is written to work any year; its ocean opener, tasks, manual pages, rule limits and their
+answers are in `_includes/season-2027/session-N.md`, which the plan includes, so it still reads as one page. Each plan opens with "1. Skills" (lines quoted exactly from the skills checklist; change both together) and "2. This season". Ocean and mission lines go under the season. A session link to our own deck carries the slides to show (`?slides=1-8,14`). A new season gets a new folder, and no 2027 fact goes back into a plan.
 
 ## Privacy
 

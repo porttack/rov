@@ -12,10 +12,52 @@ To do: standards, date. -->
 
 **Learning goals.** Students can connect a motor controller and check it before powering it, run a motor at different speeds in both directions, seal a wet connection and test the seal, and say what strain relief protects.
 
+This session teaches two things: skills and this season's competition.
+
+---
+
+<details open markdown="1" id="skills-today">
+<summary><strong>1. Skills</strong> (click to fold)</summary>
+
+These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+
+**Motion and control**
+
+- ● Connect a motor controller and check it before powering
+- ● Run a motor both ways and say what changed
+- ○ Change motor speed and describe the signal in my own words
+- ○ Fix a motor that runs backwards
+
+**Electricity and wiring**
+
+- ○ Seal a joint with solder-shrink, with no copper showing
+
+**Engineering process**
+
+- ● Say in my own words what a task asks for
+
+</details>
+
+---
+
+<details open markdown="1" id="this-season-2027">
+<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+
+What is inside changes each year.
+
+- Ocean opener: the solar panel pit stop
+- Task 2: solar panel, hurricane eye, cargo payload and antenna
+- This year's rule limits
+
+{% include season-2027/session-3.md %}
+
+</details>
+
+---
+
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-3-sheet/' | relative_url }}), front and back, one per student
-- [Solar panel organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}), page 1 today (Parts 1 and 2)
 - The duty card and team retro, one per team
 
 ## Slides to show
@@ -24,9 +66,7 @@ Do not print these.
 
 | When | Deck | Slides |
 |---|---|---|
-| Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}) | 1 to 7 |
 | Seal and strain relief | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | As a reminder, if needed |
-| Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) | 1 to 8, after the groups have read |
 
 ## Order early
 
@@ -49,13 +89,13 @@ Do not print these.
 | About | Block | What happens |
 |---|---|---|
 | 20 min | Setup | Duty card. New student gets the safety talk and a partner. |
-| 20 min | Ocean opener | [Solar panel slides]({{ '/rov2027/solar-panel-slides/' | relative_url }}) 1 to 7 with organizer page 1 |
+| 20 min | Ocean opener | This season's topic (see This season, above) |
 | 20 min | Short lesson | What a motor controller does. Pulses, and what changing their width does. |
 | 55 min | Motor bench | Sheet Part 1 |
 | 15 min | Break and food | |
 | 10 min | Table talk | Three or four students, one minute each, standing. [Page and topics]({{ '/scout-curriculum/table-talk/' | relative_url }}) |
 | 45 min | Seal and strain relief | Sheet Parts 2 and 3. Seal first, so the samples soak. |
-| 15 min | Claws | Sheet Part 4. Test what they built against Task 2 and the rules. |
+| 15 min | Claws | Sheet Part 4. Test any claw or tool they have built against this season's task and rules. |
 | 20 min | Manual | Sheet Part 5 |
 | 20 min | Retro and clean up | Read the seal samples. Retro, duty card, checker, parent. |
 
@@ -67,17 +107,19 @@ Do not print these.
 
 **Motor bench.** Demonstrate the connections and the check once, then guide. You look at every setup before it is powered. Each student gets a turn on the wiring or the meter, not only on the stick. Fast teams plot volts against stick position on graph paper.
 
-**The rules on the bench.** The supply can read as high as 14.8 V (p. 38, ELEC-002S), so check that the controller can take it. A disconnected system must stop within 5 seconds (p. 40, ELEC-010S): pull the plug and watch. Also switch off the transmitter or unplug the signal and see what the motor does.
+**The rules on the bench.** Check that the controller can take the highest voltage the competition supply may give. A disconnected system must stop in the time the rules allow: pull the plug and watch. Also switch off the transmitter or unplug the signal and see what the motor does.
 
 **Seal test.** Each pair seals the end of a two wire offcut two different ways, plus one left bare to compare. Sealed ends go in salt water, dry ends stay out. With the meter on resistance, between the two dry ends: no reading means no leak so far, and a number means water is getting across. Silicone and epoxy need longer to cure, so test those next session. A tub does not show what pool depth does.
 
-**Strain relief.** Students try their own idea before any video. The manual says tape, glue, zip ties and other quick methods are not acceptable, and the ROV should survive being lifted by the tether (pp. 41 to 42, ELEC-012S). Cable glands are acceptable. The [SeaMATE video](https://vimeo.com/448328432/f7eab0aeb0) shows one way among several.
+**Strain relief.** Students try their own idea before any video. The manual says tape, glue, zip ties and other quick methods are not acceptable, and the ROV should survive being lifted by the tether. Have them read this year's rule. The [SeaMATE video](https://vimeo.com/448328432/f7eab0aeb0) shows one way among several.
 
-**Claws.** The manual says Scouts may not pressurize any system above ambient pressure (p. 41, FLUID-004S). A claw worked by pushing water or air through tubing may not be allowed, although the diagram notes on p. 59 mention syringe hydraulics. Let students read the rule and write the question. Get an answer before a team spends more time on one. Which tool to use is theirs to choose.
+**Claws.** Have students read this year's fluid power rule before a team spends more time on anything worked by water or air. Let them write the question and get an answer. Which tool to use is theirs to choose.
 
-**Manual.** One part of Task 2 per group, taught standing: solar panel (pp. 23 to 24), hurricane eye (pp. 24 to 25), cargo payload (p. 25), antenna (pp. 25 to 26).
+**Manual.** One part of a task per group, taught standing. The pages are in This season, above.
 
-**Table talk prompts.** You are a motor controller, describe your day. Sell us this leaky connector. What would you miss most on a space station? Explain "slow down" to a thruster.
+**Table talk prompts.** You are a motor controller, describe your day. Sell us this leaky connector. What would you miss most underwater? Explain "slow down" to a thruster.
+
+**If you run long**, move the claws to session 4. Keep the bench, the seal test and the clean up.
 
 ## Answer key
 
@@ -85,21 +127,6 @@ Do not print these.
 - Other direction: the meter shows a minus sign.
 - A leak: salt water carries current, so the meter shows a number between wires that should not be connected.
 - Strain relief: a pull goes into the frame or box, not into the wires and joints.
-- Task 2, Scout: 50 points. Solar panel 20, hurricane eye 10, cargo payload 10, antenna 10.
-- Antenna comes out: the points are lost until it is put back.
-
-## Skills open today
-
-Tell students these can be signed today. Pick a few to watch closely.
-
-- Connect a motor controller and check it before powering it
-- Run a motor both ways at different speeds, and say what changed
-- Fix a motor that runs the wrong way
-- Seal a wet connection, and test it
-- Show strain relief that survives a pull
-- Explain what one part of Task 2 asks
-
-**If you run long**, move the claws to session 4. Keep the bench, the seal test and the clean up.
 
 ## AngelFish slides and videos
 
@@ -114,7 +141,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 | [AngelFish Testing the Wires 1](https://vimeo.com/448325280/a9d8914f08) | Video, 2 min | Seal and strain relief |
 | [AngelFish Adding the Strain Relief](https://vimeo.com/448328432/f7eab0aeb0) | Video, 2 min | After students have tried their own |
 
-The AngelFish control box uses switches, so none of it teaches motor controllers. Their pneumatics videos are left out because Scouts may not pressurize a system (p. 41).
+The AngelFish control box uses switches, so none of it teaches motor controllers. Their pneumatics videos are left out; see This season, above.
 
 ## References
 
@@ -127,4 +154,3 @@ The AngelFish control box uses switches, so none of it teaches motor controllers
 ### For teachers
 
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 23 to 26 and 38 to 42

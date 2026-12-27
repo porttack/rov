@@ -1,0 +1,33 @@
+**Goals to sign this season** (Ocean and mission, on the skills checklist)
+
+- ● Say the ocean problem behind one task
+
+### Also print this season
+
+- [Solar panel organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}), page 1 today (Parts 1 and 2)
+
+### Season slides
+
+| When | Deck | Slides |
+|---|---|---|
+| Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}?slides=1-7) | 1 to 7 |
+| Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}?slides=1-8) | 1 to 8, after the groups have read |
+
+### The task
+
+**Manual.** One part of Task 2 per group, taught standing: solar panel (pp. 23 to 24), hurricane eye (pp. 24 to 25), cargo payload (p. 25), antenna (pp. 25 to 26).
+
+- Task 2, Scout: 50 points. Solar panel 20, hurricane eye 10, cargo payload 10, antenna 10.
+- Antenna comes out: the points are lost until it is put back.
+
+### Rules and pages
+
+- Sheet Part 4 is about rule FLUID-004S. Part 5 uses the Task 2 pages above.
+- The supply can read as high as 14.8 V (p. 38, ELEC-002S).
+- A disconnected system must stop within 5 seconds (p. 40, ELEC-010S).
+- Strain relief: tape, glue, zip ties and other quick methods are not acceptable, cable glands are, and the ROV should survive being lifted by the tether (pp. 41 to 42, ELEC-012S).
+- Fluid power: Scouts may not pressurize any system above ambient pressure (p. 41, FLUID-004S). A claw worked by pushing water or air through tubing may not be allowed, although the diagram notes on p. 59 mention syringe hydraulics. Get an answer from MATE or the regional coordinator. For the same reason, skip MATE's pneumatics videos.
+
+### Season references
+
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 23 to 26 and 38 to 42

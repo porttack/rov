@@ -921,6 +921,13 @@ function App() {
   );
 }
 
+// ?slides=1-8,14,15 shows only those slides, numbered as in the full deck
+const PICK = new URLSearchParams(window.location.search).get("slides");
+if (PICK) {
+  const keep = PICK.split(",").flatMap(part => { const [a, b = a] = part.split("-").map(Number); return SLIDES.slice(a - 1, b); });
+  if (keep.length) SLIDES.splice(0, SLIDES.length, ...keep);
+}
+
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
 {% endraw %}
 </script>

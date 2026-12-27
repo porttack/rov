@@ -1,0 +1,31 @@
+**Goals to sign this season** (Ocean and mission, on the skills checklist)
+
+- ● Say the ocean problem behind one task
+
+### Also print this season
+
+- [Find the Eye organizer]({{ '/rov2027/find-the-eye-organizer/' | relative_url }}), front and back (Scouts skip Part 5)
+
+### Season slides
+
+| When | Deck | Slides |
+|---|---|---|
+| Ocean opener (hurricane eyes) | [Find the Eye]({{ '/rov2027/find-the-eye-slides/' | relative_url }}?slides=1-18) | 1 to 18 |
+
+### Pages
+
+Pool rules: pp. 44 to 46 and 48.
+
+### Season answer key
+
+- Pool team: three or four students (p. 37). Only they are at the station, and mentors stay out (p. 45).
+- Times: 3 minutes to set up, 10 to perform, 2 to pack up, though a regional may differ (p. 45).
+- Tether: moving it to free a snag is allowed. Pulling it to bring things up faster costs points after a warning (p. 46).
+- Only arms and hands go in the pool (p. 46).
+- No phones or messaging during the run (p. 46).
+- Anything you drop from the robot counts as debris and must be recovered (p. 46).
+
+### Season references
+
+- [Find the Eye lesson]({{ '/rov2027/task-2-find-the-eye/' | relative_url }})
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 37 and 43 to 48

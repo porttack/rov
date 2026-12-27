@@ -12,11 +12,52 @@ To do: standards, date. -->
 
 **Learning goals.** Students can draw a diagram of their own wiring with a fuse on it, build and wire to their plan, check their robot against the safety rules, and power it up dry.
 
+This session teaches two things: skills and this season's competition.
+
+---
+
+<details open markdown="1" id="skills-today">
+<summary><strong>1. Skills</strong> (click to fold)</summary>
+
+These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+
+**Communication and documentation**
+
+- ● Draw a diagram someone else can follow
+
+**Workmanship and workspace**
+
+- ● Cut PVC with fingers clear
+- ● Trim zip ties so nothing is sharp
+- ○ Keep propellers covered and clear of hands
+- ○ Find a safety problem on a robot before the inspector does
+
+**Electricity and wiring**
+
+- ○ Trace power from the supply to one motor on the SID
+
+</details>
+
+---
+
+<details open markdown="1" id="this-season-2027">
+<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+
+What is inside changes each year.
+
+- Ocean opener: green crabs
+- The inspection rules and the spec sheet
+
+{% include season-2027/session-5.md %}
+
+</details>
+
+---
+
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-5-sheet/' | relative_url }}), front and back, one per student
-- [Green crab organizer]({{ '/rov2027/crab-organizer/' | relative_url }}), page 1 today
-- The inspection pages of the manual, pp. 34 to 35 and 37 to 42, one set per team
+- The inspection pages of this year's manual, one set per team
 - [Safety inspection sheet](https://drive.google.com/file/d/1iimtXa2Z9BTaMtp9ifOo8pDvF-XEsSq6/view?usp=sharing) (MATE; check it against this year's manual)
 - The duty card and team retro, one per team
 
@@ -26,8 +67,7 @@ Do not print these.
 
 | When | Deck | Slides |
 |---|---|---|
-| Ocean opener (green crab) | [Green Crab]({{ '/rov2027/crab-slides/' | relative_url }}) | 1 to 8 |
-| Short lesson | [System diagram](https://docs.google.com/presentation/d/e/2PACX-1vSdOTp_vwrL4_MWoJAcH-Ie3tAfcRIGo64UoMPmeB01K1r1oFjVR20UaeuqBqRxvtBp9BcmQkprV6j6/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/sid/' | relative_url }})) | A few, to show what a diagram is. Not to copy. |
+| Short lesson | [System diagrams slides]({{ '/scout-curriculum/angelfish-sid-pictures/' | relative_url }}?slides=1,3-10,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vSdOTp_vwrL4_MWoJAcH-Ie3tAfcRIGo64UoMPmeB01K1r1oFjVR20UaeuqBqRxvtBp9BcmQkprV6j6/pub?start=false&loop=false&delayms=3000)) | All. To show what a diagram is, not to copy. |
 
 ## Order early
 
@@ -47,7 +87,7 @@ Do not print these.
 | About | Block | What happens |
 |---|---|---|
 | 20 min | Setup | Duty card. Tables together, wheels locked. Each team reads its session 4 choice aloud. |
-| 20 min | Ocean opener | [Green crab slides]({{ '/rov2027/crab-slides/' | relative_url }}) 1 to 8 with organizer page 1 |
+| 20 min | Ocean opener | This season's topic (see This season, above) |
 | 15 min | Short lesson | Reading and drawing a system diagram |
 | 20 min | Draw first | Sheet Part 1 |
 | 50 min | Build | Frame and thrusters |
@@ -61,7 +101,7 @@ Do not print these.
 
 **Short lesson.** Draw a battery, a fuse, a switch and a motor. Draw a line: what stays on the surface and what goes in the water. Ask which way the current goes. Then they draw their own.
 
-**Draw first.** Each student draws, then the team agrees on one. The manual says teams make their own diagram and do not copy MATE's or a kit's (p. 35). Do not put the AngelFish diagram up while they draw.
+**Draw first.** Each student draws, then the team agrees on one. The manual says teams make their own diagram and do not copy MATE's or a kit's. Do not put the AngelFish diagram up while they draw.
 
 **Build and wire.** Every student has a named job, written on the sheet. Ask "what does the diagram say" before you answer a wiring question. Stop the room if the plan and the build have drifted apart. A team that finishes early starts on the float.
 
@@ -69,28 +109,11 @@ Do not print these.
 
 **If time is short**, keep the diagram, the inspection and the clean up. A finished frame can wait.
 
-**Table talk prompts.** Sell us your frame. You are a propeller, what do you want us to know? Explain a diagram to someone who has never seen one. A green crab inspects our robot.
+**Table talk prompts.** Sell us your frame. You are a propeller, what do you want us to know? Explain a diagram to someone who has never seen one. A fish inspects our robot.
 
 ## Answer key
 
-- A passing diagram: one page, surface and vehicle shown apart, a fuse with a fuse symbol and its size (p. 35).
-- Robot fuse: 15 A or less, within 30 cm of the Powerpole (p. 39). Float fuse: 5 A or less.
-- Propellers inside the frame or shrouded. No sharp edges (pp. 37 to 38).
-- Wet connections sealed, and tape alone does not count (p. 40).
-- A disconnected system stops within 5 seconds (p. 40).
-- Strain relief where wires and tether enter; zip ties, tape and glue do not count (pp. 41 to 42).
-- Spec sheet, one page, 20 points (pp. 49 to 50).
-
-## Skills open today
-
-Tell students these can be signed today. Pick a few to watch closely.
-
-- Draw a diagram of your own wiring, with the fuse
-- Follow the diagram while wiring, and fix it when it is wrong
-- Cut and fit pipe safely
-- Find a safety problem on a robot and say which rule
-- Power up after a check
-- Record a measurement for the spec sheet
+A passing robot meets this season's rules on the diagram, fuse, propellers, sharp edges, sealed joints, stopping when disconnected and strain relief. The numbers are in This season, above.
 
 ## AngelFish slides and videos
 
@@ -112,9 +135,8 @@ The kit videos and slides show the AngelFish robot. Yours is your own design, so
 
 ### For students
 
-- [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) (SeaMATE slides). The laser slides do not apply to Scouts.
+- [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) (SeaMATE slides). Check the laser slides against This season, above.
 
 ### For teachers
 
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 34 to 35, 37 to 42, 49 to 50 and 59

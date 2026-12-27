@@ -12,10 +12,47 @@ To do: standards, date. -->
 
 **Learning goals.** Students can take a voltage reading and a continuity check, say what a fuse protects, make a motor run both ways with a switch, and make a power wire that passes a check.
 
+This session teaches two things: skills and this season's competition.
+
+---
+
+<details open markdown="1" id="skills-today">
+<summary><strong>1. Skills</strong> (click to fold)</summary>
+
+These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+
+**Electricity and wiring**
+
+- ● Set the meter and read the supply voltage
+- ● Check with the meter whether a wire is connected end to end
+- ● Say what the fuse protects, and find it
+- ● Strip a wire without cutting the strands
+- ○ Crimp a Powerpole that survives a tug
+- ○ Seal a joint with solder-shrink, with no copper showing
+- ○ Wire a switch that reverses a motor
+
+</details>
+
+---
+
+<details open markdown="1" id="this-season-2027">
+<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+
+What is inside changes each year.
+
+- Ocean opener: seagrass
+- The fuse rule
+- In the manual: scoring, safety inspection and power rules
+
+{% include season-2027/session-2.md %}
+
+</details>
+
+---
+
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-2-sheet/' | relative_url }}), front and back, one per student
-- [Seagrass organizer]({{ '/rov2027/seagrass-organizer/' | relative_url }}), page 1 today
 - The duty card and team retro, one per team
 
 ## Slides to show
@@ -24,8 +61,7 @@ Do not print these.
 
 | When | Deck | Slides |
 |---|---|---|
-| Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}) | 1 to 7 |
-| Short lesson | [Multi-meter Basics](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/multimeter/' | relative_url }})) | Pick the slides on volts and continuity |
+| Short lesson | [Multimeter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)) | All |
 | Reversing switch | [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) | After students have drawn their own |
 | Power wire | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})), [Power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/power-wire/' | relative_url }})) | As needed |
 
@@ -37,7 +73,7 @@ Do not print these.
 | Battery packs, switches, small motors, clip leads (or a simple circuits kit) | Practice circuits |
 | Wire strippers, a mechanical crimper for Powerpoles | Power wire |
 | Red and black Powerpoles, bonded | Power wire |
-| ATO or Mini blade fuse, 15 A or less, with holder, and spares | Power wire |
+| ATO or Mini blade fuse of a size the rules allow, with holder, and spares | Power wire |
 | Solder-seal connectors, heat gun | Sealed joints |
 | Extra wire for practice crimps and joints | Practice before the real one |
 
@@ -50,8 +86,8 @@ Do not print these.
 | About | Block | What happens |
 |---|---|---|
 | 20 min | Setup | Duty card. New student gets the safety talk and a partner. |
-| 20 min | Ocean opener | [Seagrass slides]({{ '/rov2027/seagrass-slides/' | relative_url }}) 1 to 7 with organizer page 1 |
-| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/multimeter/' | relative_url }})) |
+| 20 min | Ocean opener | This season's topic (see This season, above) |
+| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)) |
 | 35 min | Meter stations | Sheet Part 1 |
 | 30 min | Reversing switch | Sheet Part 2. [Switches](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) |
 | 15 min | Break and food | |
@@ -68,23 +104,11 @@ Do not print these.
 
 **Reversing switch.** Have them draw what they think will work before wiring. Use the SeaMATE activity after they have tried.
 
-**Power wire.** You check each one before it goes near power: red to red, fuse within 30 cm of the Powerpole, Powerpoles bonded, no bare copper, survives a tug. With the meter and nothing plugged in, red end to red end beeps, red to black does not. Pull the fuse and red end to end stops beeping. ([2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=40), p. 39, ELEC-004S and ELEC-006S.)
+**Power wire.** You check each one before it goes near power: red to red, fuse the size and distance the rules ask, Powerpoles bonded, no bare copper, survives a tug. With the meter and nothing plugged in, red end to red end beeps, red to black does not. Pull the fuse and red end to end stops beeping. This season's numbers are in This season, above.
 
-**Manual.** One piece per group, taught standing: how points are scored (p. 4), safety inspection and the diagram (pp. 33 to 36), power rules (pp. 38 to 40).
+**Manual.** One piece per group, taught standing: how points are scored, safety inspection and the diagram, and the power rules. The pages are in This season, above.
 
-**Table talk prompts.** Sell us this zip tie. What would a green crab complain about? Explain a fuse to a six year old. Something that broke today, told as a news report.
-
-## Skills open today
-
-Tell students these can be signed today. Pick a few to watch closely.
-
-- Set the meter and read the supply voltage (a battery counts today)
-- Check with the meter whether a wire is connected end to end
-- Say what the fuse protects, and find it
-- Strip a wire without cutting the strands
-- Crimp a Powerpole that survives a tug
-- Seal a joint with solder-shrink, with no copper showing
-- Wire a switch that reverses a motor
+**Table talk prompts.** Sell us this zip tie. What would a fish complain about? Explain a fuse to a six year old. Something that broke today, told as a news report.
 
 **If you run long**, move the reversing switch to session 3. Keep the power wire and the clean up.
 
@@ -124,5 +148,4 @@ Check the videos' fuse and wire steps against this year's rules before students 
 - [How switches work, activity sheet](https://drive.google.com/file/d/1b_aHAsLm3WsjQszky5UzwLZeWB1Z5ijd/view?usp=sharing) (MATE)
 - [Basic Electrical Troubleshooting](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) (SeaMATE slides), to read before session 3
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition)
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 33 to 40 (inspection, diagram and power)
 

@@ -12,11 +12,55 @@ To do: standards, date. -->
 
 **Learning goals.** Students can find a fault by testing instead of guessing, put a checked robot in the water safely, trim it, and drive it on purpose.
 
+This session teaches two things: skills and this season's competition.
+
+---
+
+<details open markdown="1" id="skills-today">
+<summary><strong>1. Skills</strong> (click to fold)</summary>
+
+These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+
+**Testing and troubleshooting**
+
+- ● Say what should happen before I test
+- ● Change one thing at a time
+- ○ Find a planted electrical fault with the meter
+- ○ Find a leak or loose joint before it goes in the water
+
+**Sensors, payload and tools**
+
+- ● Run the check with my team before power goes on
+- ○ Drive to a spot and stop there
+- ○ Feed and recover the tether without tangles
+- ○ Call out what I see so the pilot can act on it
+
+**Vehicle design and buoyancy**
+
+- ○ Trim a robot so it sits level
+
+</details>
+
+---
+
+<details open markdown="1" id="this-season-2027">
+<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+
+What is inside changes each year.
+
+- Ocean opener: hurricane eyes
+- The pool rules
+
+{% include season-2027/session-6.md %}
+
+</details>
+
+---
+
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-6-sheet/' | relative_url }}), front and back, one per student
-- [Find the Eye organizer]({{ '/rov2027/find-the-eye-organizer/' | relative_url }}), front and back (Scouts skip Part 5)
-- The pool rules in the manual, pp. 44 to 46 and 48, one set per team
+- This year's pool rules from the manual, one set per team
 - Session 5's inspection sheet for each robot
 - [Table talk feedback form]({{ '/scout-curriculum/table-talk-form/' | relative_url }}), if you want written feedback
 - The duty card and team retro, one per team
@@ -27,8 +71,7 @@ Do not print these.
 
 | When | Deck | Slides |
 |---|---|---|
-| Ocean opener (hurricane eyes) | [Find the Eye]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) | 1 to 18 |
-| Short lesson | [Troubleshooting](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) | The four steps and the summary, slides 4 to 8 |
+| Short lesson | [Troubleshooting slides]({{ '/scout-curriculum/angelfish-troubleshooting-pictures/' | relative_url }}?slides=1,4-8,10-18,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000)) | All |
 
 ## Order early
 
@@ -49,7 +92,7 @@ Do not print these.
 | About | Block | What happens |
 |---|---|---|
 | 20 min | Setup | Duty card. Each team re-reads its inspection sheet and fixes what is open. |
-| 25 min | Ocean opener | [Find the Eye slides]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) with its organizer |
+| 25 min | Ocean opener | This season's topic (see This season, above) |
 | 15 min | Short lesson | Find it, do not guess it |
 | 35 min | Fault hunt | Sheet Part 1 |
 | 20 min | Pool rules | Sheet Part 2 |
@@ -74,28 +117,12 @@ Do not print these.
 
 **If the robot is not ready**, do not rush it into the water. Test a single thruster or check trim with power off, and keep the clean up.
 
-**Table talk prompts.** Report a fault as a sports announcer. You are the tether and you have a complaint. Teach us how to lose a game of tag. Sell us a hurricane.
+**Table talk prompts.** Report a fault as a sports announcer. You are the tether and you have a complaint. Teach us how to lose a game of tag. Sell us a wave.
 
 ## Answer key
 
-- Pool team: three or four students (p. 37). Only they are at the station, and mentors stay out (p. 45).
-- Times: 3 minutes to set up, 10 to perform, 2 to pack up, though a regional may differ (p. 45).
-- Tether: moving it to free a snag is allowed. Pulling it to bring things up faster costs points after a warning (p. 46).
-- Only arms and hands go in the pool (p. 46).
-- No phones or messaging during the run (p. 46).
-- Anything you drop from the robot counts as debris and must be recovered (p. 46).
 - Trim: a reading on the scale under water means it sinks by that much.
-
-## Skills open today
-
-Tell students these can be signed today. Pick a few to watch closely.
-
-- Say what should happen before testing a fault
-- Find a fault with a meter or a careful look, and explain the test
-- Launch and recover the robot safely
-- Trim a robot and say what was changed
-- Drive to a target and come back
-- Handle the tether so it does not tangle
+- Pool rules: the answers for this season are in This season, above.
 
 ## AngelFish slides and videos
 
@@ -112,11 +139,7 @@ The kit material has no piloting practice. The drive drills on the sheet are our
 
 ## References
 
-### For students
-
-- [Find the Eye lesson]({{ '/rov2027/task-2-find-the-eye/' | relative_url }})
 
 ### For teachers
 
 - [Buoyancy teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}), before trim
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 37 and 43 to 48

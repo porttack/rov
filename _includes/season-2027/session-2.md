@@ -1,0 +1,22 @@
+**Goals to sign this season** (Ocean and mission, on the skills checklist)
+
+- ● Say the ocean problem behind one task
+
+### Also print this season
+
+- [Seagrass organizer]({{ '/rov2027/seagrass-organizer/' | relative_url }}), page 1 today
+
+### Season slides
+
+| When | Deck | Slides |
+|---|---|---|
+| Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}?slides=1-7) | 1 to 7 |
+
+### Rules and pages
+
+- Robot fuse: 15 A or less, within 30 cm of the Powerpole (p. 39, ELEC-004S and ELEC-006S).
+- Manual block: how points are scored (p. 4), safety inspection and the diagram (pp. 33 to 36), power rules (pp. 38 to 40).
+
+### Season references
+
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 33 to 40 (inspection, diagram and power)

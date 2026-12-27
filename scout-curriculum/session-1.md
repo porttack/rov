@@ -12,11 +12,58 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 **Learning goals.** Students can set up and clean up the work area without being walked through it. They can say why something floats or sinks, measure the volume of a part, and compare a prediction with what happened.
 
+This session teaches two things: skills and this season's competition.
+
+---
+
+<details open markdown="1" id="skills-today">
+<summary><strong>1. Skills</strong> (click to fold)</summary>
+
+These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+
+**Teamwork and organization**
+
+- ● Do my duty without being reminded
+- ● Put my tools away at the hourly reset
+- ● Put the ROV and float back in their boxes, dry
+
+**Workmanship and workspace**
+
+- ● Say the rules for water and power, and follow them
+
+**Vehicle design and buoyancy**
+
+- ● Predict float or sink, then test it
+- ● Measure the volume of a part with water and a scale
+- ○ Fill out a buoyancy table and compare it to the water test
+- ○ Trim a robot so it sits level
+
+**Communication and documentation**
+
+- ● Add an entry to the team retro
+- ● Give a one minute table talk, standing
+
+</details>
+
+---
+
+<details open markdown="1" id="this-season-2027">
+<summary><strong>2. This season: 2027</strong> (click to fold)</summary>
+
+What is inside changes each year.
+
+- Ocean opener: floats
+- Task 1: seagrass, green crabs and the seafloor observatory
+
+{% include season-2027/session-1.md %}
+
+</details>
+
+---
+
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
-- [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
-- [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
 - [Buoyancy organizer]({{ '/scout-curriculum/buoyancy-organizer/' | relative_url }}), front and back, one per student
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
@@ -30,16 +77,15 @@ Do not print these.
 | When | Deck | Slides |
 |---|---|---|
 | Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
-| Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}) | 1 to 8, 14, 15 |
+| Setup | [Workspace and workmanship]({{ '/scout-curriculum/workspace-slides/' | relative_url }}) | All |
 | Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
-| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | 1 to 11 |
-| Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) | 1 to 9 |
-| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}), the two worked examples | 12 and 13 |
-| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) | 14 to 18 |
+| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-11) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | 1 to 11 |
+| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=12,13), the two worked examples | 12 and 13 |
+| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=14-18) | 14 to 18 |
 
 ## Have ready
 
-- The two ROVs in their boxes, control boxes, 12 V supply on a GFCI outlet
+- Your ROVs in their boxes, with control boxes and a 12 V supply on a GFCI outlet. This session assumes at least one simple ROV is already built (a PVC frame with motors is enough)
 - The outside tank, checked
 - Two tables per team, with the wheels to lock marked
 - A binder per team and colored pens, one color per student
@@ -60,12 +106,12 @@ Times are a guide. Keep the order.
 | About | Block | What happens |
 |---|---|---|
 | 25 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
-| 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}), organizer page 1 |
+| 20 min | Ocean opener | This season's topic (see This season, above) |
 | 15 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 30 min | Measure | Part 2 and the table. Groups take different parts and share results. |
 | 15 min | Break | |
 | 15 min | Table talk | First time: show the slides, go first yourself, then take volunteers. [Page and topics]({{ '/scout-curriculum/table-talk/' | relative_url }}) |
-| 35 min | Task 1 | [Task 1 Scout slides]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) with the organizer, then each group teaches its part. |
+| 35 min | A task from the manual | This season's first task (see This season, above). Each group reads one part and teaches it. |
 | 20 min | Predict again | Count the parts on a robot and fill out the table. |
 | 40 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
 | 25 min | Retro and clean up | Each team fills in its retro, then runs the card. Checker first, then the parent. |
@@ -90,25 +136,13 @@ Times are a guide. Keep the order.
 
 **Predictions.** Do not correct them before the water test. A wrong prediction with a reason is the useful one.
 
-**Float opener.** Twenty minutes is slides 1 to 8, then 14 and 15. Use the PAUSE bars with page 1 of the float organizer: parts 1 to 3 match slides 1 to 8. Collect it and hand it back in session 4 for page 2. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
-
-**Task 1.** Slides 1 to 4 are the ocean story. At slides 6 and 7 they fill in the points. Skip the team talk and exit ticket (slides 10 and 11); the organizer and the retro cover them. Then give each group one part of page 2 to read in the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), printed pages 20 to 22, and explain standing up:
-
-| Part | Steps |
-|---|---|
-| Seagrass | Collect the seagrass, plant the seedlings |
-| Green crabs | Deploy the new trap, return the old one |
-| Seafloor observatory | Node, sensor, connection |
-
-With two teams, the parent or you read the third part with whoever finishes first. Keep the unanswered questions for session 4. Scoring across all tasks and safety inspection move to session 2.
+**Reading a task.** Give each group one part to read in this year's manual, then have them explain it standing up. Keep the unanswered questions for session 4.
 
 **A new student.** Safety talk first, then a job on the card and a returning student to teach it.
 
 **If you run long**, cut the second water test, not the clean up.
 
 ## Answer key
-
-**Organizer.** Seagrass: collect 10 (5 each), plant 10 (5 per square). Crab trap: deploy 5, return 5. Observatory: node 10, sensor 5, connect 5. Task 1 total 50. (2027 SCOUT Manual, pp. 20 to 22.)
 
 Every PVC part is the same plastic, so weight divided by volume should be close to 1.45 for each. A part far from that was measured wrong or is not the same PVC. Rebar should be near 7.85.
 
@@ -120,7 +154,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 
 | AngelFish item | What it is | When |
 |---|---|---|
-| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Skip the laser slides: Scouts may not use lasers |
+| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Check the laser slides against This season, above |
 | [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
 | [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Instead of our buoyancy slides, with [its organizer]({{ '/scout-curriculum/buoyancy-organizer-seamate/' | relative_url }}) |
 
@@ -128,10 +162,6 @@ No AngelFish video fits this session: theirs are about building the kit, not pre
 
 ## References
 
-### For students
-
-- [Seagrass]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}), [Green Crab]({{ '/rov2027/task-1-european-green-crab/' | relative_url }}) and [Deep Sea Relay]({{ '/rov2027/task-1-deep-sea-relay/' | relative_url }}) lessons
-- [Floats lesson]({{ '/rov2027/task-3-robots-that-watch-the-ocean/' | relative_url }})
 
 ### For teachers
 
@@ -140,6 +170,5 @@ No AngelFish video fits this session: theirs are about building the kit, not pre
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition), the buoyancy, stability and ballast chapter
 - [How to Get a Team Started](https://docs.google.com/presentation/d/e/2PACX-1vSRLerTRTqIqNuLh1LyRupOuqgAKxFCaHuACFYmSPNw8HRB9vDzBJLCwLT-rIoRTt-GruDI7zj8ccSC/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/team-started/' | relative_url }})) (SeaMATE slides)
 - [Tools and ROVs in a middle school classroom](https://vimeo.com/431246321/7b77439737) (video, 23 minutes)
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 20 to 22 (Task 1) and 33 to 36 (safety)
 - [Safety inspection sheet](https://drive.google.com/file/d/1iimtXa2Z9BTaMtp9ifOo8pDvF-XEsSq6/view?usp=sharing) (MATE; check it against this year's manual)
 
