@@ -136,13 +136,17 @@ First example: `scout-curriculum/safety-workbook.html`.
 **Length.** As long as the skill needs; the two page limit does not apply to workbooks (the author, 2026-12-27). Print
 front and back, so end on an even page. Check for clipping with a headless print-to-PDF.
 
-**Shape.** Name, team, date started. A short note: filling it in does not earn a skill, the teacher signs only when they
-see it done. Numbered requirements, easiest first, each with space and a "Show me" line with date and initials. A star
-item for teaching someone with EDGE. A line for an adult at home.
+**Shape.** Name and date started (no team: teams may not be set). A short note: filling it in does not earn a skill, a
+mentor signs after seeing it done. **About four numbered sections**, easiest first, each with one "Show a mentor" line
+that covers several checklist lines (the author: too many sign-offs and sections otherwise). Any mentor can sign. A
+star item for teaching someone with EDGE. A line for an adult at home.
+
+**Binders.** Printed on both sides and hole punched: the left page of each sheet has a wider inside margin
+(`.sheet.odd` / `.sheet.even`). Do the same on any two sided Scout printable.
 
 **Kinds of question, mix at least five:**
 - **Explain or describe** in your own words, ideally to a named person ("explain to an adult why...").
-- **Show or demonstrate**: done in front of the teacher, not on paper.
+- **Show or demonstrate**: done in front of a mentor, not on paper.
 - **Find out**: read a manual page, or ask a trusted source and write down which.
 - **Look around**: inspect a room or a robot with a short checklist, list what you found and how to fix it.
 - **Hazards**: for each, how to spot it, how to prevent it, what to do if it happens.

@@ -8,6 +8,8 @@ Claude's wording of the plan worked out with Eric, 2026-12-26 and 27. Sessions 1
 
 **Draft.** Nine sessions of about four hours. Every session has setup and clean-up, an ocean opener, a manual block, hands-on work, table talk and a team retro.
 
+[Skills and materials]({{ '/scout-curriculum/skills/' | relative_url }}) lists the checklist, workbooks, slides and organizers by skill.
+
 ## The first five
 
 | | 1. Predict and test | 2. Electricity and power wire | 3. Motor control and connections | 4. Requirements and design | 5. Build and diagram |
