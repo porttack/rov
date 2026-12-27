@@ -5,11 +5,11 @@ permalink: /scout-curriculum/table-talk/
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: table talk every session, about one minute, as practice; the effort matters more than the topic.
-Claude's words: our version of the rules, the audience jobs and all 50 topics. Toastmasters facts are from the linked pages, read as search summaries on 2026-12-27; click through before relying on them. "Table Topics" is Toastmasters' name. -->
+Claude's words: our version of the rules, the audience jobs and all 50 topics. Toastmasters facts are from the linked pages, read as search summaries on 2026-12-27; click through before relying on them. "Table Topics" is Toastmasters' name. "Watch for" and the praise, one idea, praise pattern are paraphrased from two club evaluation guides Eric saved (one by Sarah Tennent, Otumoetai Toastmasters, 2008; one unsigned). No Toastmasters logo: their policy asks for written permission. -->
 
 Table talk is a short speech with no preparation. You get a topic, you stand up and you talk. It is practice for explaining our robot to a judge. The topic does not matter much. Standing up and trying does.
 
-[Slides]({{ '/scout-curriculum/table-talk-slides/' | relative_url }})
+[Slides]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}). The idea comes from Toastmasters, who call it [Table Topics](https://www.toastmasters.org/membership/club-meeting-roles/table-topics-speaker).
 
 ## How we do it
 
@@ -29,7 +29,18 @@ One pass is allowed. Then you go first next time.
 | Timer | Hold up green, yellow and red. |
 | Kind note | Name one thing the speaker did well. "You looked at us." "You had a good ending." |
 
-Later in the season, a speaker who asks can also get one suggestion, and someone can count "um" and "like" for them. Nobody gets counted without asking.
+Later in the season, a speaker who asks can get more: something that worked, one thing to try next time, then something else that worked. Keep it to 30 seconds. Someone can also count "um" and "like" for them. Nobody gets counted without asking.
+
+### Watch for
+
+Pick one or two, not all of them. Say what you saw and heard, not whether the speaker's answer was right.
+
+| Look at | Ask yourself |
+|---|---|
+| Body | Did they look at us? What did their hands and face do? |
+| Voice | Could we hear? Did the voice change, or stay flat? |
+| Shape | Was there a start, a middle and an ending? |
+| Words | Was there a word or a picture you remember? |
 
 ## For the leader
 
@@ -40,7 +51,7 @@ Later in the season, a speaker who asks can also get one suggestion, and someone
 
 ## Where it comes from
 
-This is [Table Topics](https://www.toastmasters.org/membership/club-meeting-roles/table-topics-speaker) from Toastmasters. Adult clubs usually give speakers one to two minutes, with signals from a [timer](https://www.toastmasters.org/membership/club-meeting-roles/timer), an [Ah-Counter](https://www.toastmasters.org/membership/club-meeting-roles/ah-counter) who listens for filler words and sometimes a vote for best speaker. Feedback is usually a [summary for the group](https://ccdn.toastmasters.org/medias/files/department-documents/club-documents/online-attendance/1312-master-your-meetings_2021.pdf), not a critique of each person. Ours is shorter and gentler.
+This is [Table Topics](https://www.toastmasters.org/membership/club-meeting-roles/table-topics-speaker) from Toastmasters. Adult clubs usually give speakers one to two minutes, with signals from a [timer](https://www.toastmasters.org/membership/club-meeting-roles/timer), an [Ah-Counter](https://www.toastmasters.org/membership/club-meeting-roles/ah-counter) who listens for filler words and sometimes a vote for best speaker. Some clubs have an evaluator give each speaker about 30 seconds of feedback. Toastmasters describes a [summary for the group](https://ccdn.toastmasters.org/medias/files/department-documents/club-documents/online-attendance/1312-master-your-meetings_2021.pdf). Ours is shorter and gentler.
 
 ## Fifty topics
 
