@@ -4,7 +4,7 @@ title: "Scout session 2: electricity and the power wire"
 permalink: /scout-curriculum/session-2/
 ---
 <!-- DRAFT NOTES, delete before publishing.
-Eric's words and choices: 4 hour sessions; ocean material every class; dig into the manual; duty card, team retro, one minute table talk; Scouts do not need to solder with an iron; only Eric signs skills.
+Eric's words and choices: 4 hour sessions; ocean material every class; dig into the manual; duty card, team retro, one minute table talk; Scouts do not need to solder with an iron; only Eric signs checks.
 Claude's words: all wording, timing, the meter and power wire checks, table talk prompts and supply list. Not taught.
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 4, 33-41). SeaMATE decks are linked, not copied; only their text was read.
 To check: what your kits already include (fuse, holder, Powerpoles); that your meters have a continuity beep; try the power wire once yourself before class.
@@ -12,12 +12,12 @@ To do: standards, date. -->
 
 **Learning goals.** Students can take a voltage reading and a continuity check, say what a fuse protects, make a motor run both ways with a switch, and make a power wire that passes a check.
 
-This session teaches two things: skills and this season's competition.
+This session teaches two things: competencies and this season's competition.
 
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong></summary>
+<summary><strong>1. Competencies</strong></summary>
 
-These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **3. Electrical and wiring**
 

@@ -128,7 +128,7 @@ Open concerns and where they are: `todo.md`.
 
 ## Skill workbooks (work a student can do outside class)
 
-One per skill on `scout-curriculum/skills-checklist.html`, modeled on the general idea of Scout merit badge workbooks
+One per competency on `scout-curriculum/skills-checklist.html`, modeled on the general idea of Scout merit badge workbooks
 (looked at 2026-12-27: http://usscouts.org/mb/worksheets/list.asp). Those are copyrighted by the U.S. Scouting Service
 Project and the requirements by BSA: **never copy their wording, requirements or layout files**. Write our own.
 First example: `scout-curriculum/workmanship-workbook.html`.
@@ -166,12 +166,16 @@ come from a source the student looks up, not from us. The sheet does not ask the
 
 ## Scout: general material and the season
 
+**Words (the author, 2026-12-27).** **MATE skills** are MATE's nine ROV and nine employability skills. **Competencies**
+are our ten. **Checks** are the lines a mentor watches and dates. Do not call ours "skills". Page addresses keep the old
+names (`/scout-curriculum/skills/`, `/skills-checklist/`).
+
 The Scout sessions, skills and workbooks are meant to be used again next year. Keep what belongs to one season (tasks, props,
 theme slides and organizers) apart from the general skill material, and put it in the year column on
 `scout-curriculum/skills.md`. There, "Slides" means the author's own decks and "MATE slides" means SeaMATE and AngelFish
 decks (the author, 2026-12-27).
 Each session plan (`session-N.md`) is written to work any year; its ocean opener, tasks, manual pages, rule limits and their
-answers are in `_includes/season-2027/session-N.md`, which the plan includes, so it still reads as one page. Each plan opens with "1. Skills" (lines quoted exactly from the skills checklist; change both together; the skills deck `competency-slides.html` repeats the skills page's lines, so change it too) and "2. This season". Ocean and mission lines go under the season. A session link to our own deck carries the slides to show (`?slides=1-8,14`). A new season gets a new folder, and no 2027 fact goes back into a plan.
+answers are in `_includes/season-2027/session-N.md`, which the plan includes, so it still reads as one page. Each plan opens with "1. Skills" (lines quoted exactly from the skills checklist; change both together; the skills deck `competency-slides.html` repeats the skills page's lines, so change it too; each line carries one MATE icon tag, on the skills page and the checklist, and the private gradebook's MATE map counts those tags) and "2. This season". Ocean and mission lines go under the season. A session link to our own deck carries the slides to show (`?slides=1-8,14`). A new season gets a new folder, and no 2027 fact goes back into a plan.
 
 ## Privacy
 

@@ -12,12 +12,12 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 **Learning goals.** Students can set up and clean up the work area without being walked through it. They can say why something floats or sinks, measure the volume of a part, and compare a prediction with what happened.
 
-This session teaches two things: skills and this season's competition.
+This session teaches two things: competencies and this season's competition.
 
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong></summary>
+<summary><strong>1. Competencies</strong></summary>
 
-These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **8. Teamwork and organization**
 
@@ -62,7 +62,7 @@ What is inside changes each year.
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
-- [Skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), one per student, for the binder
+- [Competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), one per student, for the binder
 
 ## Slides to show
 

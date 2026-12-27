@@ -12,12 +12,12 @@ To do: standards, date. -->
 
 **Learning goals.** Students can draw a diagram of their own wiring with a fuse on it, build and wire to their plan, check their robot against the safety rules, and power it up dry.
 
-This session teaches two things: skills and this season's competition.
+This session teaches two things: competencies and this season's competition.
 
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong></summary>
+<summary><strong>1. Competencies</strong></summary>
 
-These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **9. Communication and documentation**
 

@@ -1,4 +1,4 @@
-**Goals to sign this season** (Ocean and mission, on the skills checklist)
+**Goals to sign this season** (Ocean and mission, on the competency checklist)
 
 - ● Name this season's tasks and what each is about
 - ● Say the ocean problem behind one task

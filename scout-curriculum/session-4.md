@@ -12,12 +12,12 @@ To do: standards, date. -->
 
 **Learning goals.** Students can turn pages of the manual into a list of requirements, compare more than one idea against that list, and choose one and say why.
 
-This session teaches two things: skills and this season's competition.
+This session teaches two things: competencies and this season's competition.
 
 <details open markdown="1" id="skills-today">
-<summary><strong>1. Skills</strong></summary>
+<summary><strong>1. Competencies</strong></summary>
 
-These lines come from the [skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a line when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **2. Engineering process**
 
