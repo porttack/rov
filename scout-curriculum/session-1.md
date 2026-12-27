@@ -16,7 +16,7 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
-- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, three-hole punched for the binder
+- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched for the binder
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
 
 ## Have ready
@@ -41,7 +41,7 @@ Times are a guide. Keep the order.
 
 | About | Block | What happens |
 |---|---|---|
-| 30 min | Setup routine | Walk through the card. Each team names a checker, moves its tables and gets tools out, then does it again for speed. |
+| 30 min | Setup routine | Walk through the card. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
 | 20 min | Ocean opener | [The Problems Behind the Tasks]({{ '/rov2027/start-ocean-problems/' | relative_url }}), [slides]({{ '/rov2027/ocean-problems-slides/' | relative_url }}) |
 | 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 45 min | Measure | Part 2 and the table. Groups take different parts and share results. |
@@ -53,7 +53,7 @@ Times are a guide. Keep the order.
 
 ## Facilitator notes
 
-**Setup and clean-up.** Teach it once, properly, today. Every team does every item. The team checker looks first, then the parent asks the checker. After that, ask "what is left on your card?" and wait. A different checker each session.
+**Setup and clean-up.** Teach it once, properly, today. Every team has every duty, and every student has at least one. The team checker looks first, then the parent asks the checker. After that, ask "what is left on your card?" and wait. A different checker each session. Keep the other duties the same long enough to get good at them.
 
 **About every hour** call a reset: unused tools away, and a look around the tables and the tank.
 
