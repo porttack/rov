@@ -126,6 +126,38 @@ not giving the answer, because they still choose, build and implement it. Applie
 Docking, Technical Difficulties, Mid-water and Float Lab pages the same day. The syringe and pump wording was removed from the turbidity pages.
 Open concerns and where they are: `todo.md`.
 
+## Skill workbooks (work a student can do outside class)
+
+One per skill on `scout-curriculum/skills-checklist.html`, modeled on the general idea of Scout merit badge workbooks
+(looked at 2026-12-27: http://usscouts.org/mb/worksheets/list.asp). Those are copyrighted by the U.S. Scouting Service
+Project and the requirements by BSA: **never copy their wording, requirements or layout files**. Write our own.
+First example: `scout-curriculum/safety-workbook.html`.
+
+**Length.** As long as the skill needs; the two page limit does not apply to workbooks (the author, 2026-12-27). Print
+front and back, so end on an even page. Check for clipping with a headless print-to-PDF.
+
+**Shape.** Name, team, date started. A short note: filling it in does not earn a skill, the teacher signs only when they
+see it done. Numbered requirements, easiest first, each with space and a "Show me" line with date and initials. A star
+item for teaching someone with EDGE. A line for an adult at home.
+
+**Kinds of question, mix at least five:**
+- **Explain or describe** in your own words, ideally to a named person ("explain to an adult why...").
+- **Show or demonstrate**: done in front of the teacher, not on paper.
+- **Find out**: read a manual page, or ask a trusted source and write down which.
+- **Look around**: inspect a room or a robot with a short checklist, list what you found and how to fix it.
+- **Hazards**: for each, how to spot it, how to prevent it, what to do if it happens.
+- **Draw a plan or diagram** of something real (a room, a pool deck, a circuit).
+- **Define terms** in your own words, a few, not a long list.
+- **Keep a log** over several days or sessions, then say what it showed.
+- **Ask someone**: a short interview with an adult who uses the skill, then retell it.
+- **Do ONE of these**: give a choice of two or three, so students who dislike writing can draw, build or present.
+- **Make or plan** something small, and say what you would change.
+
+**Rules.** Give writing room in proportion to the answer. Do not print answers. Cite manual pages. Nothing risky at home:
+no cutting, soldering, opening or plugging in without the teacher; say so on the page. The mentor line still applies: a
+workbook asks students for their ideas and never supplies a design for a competition task. First aid and safety facts
+come from a source the student names, not from us. No personal or family details the student would not want collected.
+
 ## Privacy
 
 `privacy.md` (`/privacy/`) says what this site loads and stores: nothing stored in the browser, no cookies, forms or
@@ -172,7 +204,7 @@ and mains-adjacent power near teenagers is the real risk, not a syntax error.
 - Slide decks support the arrow keys, space and **a left or right swipe** on a touch screen. The down arrow (the "More" slides) is for rare extras: use it sparingly, and not at all in a deck a class will run start to finish. Do not hide something a student needs behind it. Keep these behaviours when copying a deck.
 - Slides are one self-contained page: big type, few words, speaker notes
   hidden by default and in the `?outline=1` print view. Printables are US
-  letter, two pages at most, name/period/date at the top, answer key kept off
+  letter, two pages at most (skill workbooks excepted, see below), name/period/date at the top, answer key kept off
   the student sheet. Check page counts with a headless print-to-PDF.
 
 ## Local

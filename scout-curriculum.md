@@ -13,6 +13,7 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material.
 - [What you will learn]({{ '/scout-curriculum/competency-slides/' | relative_url }}) (slides)
 - [EDGE: how we learn and teach]({{ '/scout-curriculum/edge-slides/' | relative_url }}) (slides)
 - [Skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}) (two pages, front and back)
+- [Safety and workmanship workbook]({{ '/scout-curriculum/safety-workbook/' | relative_url }}): work you can do outside class
 
 ## Lessons
 
