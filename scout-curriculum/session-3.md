@@ -101,21 +101,30 @@ Tell students these can be signed today. Pick a few to watch closely.
 
 **If you run long**, move the claws to session 4. Keep the bench, the seal test and the clean up.
 
-## References
+## AngelFish slides and videos
 
-SeaMATE and MATE slides and videos are linked, not copied. The library pages hold the slide text and a link to the original. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+
+| AngelFish item | What it is | When |
+|---|---|---|
+| [Basic Electrical Troubleshooting - AngelFish](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) | Slides, 19 | Teacher preparation for the bench |
+| [Tracing Voltage through the AngelFish ROV](https://docs.google.com/presentation/d/e/2PACX-1vSh6ZvZqiBwSFxakRX8xcAEMhnHJlqfrmDLYztcvP94ZT4adHUYwgkqycv0LsUaVdbqfLYQSk_DmmxJ/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/tracing-voltage/' | relative_url }})) | Slides, 34 | A fast group, or a fault you cannot find |
+| [Connecting the Motors to the Tether](https://docs.google.com/presentation/d/e/2PACX-1vTJMsGfYnWx4QH8q5Sg8o6aLhdxq6IPWusgLCA6ziR-BCOlPEpxhUcy_I1Q0me2z695SPmfjyQyBKzr/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/motors/' | relative_url }})) | Slides, 11 | Joining motor wires to the tether |
+| [Connecting the Tether to the Motors Using Solder & Seal](https://vimeo.com/461893184/42e3287260) | Video, 8 min | Teacher preparation |
+| [AngelFish Testing the Wires 1](https://vimeo.com/448325280/a9d8914f08) | Video, 2 min | Seal and strain relief |
+| [AngelFish Adding the Strain Relief](https://vimeo.com/448328432/f7eab0aeb0) | Video, 2 min | After students have tried their own |
+
+The AngelFish control box uses switches, so none of it teaches motor controllers. Their pneumatics videos are left out because Scouts may not pressurize a system (p. 41).
+
+## References
 
 ### For students
 
 - [Pulse width modulation](https://learn.sparkfun.com/tutorials/pulse-width-modulation) (SparkFun)
 - [Hobby servo tutorial](https://learn.sparkfun.com/tutorials/hobby-servo-tutorial) (SparkFun), for the pulses many motor controllers listen for
 - [Solder and seal connectors](https://vimeo.com/432665477/5303c66233) (video, 4 minutes)
-- [Testing the wires](https://vimeo.com/448325280/a9d8914f08) (MATE video, 2 minutes)
-- [Adding the strain relief](https://vimeo.com/448328432/f7eab0aeb0) (MATE video, 2 minutes). Show it after students have tried their own.
 
 ### For teachers
 
-- [Basic Electrical Troubleshooting]({{ '/rovmate/decks/troubleshooting/' | relative_url }}) (SeaMATE slides)
-- [Connecting the Motors to the Tether]({{ '/rovmate/decks/motors/' | relative_url }}) (SeaMATE slides)
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 23 to 26 and 38 to 42

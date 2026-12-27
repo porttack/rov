@@ -108,15 +108,22 @@ Every PVC part is the same plastic, so weight divided by volume should be close 
 
 A robot with volume larger than weight should float. Slightly positive is the target. The table ignores the tether and anything not listed, so a small miss is expected. Students should name what was left out.
 
-## References
+## AngelFish slides and videos
 
-SeaMATE and MATE slides and videos are linked, not copied. The library pages hold the slide text and a link to the original. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+
+| AngelFish item | What it is | When |
+|---|---|---|
+| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Skip the laser slides: Scouts may not use lasers |
+| [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
+| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | After the water test, to explain what they saw |
+
+No AngelFish video fits this session: theirs are about building the kit, not predicting and measuring.
+
+## References
 
 ### For students
 
-- [ROV Buoyancy]({{ '/rovmate/decks/buoyancy/' | relative_url }}) (SeaMATE slides)
-- [ROV 101 and ROV Design]({{ '/rovmate/decks/rov-101/' | relative_url }}) (SeaMATE slides)
-- [General ROV Safety]({{ '/rovmate/decks/safety/' | relative_url }}) (SeaMATE slides). Its laser slides do not apply: Scouts may not use lasers.
 - [Seagrass]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}), [Green Crab]({{ '/rov2027/task-1-european-green-crab/' | relative_url }}) and [Deep Sea Relay]({{ '/rov2027/task-1-deep-sea-relay/' | relative_url }}) lessons
 - [Floats lesson]({{ '/rov2027/task-3-robots-that-watch-the-ocean/' | relative_url }})
 

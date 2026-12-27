@@ -100,6 +100,19 @@ Tell students these can be signed today. Pick a few to watch closely.
 
 **If you run long**, move size and weight to session 5. Keep the requirements list, the choice and the clean up.
 
+## AngelFish slides and videos
+
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+
+| AngelFish item | What it is | When |
+|---|---|---|
+| [Engineering Design Cycle using ROV-in-a-Bag](https://docs.google.com/presentation/d/e/2PACX-1vR2zC5RxtUg13vx2wP84HR24IzYwO7zUk5VVTOMHXTxFHyu6C4mcNzfu4f9KytDRPN17mQ0IZYfiBCS/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/design-cycle/' | relative_url }})) | Slides, 11 | Teacher preparation for comparing ideas |
+| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Size and weight |
+| [Frame Design and Stability](https://docs.google.com/presentation/d/e/2PACX-1vSffc-Ry8QU5q7gabHA6e3FSUMEkl_09iVJbXNn2jz9ia_XnmPqsz7COa4TASiny7JltSryPfrFJzyp/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/frame-design/' | relative_url }})) | Slides, 11 | A team that is choosing a frame change |
+| [Non-moving manipulators](https://docs.google.com/presentation/d/e/2PACX-1vRube8jdLRyscQ8cweQ8whOS7EifC_AGWU4ei0gcsO_uTg-C2TisNBwsFD_eYg6dPi_KNwHzBGiXUza/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/manipulators/' | relative_url }})) | Slides, 7 | After students have sketched their own ideas, not before |
+
+No AngelFish video fits this session, and MATE's kit material has nothing on floats.
+
 ## References
 
 ### For students
@@ -110,6 +123,4 @@ Tell students these can be signed today. Pick a few to watch closely.
 ### For teachers
 
 - [Float Lab lesson plan]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }})
-- [ROV Buoyancy]({{ '/rovmate/decks/buoyancy/' | relative_url }}) (SeaMATE slides)
-- [Engineering Design Cycle using ROV-in-a-Bag]({{ '/rovmate/decks/design-cycle/' | relative_url }}) (SeaMATE slides)
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 26 to 31 and 38

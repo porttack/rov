@@ -88,27 +88,39 @@ Tell students these can be signed today. Pick a few to watch closely.
 
 **If you run long**, move the reversing switch to session 3. Keep the power wire and the clean up.
 
-## References
+## AngelFish slides and videos
 
-SeaMATE and MATE slides and videos are linked, not copied. The library pages hold the slide text and a link to the original. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+
+| AngelFish item | What it is | When |
+|---|---|---|
+| [Using Tools](https://docs.google.com/presentation/d/e/2PACX-1vTz2gy1EM5KywYZAYCEVm7QutNrZU6HP49_3BI0sFHpMZAN_3QncOkCnGPsJsaAD_XWX3cvfUo7j5oO/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/using-tools/' | relative_url }})) | Slides, 10 | Before anyone picks up a stripper or crimper |
+| [Using Manual Wire Strippers](https://vimeo.com/861799434) | Video, 3 min | Power wire |
+| [Using Automatic Wire Strippers](https://vimeo.com/861793509) | Video, 3 min | Power wire, if you have them |
+| [Using A Ratcheting Crimper](https://vimeo.com/862611651) | Video, 3 min | Before the first crimp |
+| [Multi-meter Basics](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/multimeter/' | relative_url }})) | Slides, 17 | Short lesson |
+| [Testing Voltage in a Simple Circuit](https://vimeo.com/434126629/397cb0c747) | Video, 6 min | Teacher preparation for the meter stations |
+| [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/switches/' | relative_url }})) | Slides, 4 | Reversing switch, after their own drawing |
+| [ROV Building Tutorial 2A -- Basic Circuitry with DPDT Switch](https://vimeo.com/64323120) | Video, 2 min | Reversing switch |
+| [ROV Building Tutorial 2B -- Wiring a Motor to Run in Forward or Reverse](https://vimeo.com/64335287) | Video, 5 min | Reversing switch, after they have tried |
+| [Testing a DPDT Switch](https://vimeo.com/434128340/0d80151bfc) | Video, 3 min | A group whose switch does nothing |
+| [Solder & Seal Connectors](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | Slides, 7 | Practice joint |
+| [Solder and Seal Connectors 2020](https://vimeo.com/432665477/5303c66233) | Video, 4 min | Practice joint |
+| [Creating your ROV’s power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/power-wire/' | relative_url }})) | Slides, 9 | Power wire |
+| [AF PF Creating Your Power Cord](https://vimeo.com/462390014/cbb8b0ef04) | Video, 4 min | Power wire |
+| [AF PF Testing the Power Cord](https://vimeo.com/462391297/5dabc04d89) | Video, 2 min | Before your check |
+
+Check the videos' fuse and wire steps against this year's rules before students copy them.
+
+## References
 
 ### For students
 
-- [Multi-meter Basics]({{ '/rovmate/decks/multimeter/' | relative_url }}) (SeaMATE slides)
 - [How to use a multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter) (SparkFun)
-- [Manual wire stripper](https://vimeo.com/861799434) (video, 3 minutes)
-- [Automatic wire stripper](https://vimeo.com/861793509) (video, 3 minutes)
-- [Ratcheting crimper](https://vimeo.com/862611651) (video, 3 minutes)
-- [Switch circuit basics](https://vimeo.com/64323120) (video, 2 minutes)
-- [Wiring a motor to run both ways](https://vimeo.com/64335287) (video, 5 minutes). Show it after students have tried their own.
-- [Solder and seal connectors](https://vimeo.com/432665477/5303c66233) (video, 4 minutes)
-- [Creating your power cord](https://vimeo.com/462390014/cbb8b0ef04) (video, 4 minutes)
-- [Testing the power cord](https://vimeo.com/462391297/5dabc04d89) (video, 3 minutes)
 
 ### For teachers
 
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
-- [Using Tools]({{ '/rovmate/decks/using-tools/' | relative_url }}) (SeaMATE slides)
 - [How switches work, activity sheet](https://drive.google.com/file/d/1b_aHAsLm3WsjQszky5UzwLZeWB1Z5ijd/view?usp=sharing) (MATE)
 - [Basic Electrical Troubleshooting]({{ '/rovmate/decks/troubleshooting/' | relative_url }}) (SeaMATE slides), to read before session 3
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition)
