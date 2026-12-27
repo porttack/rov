@@ -122,5 +122,6 @@ No AngelFish video fits this session, and MATE's kit material has nothing on flo
 
 ### For teachers
 
+- [Buoyancy teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}), a refresher before the size and weight block
 - [Float Lab lesson plan]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }})
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 26 to 31 and 38

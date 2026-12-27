@@ -17,6 +17,7 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
 - [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
 - [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
+- [Buoyancy organizer]({{ '/scout-curriculum/buoyancy-organizer/' | relative_url }}), front and back, one per student
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
@@ -31,7 +32,10 @@ Do not print these.
 | Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
 | Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}) | 1 to 8, 14, 15 |
 | Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
+| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | 1 to 11 |
 | Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) | 1 to 9 |
+| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}), the two worked examples | 12 and 13 |
+| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) | 14 to 18 |
 
 ## Have ready
 
@@ -82,6 +86,8 @@ Times are a guide. Keep the order.
 
 **Measuring volume.** Put a cup of water on the scale and zero it. Hang the part on a thread so it is fully under and touches nothing. The reading in grams is the volume in cm³. Tilt fittings to let air out. Push foam under with a toothpick. Five identical parts at once, divided by five, hides less error than one.
 
+**Buoyancy refresher.** Before class, read the [buoyancy teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}): the idea in plain words, likely questions and answers.
+
 **Predictions.** Do not correct them before the water test. A wrong prediction with a reason is the useful one.
 
 **Float opener.** Twenty minutes is slides 1 to 8, then 14 and 15. Use the PAUSE bars with page 1 of the float organizer: parts 1 to 3 match slides 1 to 8. Collect it and hand it back in session 4 for page 2. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
@@ -116,7 +122,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 |---|---|---|
 | [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Skip the laser slides: Scouts may not use lasers |
 | [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
-| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | After the water test, to explain what they saw |
+| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Instead of our buoyancy slides, with [its organizer]({{ '/scout-curriculum/buoyancy-organizer-seamate/' | relative_url }}) |
 
 No AngelFish video fits this session: theirs are about building the kit, not predicting and measuring.
 
@@ -129,6 +135,7 @@ No AngelFish video fits this session: theirs are about building the kit, not pre
 
 ### For teachers
 
+- [Buoyancy teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}), a refresher before class
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition), the buoyancy, stability and ballast chapter
 - [How to Get a Team Started](https://docs.google.com/presentation/d/e/2PACX-1vSRLerTRTqIqNuLh1LyRupOuqgAKxFCaHuACFYmSPNw8HRB9vDzBJLCwLT-rIoRTt-GruDI7zj8ccSC/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/team-started/' | relative_url }})) (SeaMATE slides)
