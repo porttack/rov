@@ -30,6 +30,8 @@ Core is what a Scout should get to. Stretch is for those ready for more.
 
 ## The first sessions
 
+Slides: [What you will learn]({{ '/scout-curriculum/competency-slides/' | relative_url }}) (students and families), [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}).
+
 Four hours each. [Session 1 lesson plan]({{ '/scout-curriculum/session-1/' | relative_url }}).
 
 | | 1. Predict and test | 2. Electricity and power wire | 3. Motor control and connections | 4. Requirements and design | 5. Build and diagram |

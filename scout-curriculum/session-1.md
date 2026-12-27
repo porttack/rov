@@ -16,6 +16,7 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
 - [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
+- [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}), shown inside the setup routine
 - [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched for the binder
@@ -43,7 +44,7 @@ Times are a guide. Keep the order.
 
 | About | Block | What happens |
 |---|---|---|
-| 30 min | Setup routine | Walk through the card. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
+| 30 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
 | 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}), organizer page 1 |
 | 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 35 min | Measure | Part 2 and the table. Groups take different parts and share results. |
@@ -55,7 +56,7 @@ Times are a guide. Keep the order.
 
 ## Facilitator notes
 
-**Setup and clean-up.** Teach it once, properly, today. Every team has every duty, and every student has at least one. The team checker looks first, then the parent asks the checker. After that, ask "what is left on your card?" and wait. A different checker each session. Keep the other duties the same long enough to get good at them.
+**Setup and clean-up.** Teach it once, properly, today, in EDGE order: explain the card, demonstrate one duty, guide the teams through it, then enable them. Every team has every duty, and every student has at least one. The team checker looks first, then the parent asks the checker. After that, ask "what is left on your card?" and wait. A different checker each session. Keep the other duties the same long enough to get good at them.
 
 **About every hour** call a reset: unused tools away, and a look around the tables and the tank.
 
