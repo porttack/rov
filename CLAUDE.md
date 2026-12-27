@@ -153,6 +153,8 @@ item for teaching someone with EDGE. A line for an adult at home.
 - **Do ONE of these**: give a choice of two or three, so students who dislike writing can draw, build or present.
 - **Make or plan** something small, and say what you would change.
 
+**Links.** It will be printed, so say at the top which web address has the clickable version.
+
 **Rules.** Give writing room in proportion to the answer. Do not print answers. Cite manual pages. Nothing risky at home:
 no cutting, soldering, opening or plugging in without the teacher; say so on the page. The mentor line still applies: a
 workbook asks students for their ideas and never supplies a design for a competition task. First aid and safety facts

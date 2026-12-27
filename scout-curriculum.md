@@ -14,6 +14,7 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material.
 - [EDGE: how we learn and teach]({{ '/scout-curriculum/edge-slides/' | relative_url }}) (slides)
 - [Skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}) (two pages, front and back)
 - [Safety and workmanship workbook]({{ '/scout-curriculum/safety-workbook/' | relative_url }}): work you can do outside class
+- [Electricity and wiring workbook]({{ '/scout-curriculum/electricity-workbook/' | relative_url }})
 
 ## Lessons
 
