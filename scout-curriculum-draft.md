@@ -35,8 +35,8 @@ Four hours each. [Session 1 lesson plan]({{ '/scout-curriculum/session-1/' | rel
 | | 1. Predict and test | 2. Electricity and power wire | 3. Motor control and connections | 4. Requirements and design | 5. Build and diagram |
 |---|---|---|---|---|---|
 | **Goal** | Guess, measure, find out | Electricity they can measure | Variable speed, joints that survive water | Choose a design and say why | Frame, thrusters and tether together |
-| **Ocean opener** | Problems behind the tasks | Seagrass and cloudy water | Working in space | Floats and the water column | Green crab or midwater |
-| **Manual** | What it asks, how it scores | Task 1, power rules | Task 2, sealing, strain relief, fluid power | Task 3, one list of requirements | Documents, spec sheet, inspection |
+| **Ocean opener** | Floats | Seagrass and cloudy water | Working in space | Floats and the water column | Green crab or midwater |
+| **Manual** | Task 1 | Scoring, inspection, power rules | Task 2, sealing, strain relief, fluid power | Task 3, one list of requirements | Documents, spec sheet, inspection |
 | **Short lesson** | Weight, displaced water | Voltage, current, ground, fuse, meter | Motor controllers, PWM | Comparing alternatives | Reading and drawing a SID |
 | **Hands-on** | Setup routine, measure, water test | Meter stations, reversing switch, crimps, solder-shrink, power wire | Variable speed motor, seal, strain relief, claws | Sketch, test on props, buoyancy table | Build, wire, draw own SID |
 | **Extra** | Explain a missed prediction | Find a planted fault | Plot speed against stick position | Cartesian diver | Start the float |

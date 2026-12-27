@@ -36,7 +36,7 @@ Students can:
 
 ## Plan
 
-Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.Teach the deck for your class: the Scout and Ranger decks have the same shape, so the numbers match.
+Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scout class skips them. Minutes are the plan's; an engaged class takes longer, and a session of two to four hours has room for all of it.Teach the deck for your class. The Scout deck has three background slides (seagrass, green crab, seafloor cables) after slide 1, so add 3 to the numbers below after slide 1 when you teach Scout.
 
 | Slides | What | In the manual | Points: Scout / Ranger | Minutes |
 |---|---|---|---|---|

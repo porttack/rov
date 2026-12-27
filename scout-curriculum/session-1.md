@@ -15,6 +15,7 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
+- [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched for the binder
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
@@ -42,13 +43,13 @@ Times are a guide. Keep the order.
 | About | Block | What happens |
 |---|---|---|
 | 30 min | Setup routine | Walk through the card. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
-| 20 min | Ocean opener | [The Problems Behind the Tasks]({{ '/rov2027/start-ocean-problems/' | relative_url }}), [slides]({{ '/rov2027/ocean-problems-slides/' | relative_url }}) |
+| 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}) |
 | 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
-| 45 min | Measure | Part 2 and the table. Groups take different parts and share results. |
+| 35 min | Measure | Part 2 and the table. Groups take different parts and share results. |
 | 15 min | Break | |
+| 35 min | Task 1 | [Task 1 Scout slides]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) with the organizer, then each group teaches its part. |
 | 20 min | Predict again | Count the parts on a robot and fill out the table. |
-| 45 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
-| 20 min | Manual | Part 4. |
+| 40 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
 | 25 min | Retro and clean up | Each team fills in its retro, then runs the card. Checker first, then the parent. |
 
 ## Facilitator notes
@@ -69,23 +70,25 @@ Times are a guide. Keep the order.
 
 **Predictions.** Do not correct them before the water test. A wrong prediction with a reason is the useful one.
 
-**Manual.** Give each pair one piece of the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), to read and explain standing up:
+**Float opener.** Twenty minutes is slides 1 to 8, then 14 and 15. Talk through the PAUSE bars instead of using the float organizer. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
 
-| Piece | Printed pages |
+**Task 1.** Slides 1 to 4 are the ocean story. At slides 6 and 7 they fill in the points. Skip the team talk and exit ticket (slides 10 and 11); the organizer and the retro cover them. Then give each group one part of page 2 to read in the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), printed pages 20 to 22, and explain standing up:
+
+| Part | Steps |
 |---|---|
-| How points are scored | 4 |
-| Task 1 | 20 to 23 |
-| Task 2 | 23 to 26 |
-| Task 3, the float | 26 to 27 |
-| Safety and inspection | 33 to 36 |
+| Seagrass | Collect the seagrass, plant the seedlings |
+| Green crabs | Deploy the new trap, return the old one |
+| Seafloor observatory | Node, sensor, connection |
 
-Each pair answers three things: what scores, what is limited, what they still do not know. Keep the unanswered questions on a sheet for session 4.
+With two teams, the parent or you read the third part with whoever finishes first. Keep the unanswered questions for session 4. Scoring across all tasks and safety inspection move to session 2.
 
 **A new student.** Safety talk first, then a job on the card and a returning student to teach it.
 
 **If you run long**, cut the second water test, not the clean up.
 
 ## Answer key
+
+**Organizer.** Seagrass: collect 10 (5 each), plant 10 (5 per square). Crab trap: deploy 5, return 5. Observatory: node 10, sensor 5, connect 5. Task 1 total 50. (2027 SCOUT Manual, pp. 20 to 22.)
 
 Every PVC part is the same plastic, so weight divided by volume should be close to 1.45 for each. A part far from that was measured wrong or is not the same PVC. Rebar should be near 7.85.
 
