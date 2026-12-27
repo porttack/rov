@@ -383,6 +383,8 @@ permalink: /scout-curriculum/competency-slides/
   .skill-side h2 { font-size: 18px; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
   .skill-side p { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
   .skill-side img { width: 54px; height: 54px; flex: 0 0 auto; }
+  .stage.ours { border-left: 18px solid #6b3fa0; }
+  .stage.ours .kicker { color: #6b3fa0; }
   .skill-key { font-size: 20px; color: var(--muted); margin: 14px 0 0; }
   .stage.cover-stage { position: relative; padding: 0; overflow: hidden; color: #fff; }
   .cover-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
@@ -510,7 +512,7 @@ const SLIDES = [
   {
     "kind": "skills",
     "kicker": "Our competencies",
-    "title": "Ten things to get good at",
+    "title": "Our ten competencies",
     "skills": [
       [
         "Workmanship and workspace",
@@ -1299,7 +1301,7 @@ function Stage({ slide, aspect, index }) {
   }
   if (slide.kind === "skills") {
     return (
-      <div className={"stage compact " + arClass}>
+      <div className={"stage compact ours " + arClass}>
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <ol className="skill-list">{slide.skills.map(k => <li key={k[0]}><span>{k[0]}</span>{k[1].map(ic => <img key={ic[0]} src={iconSrc(ic)} alt={ic[1]} title={ic[1]} />)}</li>)}</ol>
@@ -1308,7 +1310,7 @@ function Stage({ slide, aspect, index }) {
   }
   if (slide.kind === "skill") {
     return (
-      <div className={"stage compact skill-stage " + arClass}>
+      <div className={"stage compact ours skill-stage " + arClass}>
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
         <div className="skill-cols">

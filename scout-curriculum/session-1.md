@@ -17,7 +17,7 @@ This session teaches two things: competencies and this season's competition.
 <details open markdown="1" id="skills-today">
 <summary><strong>1. Competencies</strong></summary>
 
-These checks come from the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **8. Teamwork and organization**
 
@@ -62,7 +62,7 @@ What is inside changes each year.
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
-- [Competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), one per student, for the binder
+- [Competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}), one per student, for the binder
 
 ## Slides to show
 

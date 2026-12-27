@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Scout competencies and materials"
-permalink: /scout-curriculum/skills/
+permalink: /scout-curriculum/competencies/
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: one table with icons and sub-skills; MATE material we lack shown in another color; workspace in place of safety in the skill name.
@@ -21,7 +21,7 @@ Icons are cropped from the 2027 SCOUT Manual, p. 3. Permission to reuse them has
 .legend{display:flex;flex-wrap:wrap;gap:40px} .legend p{margin:0 0 4px}
 .stack .ic{display:flex;white-space:normal;margin:4px 0;font-weight:normal}
 .stack{display:block;margin-top:8px} .stack.also{font-size:.85em;font-weight:normal;color:#555} .stack.also img{width:20px;height:20px}
-.skills .new,.key{background:#f3e3ff;color:#5b1a8a}
+.skills .new,.key{background:#fff3a3;color:#4d3d00}
 @media (max-width:700px){.skills,.skills tbody,.skills tr,.skills th,.skills td{display:block} .skills thead{display:none}}
 .hero{margin:0 0 24px}
 .hero img{display:block;width:100%;height:380px;object-fit:cover;object-position:center 48%;border-radius:12px}
@@ -31,9 +31,9 @@ Icons are cropped from the 2027 SCOUT Manual, p. 3. Permission to reuse them has
 .legend>div+div{background:#fdeee6}
 .legend h3{grid-column:1/-1}
 .legend .ic{white-space:normal;gap:10px} .legend .ic img{width:40px;height:40px;flex:0 0 auto}
-.skills thead th{background:#14537d;color:#fff;border-color:#14537d}
+.skills thead th{background:#6b3fa0;color:#fff;border-color:#6b3fa0}
 .skills img.tg{width:17px;height:17px;vertical-align:-3px}
-.skills tbody th{background:#f1f7fb}
+.skills tbody th{background:#f1eaf9}
 @media (max-width:700px){.legend{grid-template-columns:1fr} .hero img{height:220px}}
 </style>
 
@@ -42,7 +42,7 @@ Icons are cropped from the 2027 SCOUT Manual, p. 3. Permission to reuse them has
 <figcaption>Deep Discoverer. NOAA Office of Ocean Exploration and Research, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Deep_Discoverer_on_NOAA_Ship_Okeanos_Explorer.jpg">from Wikimedia Commons</a> (cropped).</figcaption>
 </figure>
 
-Draft. Start with the [competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}). ● is for every Scout. We teach ten competencies. Each is made of checks, the things a mentor watches you do. The small icon after a check is the one MATE skill it counts toward. <span class="key">Purple items come from MATE's skills or its manuals and are not in our checklist</span>; they are there to think about. Icons are MATE's (2027 SCOUT Manual, p. 3), and which go with each competency is our match. "Slides" are ours; "MATE slides" are from the SeaMATE and AngelFish materials. The 2027 column changes each season. They are described at [learn.porttack.com](https://learn.porttack.com/standards/mate/skills/). Permission to reuse the icons has not been asked.
+Draft. Start with the [competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}). ● is for every Scout. We teach ten competencies. Each is made of checks, the things a mentor watches you do. The small icon after a check is the one MATE skill it counts toward. <span class="key">Highlighted items come from MATE's skills or its manuals and are not in our checklist</span>; they are there to think about. Icons are MATE's (2027 SCOUT Manual, p. 3), and which go with each competency is our match. "Slides" are ours; "MATE slides" are from the SeaMATE and AngelFish materials. The 2027 column changes each season. They are described at [learn.porttack.com](https://learn.porttack.com/standards/mate/skills/). Permission to reuse the icons has not been asked.
 
 For students and families: the [What you will learn slides]({{ '/scout-curriculum/competency-slides/' | relative_url }}) walk through MATE's skills and our competencies.
 

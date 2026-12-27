@@ -12,13 +12,13 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material,
 
 - [What you will learn]({{ '/scout-curriculum/competency-slides/' | relative_url }}) (slides)
 - [EDGE: how we learn and teach]({{ '/scout-curriculum/edge-slides/' | relative_url }}) (slides)
-- [Competency checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}) (two pages, front and back)
+- [Competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}) (two pages, front and back)
 
 ## Competencies
 
-These are the competencies we work on. The icons are MATE's ROV skills (2027 SCOUT Manual, p. 3), and which go with each competency is our match. [Competencies and materials]({{ '/scout-curriculum/skills/' | relative_url }}) has the checks in each competency, with all the slides, sheets and organizers.
+These are the competencies we work on. The icons are MATE's ROV skills (2027 SCOUT Manual, p. 3), and which go with each competency is our match. [Competencies and materials]({{ '/scout-curriculum/competencies/' | relative_url }}) has the checks in each competency, with all the slides, sheets and organizers.
 
-<style>.sk{width:100%}.sk th,.sk td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}.sk .ic{display:flex;align-items:center;gap:6px;margin-top:4px;font-weight:normal;font-size:.85em}.sk .ic img{width:22px;height:22px}</style>
+<style>.sk{width:100%}.sk thead th{background:#6b3fa0;color:#fff;border-color:#6b3fa0}.sk tbody th{background:#f1eaf9}.sk th,.sk td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}.sk .ic{display:flex;align-items:center;gap:6px;margin-top:4px;font-weight:normal;font-size:.85em}.sk .ic img{width:22px;height:22px}</style>
 
 <table class="sk">
 <thead><tr><th>Competency</th><th>Sessions</th><th>Slides and workbooks</th></tr></thead>
