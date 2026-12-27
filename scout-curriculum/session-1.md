@@ -16,6 +16,7 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
 - [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
+- [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched for the binder
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
@@ -43,7 +44,7 @@ Times are a guide. Keep the order.
 | About | Block | What happens |
 |---|---|---|
 | 30 min | Setup routine | Walk through the card. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
-| 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}) |
+| 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}), organizer page 1 |
 | 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 35 min | Measure | Part 2 and the table. Groups take different parts and share results. |
 | 15 min | Break | |
@@ -70,7 +71,7 @@ Times are a guide. Keep the order.
 
 **Predictions.** Do not correct them before the water test. A wrong prediction with a reason is the useful one.
 
-**Float opener.** Twenty minutes is slides 1 to 8, then 14 and 15. Talk through the PAUSE bars instead of using the float organizer. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
+**Float opener.** Twenty minutes is slides 1 to 8, then 14 and 15. Use the PAUSE bars with page 1 of the float organizer: parts 1 to 3 match slides 1 to 8. Collect it and hand it back in session 4 for page 2. End with one question: give three ways a float could move up and down. Keep the answers for session 4.
 
 **Task 1.** Slides 1 to 4 are the ocean story. At slides 6 and 7 they fill in the points. Skip the team talk and exit ticket (slides 10 and 11); the organizer and the retro cover them. Then give each group one part of page 2 to read in the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), printed pages 20 to 22, and explain standing up:
 
