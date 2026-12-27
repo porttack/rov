@@ -22,6 +22,7 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material.
 - [Session 3: motor control and connections]({{ '/scout-curriculum/session-3/' | relative_url }})
 - [Session 4: requirements and design]({{ '/scout-curriculum/session-4/' | relative_url }})
 - [Session 5: build and diagram]({{ '/scout-curriculum/session-5/' | relative_url }})
+- [Session 6: first water and troubleshooting]({{ '/scout-curriculum/session-6/' | relative_url }})
 
 ## For the room
 

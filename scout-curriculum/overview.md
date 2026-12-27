@@ -36,3 +36,4 @@ Claude's wording of the plan worked out with Eric, 2026-12-26 and 27. Sessions 1
 - [Session 3]({{ '/scout-curriculum/session-3/' | relative_url }})
 - [Session 4]({{ '/scout-curriculum/session-4/' | relative_url }})
 - [Session 5]({{ '/scout-curriculum/session-5/' | relative_url }})
+- [Session 6]({{ '/scout-curriculum/session-6/' | relative_url }})
