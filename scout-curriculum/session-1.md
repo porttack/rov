@@ -4,7 +4,7 @@ title: "Scout session 1: predict, measure, test"
 permalink: /scout-curriculum/session-1/
 ---
 <!-- DRAFT NOTES, delete before publishing.
-Eric's words and choices: two PVC ROVs already built from ROV-in-a-Bag kits and never in water; measure buoyancy and test; teach setup and clean-up at the start; dig into the manual; ocean material every class; 4 hour sessions; 2 or 3 teams not yet chosen.
+Eric's words and choices: two PVC ROVs already built from ROV-in-a-Bag kits and never in water; measure buoyancy and test; teach setup and clean-up at the start; dig into the manual; ocean material every class; 4 hour sessions; 2 or 3 teams not yet chosen. Also Eric's: two tables per team, lock the correct wheels, chairs back, own tools put away about hourly, tank outside, ROV and float into boxes, unfinished work in a box, food clean-up, a student checker per team and a parent over them, supply request list, a shared team retro for the binder with names and colors, every team has every responsibility.
 Claude's words: all of the wording, the timing, the jobs, the measuring method and the answer key. Not yet taught.
 Buoyancy table: weights are from the X Academy Underwater Robotics workbook (used with permission). Starred volumes are Claude's calculation (weight divided by 1.45 g/cm³ for PVC, 7.85 for rebar), not measurements. Pipe, foam and motor values are as X Academy had them; foam and motor are unchecked.
 Not checked: whether the kit frames use the same 1/2 inch PVC fittings as the table; the fuse and connectors on the two existing robots; the hang-in-water method with your scale.
@@ -15,12 +15,17 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 ## Print
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
-- [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one for the wall
+- [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
+- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, three-hole punched for the binder
+- [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
 
 ## Have ready
 
-- The two ROVs, control boxes, 12 V supply on a GFCI outlet
-- Tub or pool deep enough to drive in
+- The two ROVs in their boxes, control boxes, 12 V supply on a GFCI outlet
+- The outside tank, checked
+- Two tables per team, with the wheels to lock marked
+- A binder per team and colored pens, one color per student
+- A parent to check the checkers
 - A kitchen scale that reads to 1 g and can hold a whole robot
 - A cup of water, thread, toothpicks
 - Five each of the loose PVC parts you have, some foam, some rebar
@@ -36,7 +41,7 @@ Times are a guide. Keep the order.
 
 | About | Block | What happens |
 |---|---|---|
-| 30 min | Setup routine | Introduce the card. Assign the four jobs. Run setup once, then again for speed. |
+| 30 min | Setup routine | Walk through the card. Each team names a checker, moves its tables and gets tools out, then does it again for speed. |
 | 20 min | Ocean opener | [The Problems Behind the Tasks]({{ '/rov2027/start-ocean-problems/' | relative_url }}), [slides]({{ '/rov2027/ocean-problems-slides/' | relative_url }}) |
 | 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 45 min | Measure | Part 2 and the table. Groups take different parts and share results. |
@@ -44,11 +49,19 @@ Times are a guide. Keep the order.
 | 20 min | Predict again | Count the parts on a robot and fill out the table. |
 | 45 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
 | 20 min | Manual | Part 4. |
-| 25 min | Clean up | Students run the card. You check, and do not tidy. |
+| 25 min | Retro and clean up | Each team fills in its retro, then runs the card. Checker first, then the parent. |
 
 ## Facilitator notes
 
-**Setup and clean-up.** Teach it once, properly, today. After that, ask "what is left on your card?" and wait. Rotate jobs each session.
+**Setup and clean-up.** Teach it once, properly, today. Every team does every item. The team checker looks first, then the parent asks the checker. After that, ask "what is left on your card?" and wait. A different checker each session.
+
+**About every hour** call a reset: unused tools away, and a look around the tables and the tank.
+
+**Food.** The card's food lines are the job. Hands get washed before tools come back out.
+
+**Tank.** Nobody is at it alone.
+
+**Retro.** One shared sheet per team. Read "first thing next time" aloud to start the next session.
 
 **Teams.** Use groups of 3 or 4 and reshuffle next time. Nothing here needs a fixed team.
 
