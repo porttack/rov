@@ -110,13 +110,13 @@ A robot with volume larger than weight should float. Slightly positive is the ta
 
 ## AngelFish slides and videos
 
-From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "notes" is the text we pulled onto this site. Watch a video before you show it.
 
 | AngelFish item | What it is | When |
 |---|---|---|
-| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Skip the laser slides: Scouts may not use lasers |
-| [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
-| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | After the water test, to explain what they saw |
+| [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk. Skip the laser slides: Scouts may not use lasers |
+| [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
+| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | After the water test, to explain what they saw |
 
 No AngelFish video fits this session: theirs are about building the kit, not predicting and measuring.
 
@@ -131,7 +131,7 @@ No AngelFish video fits this session: theirs are about building the kit, not pre
 
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition), the buoyancy, stability and ballast chapter
-- [How to Get a Team Started]({{ '/rovmate/decks/team-started/' | relative_url }}) (SeaMATE slides)
+- [How to Get a Team Started](https://docs.google.com/presentation/d/e/2PACX-1vSRLerTRTqIqNuLh1LyRupOuqgAKxFCaHuACFYmSPNw8HRB9vDzBJLCwLT-rIoRTt-GruDI7zj8ccSC/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/team-started/' | relative_url }})) (SeaMATE slides)
 - [Tools and ROVs in a middle school classroom](https://vimeo.com/431246321/7b77439737) (video, 23 minutes)
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 20 to 22 (Task 1) and 33 to 36 (safety)
 - [Safety inspection sheet](https://drive.google.com/file/d/1iimtXa2Z9BTaMtp9ifOo8pDvF-XEsSq6/view?usp=sharing) (MATE; check it against this year's manual)

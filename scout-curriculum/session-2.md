@@ -25,9 +25,9 @@ Do not print these.
 | When | Deck | Slides |
 |---|---|---|
 | Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}) | 1 to 7 |
-| Short lesson | [Multi-meter Basics]({{ '/rovmate/decks/multimeter/' | relative_url }}) | Pick the slides on volts and continuity |
-| Reversing switch | [How Switches Work]({{ '/rovmate/decks/switches/' | relative_url }}) | After students have drawn their own |
-| Power wire | [Solder and Seal]({{ '/rovmate/decks/solder-seal/' | relative_url }}), [Power wire]({{ '/rovmate/decks/power-wire/' | relative_url }}) | As needed |
+| Short lesson | [Multi-meter Basics](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/multimeter/' | relative_url }})) | Pick the slides on volts and continuity |
+| Reversing switch | [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) | After students have drawn their own |
+| Power wire | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})), [Power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/power-wire/' | relative_url }})) | As needed |
 
 ## Order early
 
@@ -51,12 +51,12 @@ Do not print these.
 |---|---|---|
 | 20 min | Setup | Duty card. New student gets the safety talk and a partner. |
 | 20 min | Ocean opener | [Seagrass slides]({{ '/rov2027/seagrass-slides/' | relative_url }}) 1 to 7 with organizer page 1 |
-| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter]({{ '/rovmate/decks/multimeter/' | relative_url }}) |
+| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/multimeter/' | relative_url }})) |
 | 35 min | Meter stations | Sheet Part 1 |
-| 30 min | Reversing switch | Sheet Part 2. [Switches]({{ '/rovmate/decks/switches/' | relative_url }}) |
+| 30 min | Reversing switch | Sheet Part 2. [Switches](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) |
 | 15 min | Break and food | |
 | 10 min | Table talk | Three or four students, one minute each, standing. [Page and topics]({{ '/scout-curriculum/table-talk/' | relative_url }}) |
-| 50 min | Power wire | Practice one joint and one crimp, then the real one. [Solder and seal]({{ '/rovmate/decks/solder-seal/' | relative_url }}), [power wire]({{ '/rovmate/decks/power-wire/' | relative_url }}) |
+| 50 min | Power wire | Practice one joint and one crimp, then the real one. [Solder and seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})), [power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/power-wire/' | relative_url }})) |
 | 20 min | Manual | Sheet Part 4 |
 | 20 min | Retro and clean up | Retro, duty card, checker, parent |
 
@@ -90,23 +90,23 @@ Tell students these can be signed today. Pick a few to watch closely.
 
 ## AngelFish slides and videos
 
-From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "notes" is the text we pulled onto this site. Watch a video before you show it.
 
 | AngelFish item | What it is | When |
 |---|---|---|
-| [Using Tools](https://docs.google.com/presentation/d/e/2PACX-1vTz2gy1EM5KywYZAYCEVm7QutNrZU6HP49_3BI0sFHpMZAN_3QncOkCnGPsJsaAD_XWX3cvfUo7j5oO/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/using-tools/' | relative_url }})) | Slides, 10 | Before anyone picks up a stripper or crimper |
+| [Using Tools](https://docs.google.com/presentation/d/e/2PACX-1vTz2gy1EM5KywYZAYCEVm7QutNrZU6HP49_3BI0sFHpMZAN_3QncOkCnGPsJsaAD_XWX3cvfUo7j5oO/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/using-tools/' | relative_url }})) | Slides, 10 | Before anyone picks up a stripper or crimper |
 | [Using Manual Wire Strippers](https://vimeo.com/861799434) | Video, 3 min | Power wire |
 | [Using Automatic Wire Strippers](https://vimeo.com/861793509) | Video, 3 min | Power wire, if you have them |
 | [Using A Ratcheting Crimper](https://vimeo.com/862611651) | Video, 3 min | Before the first crimp |
-| [Multi-meter Basics](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/multimeter/' | relative_url }})) | Slides, 17 | Short lesson |
+| [Multi-meter Basics](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/multimeter/' | relative_url }})) | Slides, 17 | Short lesson |
 | [Testing Voltage in a Simple Circuit](https://vimeo.com/434126629/397cb0c747) | Video, 6 min | Teacher preparation for the meter stations |
-| [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/switches/' | relative_url }})) | Slides, 4 | Reversing switch, after their own drawing |
+| [How Switches Work](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) | Slides, 4 | Reversing switch, after their own drawing |
 | [ROV Building Tutorial 2A -- Basic Circuitry with DPDT Switch](https://vimeo.com/64323120) | Video, 2 min | Reversing switch |
 | [ROV Building Tutorial 2B -- Wiring a Motor to Run in Forward or Reverse](https://vimeo.com/64335287) | Video, 5 min | Reversing switch, after they have tried |
 | [Testing a DPDT Switch](https://vimeo.com/434128340/0d80151bfc) | Video, 3 min | A group whose switch does nothing |
-| [Solder & Seal Connectors](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | Slides, 7 | Practice joint |
+| [Solder & Seal Connectors](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | Slides, 7 | Practice joint |
 | [Solder and Seal Connectors 2020](https://vimeo.com/432665477/5303c66233) | Video, 4 min | Practice joint |
-| [Creating your ROV’s power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/power-wire/' | relative_url }})) | Slides, 9 | Power wire |
+| [Creating your ROV’s power wire](https://docs.google.com/presentation/d/e/2PACX-1vTaiR7vCWQm75GpbvBVTWCD07zWBAyMjzrIbJ2ZU5jcQbSgvGl4wNHJI6djzyW-TKSkbu0Wxaf5uSIo/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/power-wire/' | relative_url }})) | Slides, 9 | Power wire |
 | [AF PF Creating Your Power Cord](https://vimeo.com/462390014/cbb8b0ef04) | Video, 4 min | Power wire |
 | [AF PF Testing the Power Cord](https://vimeo.com/462391297/5dabc04d89) | Video, 2 min | Before your check |
 
@@ -122,7 +122,7 @@ Check the videos' fuse and wire steps against this year's rules before students 
 
 - [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
 - [How switches work, activity sheet](https://drive.google.com/file/d/1b_aHAsLm3WsjQszky5UzwLZeWB1Z5ijd/view?usp=sharing) (MATE)
-- [Basic Electrical Troubleshooting]({{ '/rovmate/decks/troubleshooting/' | relative_url }}) (SeaMATE slides), to read before session 3
+- [Basic Electrical Troubleshooting](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) (SeaMATE slides), to read before session 3
 - [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition)
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 33 to 40 (inspection, diagram and power)
 

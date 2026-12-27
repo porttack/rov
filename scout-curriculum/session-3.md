@@ -25,7 +25,7 @@ Do not print these.
 | When | Deck | Slides |
 |---|---|---|
 | Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}) | 1 to 7 |
-| Seal and strain relief | [Solder and Seal]({{ '/rovmate/decks/solder-seal/' | relative_url }}) | As a reminder, if needed |
+| Seal and strain relief | [Solder and Seal](https://docs.google.com/presentation/d/e/2PACX-1vT4JMYEs6BxoZwfbCDAJCnSBD6G3ZFfsCbNVuL8fExFop4qkAp_8xt75x9i71hdBKoJ4IcbrqN8HmmF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/solder-seal/' | relative_url }})) | As a reminder, if needed |
 | Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) | 1 to 8, after the groups have read |
 
 ## Order early
@@ -103,13 +103,13 @@ Tell students these can be signed today. Pick a few to watch closely.
 
 ## AngelFish slides and videos
 
-From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "text" is the library page. Watch a video before you show it.
+From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A slide link opens the original; "notes" is the text we pulled onto this site. Watch a video before you show it.
 
 | AngelFish item | What it is | When |
 |---|---|---|
-| [Basic Electrical Troubleshooting - AngelFish](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) | Slides, 19 | Teacher preparation for the bench |
-| [Tracing Voltage through the AngelFish ROV](https://docs.google.com/presentation/d/e/2PACX-1vSh6ZvZqiBwSFxakRX8xcAEMhnHJlqfrmDLYztcvP94ZT4adHUYwgkqycv0LsUaVdbqfLYQSk_DmmxJ/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/tracing-voltage/' | relative_url }})) | Slides, 34 | A fast group, or a fault you cannot find |
-| [Connecting the Motors to the Tether](https://docs.google.com/presentation/d/e/2PACX-1vTJMsGfYnWx4QH8q5Sg8o6aLhdxq6IPWusgLCA6ziR-BCOlPEpxhUcy_I1Q0me2z695SPmfjyQyBKzr/pub?start=false&loop=false&delayms=3000) ([text]({{ '/rovmate/decks/motors/' | relative_url }})) | Slides, 11 | Joining motor wires to the tether |
+| [Basic Electrical Troubleshooting - AngelFish](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/troubleshooting/' | relative_url }})) | Slides, 19 | Teacher preparation for the bench |
+| [Tracing Voltage through the AngelFish ROV](https://docs.google.com/presentation/d/e/2PACX-1vSh6ZvZqiBwSFxakRX8xcAEMhnHJlqfrmDLYztcvP94ZT4adHUYwgkqycv0LsUaVdbqfLYQSk_DmmxJ/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/tracing-voltage/' | relative_url }})) | Slides, 34 | A fast group, or a fault you cannot find |
+| [Connecting the Motors to the Tether](https://docs.google.com/presentation/d/e/2PACX-1vTJMsGfYnWx4QH8q5Sg8o6aLhdxq6IPWusgLCA6ziR-BCOlPEpxhUcy_I1Q0me2z695SPmfjyQyBKzr/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/motors/' | relative_url }})) | Slides, 11 | Joining motor wires to the tether |
 | [Connecting the Tether to the Motors Using Solder & Seal](https://vimeo.com/461893184/42e3287260) | Video, 8 min | Teacher preparation |
 | [AngelFish Testing the Wires 1](https://vimeo.com/448325280/a9d8914f08) | Video, 2 min | Seal and strain relief |
 | [AngelFish Adding the Strain Relief](https://vimeo.com/448328432/f7eab0aeb0) | Video, 2 min | After students have tried their own |
