@@ -16,11 +16,22 @@ To do: standards, date, try the timing. Not linked from the menu or home page. -
 
 - [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
 - [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
-- [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}), shown inside the setup routine
 - [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
 - [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
-- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched for the binder
+- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
+- [Skills checklist]({{ '/scout-curriculum/skills-checklist/' | relative_url }}), one per student, for the binder
+
+## Slides to show
+
+Do not print these.
+
+| When | Deck | Slides |
+|---|---|---|
+| Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
+| Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}) | 1 to 8, 14, 15 |
+| Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
+| Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) | 1 to 9 |
 
 ## Have ready
 
@@ -44,11 +55,12 @@ Times are a guide. Keep the order.
 
 | About | Block | What happens |
 |---|---|---|
-| 30 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
+| 25 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
 | 20 min | Ocean opener | Floats: [Robots That Watch the Ocean slides]({{ '/rov2027/floats-slides/' | relative_url }}), organizer page 1 |
-| 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
-| 35 min | Measure | Part 2 and the table. Groups take different parts and share results. |
+| 15 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
+| 30 min | Measure | Part 2 and the table. Groups take different parts and share results. |
 | 15 min | Break | |
+| 15 min | Table talk | First time: show the slides, go first yourself, then take volunteers. [Page and topics]({{ '/scout-curriculum/table-talk/' | relative_url }}) |
 | 35 min | Task 1 | [Task 1 Scout slides]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) with the organizer, then each group teaches its part. |
 | 20 min | Predict again | Count the parts on a robot and fill out the table. |
 | 40 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
@@ -95,3 +107,25 @@ With two teams, the parent or you read the third part with whoever finishes firs
 Every PVC part is the same plastic, so weight divided by volume should be close to 1.45 for each. A part far from that was measured wrong or is not the same PVC. Rebar should be near 7.85.
 
 A robot with volume larger than weight should float. Slightly positive is the target. The table ignores the tether and anything not listed, so a small miss is expected. Students should name what was left out.
+
+## References
+
+SeaMATE and MATE slides and videos are linked, not copied. The library pages hold the slide text and a link to the original. Watch a video before you show it.
+
+### For students
+
+- [ROV Buoyancy]({{ '/rovmate/decks/buoyancy/' | relative_url }}) (SeaMATE slides)
+- [ROV 101 and ROV Design]({{ '/rovmate/decks/rov-101/' | relative_url }}) (SeaMATE slides)
+- [General ROV Safety]({{ '/rovmate/decks/safety/' | relative_url }}) (SeaMATE slides). Its laser slides do not apply: Scouts may not use lasers.
+- [Seagrass]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}), [Green Crab]({{ '/rov2027/task-1-european-green-crab/' | relative_url }}) and [Deep Sea Relay]({{ '/rov2027/task-1-deep-sea-relay/' | relative_url }}) lessons
+- [Floats lesson]({{ '/rov2027/task-3-robots-that-watch-the-ocean/' | relative_url }})
+
+### For teachers
+
+- [AngelFish ROV guide](https://materovcompetition.org/rov-kits/angelfish-rov-guide) (MATE)
+- [Underwater Robotics: Science, Design and Fabrication](https://seamate.org/products/underwater-robotics-science-design-and-fabrication-revised-edition), the buoyancy, stability and ballast chapter
+- [How to Get a Team Started]({{ '/rovmate/decks/team-started/' | relative_url }}) (SeaMATE slides)
+- [Tools and ROVs in a middle school classroom](https://vimeo.com/431246321/7b77439737) (video, 23 minutes)
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 20 to 22 (Task 1) and 33 to 36 (safety)
+- [Safety inspection sheet](https://drive.google.com/file/d/1iimtXa2Z9BTaMtp9ifOo8pDvF-XEsSq6/view?usp=sharing) (MATE; check it against this year's manual)
+

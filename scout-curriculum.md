@@ -16,10 +16,13 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material.
 
 ## Lessons
 
+- [Season overview]({{ '/scout-curriculum/overview/' | relative_url }}): all nine sessions on one page
 - [Session 1: predict, measure, test]({{ '/scout-curriculum/session-1/' | relative_url }}), with its slides, sheets and organizers
+- [Session 2: electricity and the power wire]({{ '/scout-curriculum/session-2/' | relative_url }})
 
 ## For the room
 
+- [Table talk]({{ '/scout-curriculum/table-talk/' | relative_url }}): how it works, with 50 topics
 - [Setup and clean-up duties]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
 - [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team for the binder
 - [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
