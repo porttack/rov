@@ -17,7 +17,7 @@ This session teaches two things: competencies and this season's competition.
 <details open markdown="1" id="skills-today">
 <summary><strong>1. Competencies</strong></summary>
 
-These checks come from the [competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. ○ is going further. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **6. Testing and troubleshooting**
 
@@ -66,6 +66,8 @@ Do not print these.
 | When | Deck | What you will see |
 |---|---|---|
 | Short lesson | [Troubleshooting slides]({{ '/scout-curriculum/angelfish-troubleshooting-pictures/' | relative_url }}?slides=1,4-8,10-18,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000)) | The four steps and three faults (fault slides reworded). Left out: when to troubleshoot, a repeated diagram and the closing recap. |
+
+Also for this session: [Pool crew slides]({{ '/scout-curriculum/pool-crew-slides/' | relative_url }}) (draft), before the drive drills.
 
 ## Order early
 
@@ -116,6 +118,8 @@ Do not print these.
 ## Answer key
 
 - Trim: a reading on the scale under water means it sinks by that much.
+- Workbook 6: the break is between points B and C. The order is tug the joints, lower it in with power off, watch for bubbles, look inside, power on. The three made-up robots have several good answers.
+- Workbook 7: the longest straight line to 4 m deep and 6 m out is about 7.2 m, and the tether needs slack and the walk to the station besides. The offset is 1.5 degrees high, so the real temperature is 23.0. The made-up readings change fastest between 100 and 150 cm.
 - Pool rules: the answers for this season are in This season, above.
 
 ## AngelFish slides and videos

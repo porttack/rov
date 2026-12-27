@@ -20,7 +20,7 @@ Pages 26 to 31 and 38, one set per group. The summary slides check the students'
 
 ### Season answer key
 
-Float requirements, Scout (pp. 26 to 31, 38):
+Float requirements, Scout ([pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27), [38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=39)):
 
 - Points: 5 for designing and building it with its document, 15 for each autonomous profile or 10 for each manual one, 10 for nine temperatures (5 for two to eight), 5 for the graph. Total 50.
 - No more than 50 cm tall and 18 cm across.
@@ -39,4 +39,4 @@ A common miss: the float's fuse is 5 A, smaller than the robot's 15 A.
 - [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}) (slides)
 - [Float Lab worksheet]({{ '/rov2027/float-lab-worksheet/' | relative_url }}), a Cartesian diver and a layered tank
 - [Float Lab lesson plan]({{ '/rov2027/task-3-float-lab-diver-and-thermocline/' | relative_url }})
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 26 to 31 and 38
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), [pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27) and [38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=39)

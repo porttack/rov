@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{%- comment -%} The page layout, with the competency's MATE ROV skill icons after the title. {%- endcomment -%}
+{%- assign comp = site.data.competencies | where: "n", page.competency | first -%}
+<article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}
+      {% if page.draft %}<span class="draft-sticker">Draft</span>{% endif %}
+      <span class="comp-icons">{% for i in comp.icons %}<img src="{{ '/assets/img/mate-icons/' | append: i[0] | append: '.png' | relative_url }}" alt="MATE skill: {{ i[1] }}" title="{{ i[1] }}">{% endfor %}</span>
+    </h1>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+</article>

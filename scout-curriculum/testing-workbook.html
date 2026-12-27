@@ -1,0 +1,43 @@
+---
+title: "Workbook 6: Testing and troubleshooting"
+permalink: /scout-curriculum/testing-workbook/
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workbook 6: Testing and troubleshooting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf1; color: #1b1f23; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.3; }
+  .tools { max-width: 8.5in; margin: 16px auto; text-align: right; }
+  .tools button { padding: 8px 16px; font-size: 14px; border-radius: 6px; border: 1px solid #2a7ae2; background: #2a7ae2; color: #fff; cursor: pointer; }
+  .sheet { width: 8.5in; height: 11in; margin: 16px auto; background: #fff; padding: 0.5in; box-shadow: 0 2px 14px rgba(0,0,0,0.18); overflow: hidden; break-after: page; }
+  .sheet:last-of-type { break-after: auto; }
+  .namebar { display: flex; gap: 18px; margin-bottom: 6px; }
+  .fld { flex: 1; border-bottom: 1.5px solid #1b1f23; min-height: 0.3in; font-size: 9.5pt; font-weight: 700; }
+  .fld.period { flex: 0 0 1.1in; } .fld.date { flex: 0 0 1.5in; }
+  h1 { font-size: 16pt; margin: 4px 0; } h2 { font-size: 12pt; margin: 9px 0 3px; } p { margin: 3px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 4px 0; font-size: 9.5pt; }
+  th, td { border: 1px solid #1b1f23; padding: 2px 6px; height: 0.3in; text-align: center; }
+  th { background: #f6f8fa; } td:first-child, th:first-child { text-align: left; }
+  .lines i { display: block; border-bottom: 1px solid #9aa0a6; height: 0.29in; }
+  .foot { font-size: 8pt; color: #57606a; margin-top: 8px; }
+  @media print { body { background: #fff; } .tools { display: none; } @page { size: letter; margin: 0.5in; } .sheet { width: auto; height: 10in; margin: 0; padding: 0; box-shadow: none; } }
+  .req { border-top: 2px solid #1b1f23; margin-top: 7px; padding-top: 3px; }
+  .req h2 { margin: 0 0 2px; }
+  .sign { font-size: 9pt; font-weight: 700; margin-top: 3px; text-align: right; }
+  .box { border: 1.5px solid #1b1f23; border-radius: 8px; }
+  .sheet.odd { padding-left: 0.9in; }
+  .sheet.even { padding-right: 0.9in; }
+  @media print { .sheet.odd { padding-left: 0.4in; } .sheet.even { padding-right: 0.4in; } }
+  .req .lines i { height: 0.36in; }
+  .draft { display: inline-block; transform: rotate(-4deg); margin-left: 10px; padding: 0 7px; border: 2.5px solid #b42318; border-radius: 6px; color: #b42318; font-size: 11pt; font-weight: 800; letter-spacing: .1em; line-height: 1.3; vertical-align: 2px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+</style>
+</head>
+<body>
+<div class="tools"><button type="button" onclick="window.print()">Print</button></div>
+<div class="sheet odd"><div class="namebar"><div class="fld">Name</div><div class="fld date">Started</div></div><h1>Workbook 6: Testing and troubleshooting <span class="draft">DRAFT</span></h1><p>Do this at home or in class, a little at a time. Filling it in does not earn a check: a mentor signs after seeing you do it. At home, do not cut, solder, open or plug in anything. The page <a href="{{ '/scout-curriculum/testing-and-troubleshooting/' | relative_url }}">rov.porttack.com/scout-curriculum/testing-and-troubleshooting</a> explains the ideas and links here.</p><div class="req"><h2>1. Say it, then change one thing</h2><p>Finish three sentences about things at home.</p><p>When I ______________________, ______________________ should happen, because</p><div class="lines"><i></i></div><p>When I ______________________, ______________________ should happen, because</p><div class="lines"><i></i></div><p>When I ______________________, ______________________ should happen, because</p><div class="lines"><i></i></div><p>Do ONE: count the drops of water that fit on a coin, time a paper spinner falling, or measure how far a ball rolls off a book ramp.</p><p>What I expected:</p><div class="lines"><i></i><i></i></div><table><tr><th style="width:34%">The one thing I changed</th><th>Try 1</th><th>Try 2</th><th>Try 3</th><th>Try 4</th><th>Try 5</th></tr><tr style="height:0.42in"><td>Nothing yet</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.42in"><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:0.42in"><td></td><td></td><td></td><td></td><td></td><td></td></tr></table><p>What did you keep the same? What did you find?</p><div class="lines"><i></i><i></i><i></i></div><p class="sign">Show a mentor: say what should happen before you test; change one thing at a time<br>Date ________ &nbsp; Mentor ________________</p></div></div><div class="sheet even"><div class="req"><h2>2. Find the fault</h2><p>These robots are made up.</p><table><tr><th style="width:28%">What happens</th><th>What still works</th><th>Where I would look first</th><th>A test I would do</th></tr><tr style="height:0.85in"><td>Everything stops when someone moves the tether</td><td></td><td></td><td></td></tr><tr style="height:0.85in"><td>The lights come on but no motor runs</td><td></td><td></td><td></td></tr><tr style="height:0.85in"><td>It drives forward but not back</td><td></td><td></td><td></td></tr></table><p>On one simple path from the battery, a meter reads: point A 6 V, point B 6 V, point C 0 V, point D 0 V. Draw the circuit and mark the break.</p><div class="box" style="height:4.2in"></div><p>How would you check it with the power off?</p><div class="lines"><i></i><i></i></div><p class="sign">Show a mentor: find a planted electrical fault with the meter<br>Date ________ &nbsp; Mentor ________________</p></div></div><div class="sheet odd"><div class="req"><h2>3. Before it gets wet</h2><p>Find three things at home made to keep water out.</p><table><tr><th style="width:24%">Thing</th><th>How it keeps water out</th><th style="width:30%">What would wear out first</th></tr><tr style="height:0.9in"><td></td><td></td><td></td></tr><tr style="height:0.9in"><td></td><td></td><td></td></tr><tr style="height:0.9in"><td></td><td></td><td></td></tr></table><p>Now your robot.</p><table><tr><th style="width:30%">Joint or connector</th><th>How I checked</th><th>What I found</th><th style="width:12%">Fixed?</th></tr><tr style="height:0.8in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.8in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.8in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.8in"><td></td><td></td><td></td><td></td></tr></table><p>Number these 1 to 5 in the order you would do them: ____ power on &nbsp; ____ lower it in with the power off &nbsp; ____ tug the joints &nbsp; ____ watch for bubbles &nbsp; ____ look inside</p><p>You find water inside. What do you do?</p><div class="lines"><i></i><i></i><i></i></div><p class="sign">Show a mentor: find a leak or loose joint before it goes in the water<br>Date ________ &nbsp; Mentor ________________</p></div></div><div class="sheet even"><div class="req"><h2>4. Keep a log</h2><p>Fill this in over several sessions.</p><table><tr><th style="width:11%">Date</th><th style="width:28%">What failed</th><th style="width:31%">What I tried</th><th>What happened</th></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td></tr><tr style="height:0.6in"><td></td><td></td><td></td><td></td></tr></table><p>Which took longest, and what would have made it faster?</p><div class="lines"><i></i><i></i></div><p>Ask an adult who fixes things how they start. Retell it.</p><div class="lines"><i></i><i></i><i></i></div><p class="sign">Show a mentor: your log of what failed, what you tried and what happened<br>Date ________ &nbsp; Mentor ________________</p></div><div class="req"><h2>★ Teach one thing</h2><p>Teach something from this workbook, using Explain, Demonstrate, Guide, Enable. Who, what, and how did it go?</p><div class="lines"><i></i><i></i><i></i></div></div><p class="sign" style="margin-top:12px">An adult at home saw my work: ______________________</p><p class="foot">Eric Brown, CC BY-NC-SA 4.0.</p></div>
+</body>
+</html>

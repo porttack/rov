@@ -67,3 +67,7 @@ The slides are in a good order: the goal, the idea, ballast and flotation, how t
 **Our organizer.** Water; 1 g; mass, volume (space); the boat takes up more space so it moves aside more water; sinks, 30 g more weight than water moved; add weight, add foam; water, air; 1; squeezed and pushes less; higher.
 
 **SeaMATE organizer.** Neutrally; sinks, floats; water (fluid); ballast, flotation; dense, less; 500 mL; length x width x height, 3.14 x radius x radius x height; rises, squeezed, less; floats, capped.
+
+## Workbook 5 answers
+
+Made-up parts: A floats, with 30 g pushing up. B sinks, by 60 g. C hangs. The robot that reads 240 g under water needs about 240 mL more flotation, if the flotation weighs almost nothing.

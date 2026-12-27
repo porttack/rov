@@ -35,7 +35,7 @@ With fewer than three groups, you or another adult read the parts left over with
 
 ### Season answer key
 
-**Task 1 organizer** (2027 SCOUT Manual, pp. 20 to 22)
+**Task 1 organizer** (2027 SCOUT Manual, [pp. 20 to 22](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21))
 
 | Part | Step | Points |
 |---|---|---|
@@ -52,4 +52,4 @@ With fewer than three groups, you or another adult read the parts left over with
 
 - [Seagrass]({{ '/rov2027/task-1-seagrass-light-and-clear-water/' | relative_url }}), [Green Crab]({{ '/rov2027/task-1-european-green-crab/' | relative_url }}) and [Deep Sea Relay]({{ '/rov2027/task-1-deep-sea-relay/' | relative_url }}) lessons
 - [Floats lesson]({{ '/rov2027/task-3-robots-that-watch-the-ocean/' | relative_url }})
-- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), pp. 20 to 22 (Task 1) and 33 to 36 (safety)
+- [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), [pp. 20 to 22](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21) (Task 1) and 33 to 36 (safety)

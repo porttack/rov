@@ -1,0 +1,9 @@
+# Competency pages that exist, in order. icons: [file, MATE ROV skill name], as on the competencies page.
+# _includes/competency-nav.html reads this.
+- {n: 1, name: "Workmanship and workspace", slug: workmanship-and-workspace, icons: [[safety, "Safety"], [structure, "Structure"]]}
+- {n: 2, name: "Engineering process", slug: engineering-process, icons: [[systems, "System Design"]]}
+- {n: 3, name: "Electrical and wiring", slug: electrical-and-wiring, icons: [[control, "Control/Electrical"], [systems, "System Design"]]}
+- {n: 4, name: "Control and motion", slug: control-and-motion, icons: [[control, "Control/Electrical"], [vehicle, "Vehicle Design, Buoyancy, Propulsion"]]}
+- {n: 5, name: "Vehicle design and buoyancy", slug: vehicle-design-and-buoyancy, icons: [[vehicle, "Vehicle Design, Buoyancy, Propulsion"], [structure, "Structure"]]}
+- {n: 6, name: "Testing and troubleshooting", slug: testing-and-troubleshooting, icons: [[systems, "System Design"], [control, "Control/Electrical"]]}
+- {n: 7, name: "Sensors, payload and tools", slug: sensors-payload-and-tools, icons: [[sensors, "Sensors, Payload, Tools"]]}
