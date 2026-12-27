@@ -29,7 +29,7 @@ One pass is allowed. Then you go first next time.
 | Timer | Hold up green, yellow and red. |
 | Kind note | Name one thing the speaker did well. "You looked at us." "You had a good ending." |
 
-Later in the season, a speaker who asks can get more: something that worked, one thing to try next time, then something else that worked. Keep it to 30 seconds. Someone can also count "um" and "like" for them. Nobody gets counted without asking.
+Later in the season, a speaker who asks can get more: something that worked, one thing to try next time, then something else that worked. Keep it to 30 seconds. The [feedback form]({{ '/scout-curriculum/table-talk-form/' | relative_url }}) has room for four speakers on a page. Someone can also count "um" and "like" for them. Nobody gets counted without asking.
 
 ### Watch for
 
