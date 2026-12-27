@@ -1,0 +1,79 @@
+---
+layout: page
+title: "Scout session 1: predict, measure, test"
+permalink: /scout-curriculum/session-1/
+---
+<!-- DRAFT NOTES, delete before publishing.
+Eric's words and choices: two PVC ROVs already built from ROV-in-a-Bag kits and never in water; measure buoyancy and test; teach setup and clean-up at the start; dig into the manual; ocean material every class; 4 hour sessions; 2 or 3 teams not yet chosen.
+Claude's words: all of the wording, the timing, the jobs, the measuring method and the answer key. Not yet taught.
+Buoyancy table: weights are from the X Academy Underwater Robotics workbook (used with permission). Starred volumes are Claude's calculation (weight divided by 1.45 g/cm³ for PVC, 7.85 for rebar), not measurements. Pipe, foam and motor values are as X Academy had them; foam and motor are unchecked.
+Not checked: whether the kit frames use the same 1/2 inch PVC fittings as the table; the fuse and connectors on the two existing robots; the hang-in-water method with your scale.
+To do: standards, date, try the timing. Not linked from the menu or home page. -->
+
+**Learning goals.** Students can set up and clean up the work area without being walked through it. They can say why something floats or sinks, measure the volume of a part, and compare a prediction with what happened.
+
+## Print
+
+- [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
+- [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one for the wall
+
+## Have ready
+
+- The two ROVs, control boxes, 12 V supply on a GFCI outlet
+- Tub or pool deep enough to drive in
+- A kitchen scale that reads to 1 g and can hold a whole robot
+- A cup of water, thread, toothpicks
+- Five each of the loose PVC parts you have, some foam, some rebar
+- Spare foam, zip ties, flush cutters, towels, safety glasses
+
+<div class="callout warning" markdown="1">
+**Safety.** Before any robot is powered: you check that the supply is on a GFCI outlet, the power wire has its fuse, no bare wire shows and every wet connection is sealed. Supply and control box stay dry and away from the edge. Hands out of the water and off the propellers before power goes on. Unplug before anyone picks a robot up.
+</div>
+
+## The session
+
+Times are a guide. Keep the order.
+
+| About | Block | What happens |
+|---|---|---|
+| 30 min | Setup routine | Introduce the card. Assign the four jobs. Run setup once, then again for speed. |
+| 20 min | Ocean opener | [The Problems Behind the Tasks]({{ '/rov2027/start-ocean-problems/' | relative_url }}), [slides]({{ '/rov2027/ocean-problems-slides/' | relative_url }}) |
+| 20 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
+| 45 min | Measure | Part 2 and the table. Groups take different parts and share results. |
+| 15 min | Break | |
+| 20 min | Predict again | Count the parts on a robot and fill out the table. |
+| 45 min | Water | Part 3. Test, trim with foam, test again. One group in the water, the others finish the table. |
+| 20 min | Manual | Part 4. |
+| 25 min | Clean up | Students run the card. You check, and do not tidy. |
+
+## Facilitator notes
+
+**Setup and clean-up.** Teach it once, properly, today. After that, ask "what is left on your card?" and wait. Rotate jobs each session.
+
+**Teams.** Use groups of 3 or 4 and reshuffle next time. Nothing here needs a fixed team.
+
+**Measuring volume.** Put a cup of water on the scale and zero it. Hang the part on a thread so it is fully under and touches nothing. The reading in grams is the volume in cm³. Tilt fittings to let air out. Push foam under with a toothpick. Five identical parts at once, divided by five, hides less error than one.
+
+**Predictions.** Do not correct them before the water test. A wrong prediction with a reason is the useful one.
+
+**Manual.** Give each pair one piece of the [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), to read and explain standing up:
+
+| Piece | Printed pages |
+|---|---|
+| How points are scored | 4 |
+| Task 1 | 20 to 23 |
+| Task 2 | 23 to 26 |
+| Task 3, the float | 26 to 27 |
+| Safety and inspection | 33 to 36 |
+
+Each pair answers three things: what scores, what is limited, what they still do not know. Keep the unanswered questions on a sheet for session 4.
+
+**A new student.** Safety talk first, then a job on the card and a returning student to teach it.
+
+**If you run long**, cut the second water test, not the clean up.
+
+## Answer key
+
+Every PVC part is the same plastic, so weight divided by volume should be close to 1.45 for each. A part far from that was measured wrong or is not the same PVC. Rebar should be near 7.85.
+
+A robot with volume larger than weight should float. Slightly positive is the target. The table ignores the tether and anything not listed, so a small miss is expected. Students should name what was left out.

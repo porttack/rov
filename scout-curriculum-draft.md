@@ -4,14 +4,68 @@ title: "Scout curriculum: first draft"
 permalink: /scout-curriculum/draft/
 ---
 <!-- DRAFT NOTES, delete before publishing.
-Eric's words: none yet. Eric said the ROV Scout Journey was his first whack at the Scout ROV Curriculum.
-Claude's words: the competency names and the session-by-session assignments below are all Claude's first guesses, made from each session's title, subtitle and clock. Nothing was checked against the session pages' "Students leave with" lists.
-Sessions 5 to 11 are outlines in the Journey, so their rows are guesses about what they will become.
-To do: Eric keeps, cuts and renames competencies; decide how many a Scout should reach; decide what "reaching" one means (a check-off? a build? a talk?). Not linked from the menu or home page. -->
+Eric's words and choices (2026-12-26): the list of topics, the decision to group by high-level competencies, float as its own item, soldering being less important at Scout level, motor controllers for variable speed, requirements reading being called out, ocean and mission as its own category.
+Claude's words: the wording of the outline, the core/stretch split, the coverage ratings, and these additions Eric did not name: thruster placement, hand tools, tether handling, comparing alternatives, build vs. buy, the test log, most of the ocean row and the float sub-items. The old ten competencies and the dot grid were Claude's first guesses from session titles, subtitles and clocks.
+Checked: safety and float facts against the 2027 SCOUT Manual (printed pp. 4, 26-27, 33-47). Not read: MATE's "Expected Work Practices" tech bulletin, the SeaMATE pictures, narration and videos, and the 2027 lessons (titles only, so they have no column).
+The X Academy workbook is in attic/ (gitignored). X Academy is a friend and Eric says he can use it as he wants (2026-12-26). Nothing is copied here yet. Its shared login and Wi-Fi password must never go on a page.
+To do: Eric decides core vs. stretch (especially float autonomy and documentation), what "every student" vs. "the team" must do, and what counts as reaching a competency. Not linked from the menu or home page. -->
 
-*Draft, not linked from anywhere. A first guess at the core competencies, laid over the [ROV Scout Journey](/rovmate/). A dot means the session teaches it. Change any of it.*
+*Draft, not linked from anywhere. Change any of it.*
 
-## The competencies
+## Outline
+
+Core is what a Scout should get to. Stretch is for those ready for more.
+
+| # | Competency | Core | Stretch |
+|---|---|---|---|
+| 1 | Safety and workmanship | Deck and shop habits, setup and cleanup, no sharps, shrouded props, neat control box | Running the team's own inspection check |
+| 2 | Electricity and wiring | Voltage, current, ground, conductivity, switches, fuses, system diagram (SID), crimps, Powerpoles, heat shrink, solder-shrink connectors, waterproofing, strain relief, tether | DC-DC (step-down only), power budget, soldering |
+| 3 | Motion and control | Motors and thrusters, voltage reversal, motor controllers, variable speed with PWM, servos | H-bridge internals, physical computing |
+| 4 | Mechanical and buoyancy | Frame, hand tools, buoyancy and trim, thruster placement | 3D design, fluid power |
+| 5 | Testing and troubleshooting | Multimeter, finding a fault one step at a time, testing in water | Keeping a test log |
+| 6 | Engineering process | Reading the manual and interpreting requirements, comparing alternatives, design and iteration | Project management, build vs. buy |
+| 7 | Operating, teamwork and communication | Piloting, tether handling, team player, organization, presentation and speaking | Technical documentation, leading a demo run |
+| 8 | Ocean and mission | Why each task exists, the real work it models, what the data means | Connecting a task to current research |
+| 9 | Float | Ways to sink and rise, surface power and its fuse, the float's SID, temperature readings, a temperature against depth graph | A program that runs the profile on its own |
+
+## The first sessions
+
+Four hours each. [Session 1 lesson plan]({{ '/scout-curriculum/session-1/' | relative_url }}).
+
+| | 1. Predict and test | 2. Electricity and power wire | 3. Motor control and connections | 4. Requirements and design | 5. Build and diagram |
+|---|---|---|---|---|---|
+| **Goal** | Guess, measure, find out | Electricity they can measure | Variable speed, joints that survive water | Choose a design and say why | Frame, thrusters and tether together |
+| **Ocean opener** | Problems behind the tasks | Seagrass and cloudy water | Working in space | Floats and the water column | Green crab or midwater |
+| **Manual** | What it asks, how it scores | Task 1, power rules | Task 2, sealing, strain relief, fluid power | Task 3, one list of requirements | Documents, spec sheet, inspection |
+| **Short lesson** | Weight, displaced water | Voltage, current, ground, fuse, meter | Motor controllers, PWM | Comparing alternatives | Reading and drawing a SID |
+| **Hands-on** | Setup routine, measure, water test | Meter stations, reversing switch, crimps, solder-shrink, power wire | Variable speed motor, seal, strain relief, claws | Sketch, test on props, buoyancy table | Build, wire, draw own SID |
+| **Extra** | Explain a missed prediction | Find a planted fault | Plot speed against stick position | Cartesian diver | Start the float |
+| **Done when** | Predictions and results side by side | Each took a meter reading, wire passes | A motor runs both ways at varying speed | Requirements list and a design | Dry power-up passes, SID drawn |
+| **Have ready** | Scale, water, sheets, power check | Meters, kits, connectors, heat gun | Motor controllers you have already tried | Manual pages, props or stand-ins | PVC, motors, tether, checklist |
+
+Sessions 6 to 9: first water with the new robot, payload and float, then two practices.
+
+## Where each one is taught now
+
+"Taught" means there is real material, "thin" a mention, "outline" a Journey session not yet written.
+
+| Competency | Earlier ten | Journey sessions | SeaMATE slides | X Academy workbook |
+|---|---|---|---|---|
+| Safety and workmanship | Yes, no cleanup | Taught (1, 4) | Taught, cleanup thin | Short safety list |
+| Electricity and wiring | Yes | Taught (2-4) | Strong | Ohm's law, voltage drop, power budget, fuse, tether |
+| Motors and reversing | Yes | Taught (3-4), on/off switches | Taught | Taught |
+| Variable speed, motor controllers, servos | No | No | None found | Strong |
+| Mechanical and buoyancy | Yes | Taught (2, 4) | Strong | Strong, with a buoyancy table and torque |
+| Testing and troubleshooting | Yes | Taught (4) | Strong | Thin |
+| Reading the manual and requirements | Phrase in "Design process" | Tagged in 1, no activity | Thin | None |
+| Design, iteration, comparing options | Yes | Design cycle in 1 | Design cycle deck | Build first, then redesign |
+| Piloting and tether handling | Yes | First flight in 1, outline (5) | Thin | Control layout, no practice plan |
+| Presentation and speaking | Yes | Outline (10, 11) | None found | Mentioned only |
+| Teamwork, organization, project management | Yes | Company naming in 2, outline (9) | For mentors | Small teams, thin |
+| Ocean and mission | No | Thin (1), outline (11) | Older practice mission | None |
+| Float | No | Outline (7, 8) | None found | None (has a temperature sensor lesson) |
+
+## The earlier draft: ten competencies
 
 <ol class="comp-list">
 <li><strong>Safety and shop practice.</strong> Water and power together, tools, eye protection, a pool-deck routine.</li>
@@ -26,7 +80,7 @@ To do: Eric keeps, cuts and renames competencies; decide how many a Scout should
 <li><strong>Teamwork and communication.</strong> Company roles, documentation, a presentation.</li>
 </ol>
 
-## The Journey, session by session
+## The earlier draft over the Journey, session by session
 
 <table class="comp-table">
 <thead><tr><th>Session</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr></thead>
