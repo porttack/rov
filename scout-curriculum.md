@@ -20,6 +20,7 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material.
 - [Session 1: predict, measure, test]({{ '/scout-curriculum/session-1/' | relative_url }}), with its slides, sheets and organizers
 - [Session 2: electricity and the power wire]({{ '/scout-curriculum/session-2/' | relative_url }})
 - [Session 3: motor control and connections]({{ '/scout-curriculum/session-3/' | relative_url }})
+- [Session 4: requirements and design]({{ '/scout-curriculum/session-4/' | relative_url }})
 
 ## For the room
 
