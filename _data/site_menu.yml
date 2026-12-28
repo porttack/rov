@@ -27,8 +27,14 @@
 - title: SLV ROV
   url: https://slvrov.porttack.com/
   external: true
-- title: Learn
+- title: CompSci @ Porttack
   url: https://learn.porttack.com/
+  external: true
+- title: 3D Tools
+  url: https://3d.porttack.com/
+  external: true
+- title: Luanti Classroom
+  url: https://luanti-classroom.porttack.com/
   external: true
 - title: porttack.com
   url: https://porttack.com/
