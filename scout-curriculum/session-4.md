@@ -67,7 +67,7 @@ Do not print these.
 | Stand-ins for a few of this season's props, built roughly to the manual's sizes | Testing on props |
 | Tape measures, the scale, calculators | Buoyancy table and float size |
 | Cardboard, pipe offcuts, string, tape, hooks and clips | Rough models |
-| Clear bottles with caps, pen caps, modeling clay | Cartesian diver |
+| Clear bottles with caps, a few kinds of unopened condiment packet | Cartesian diver |
 
 <div class="callout warning" markdown="1">
 **Safety.** Rough models do not get powered. Glasses on for cutting pipe. Nobody goes into or leans over the big tank without an adult there. Nothing plugged in goes near the water today.

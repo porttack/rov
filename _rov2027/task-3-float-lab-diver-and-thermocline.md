@@ -23,7 +23,8 @@ extra_links:
 - NGSS and California CS standards are NOT on this page. The brief suggested codes; I did not verify any of them. Suggested, unverified: MS-PS1 density, MS-ESS2-6, MS-ETS1-2 (Scout); HS-ETS1-2 (Ranger). Pull the verbatim text before anyone cites them.
 - Slides were viewed in headless Chrome (a few slides each). Worksheets were printed to PDF to check they are two pages. Nothing has been tried with students, and none of the lab steps were run.
 - Sources: 2027 SCOUT Manual, Task 3, printed pp. 26 and 29; 2027 RANGER Manual, Task 3, p. 50 (temperature and light every 0.5 m).
-- I have NOT run either activity. The Cartesian diver is a standard classroom demonstration; the layered tank is the brief's suggestion. Try both once first: the diver needs just enough air in the pen cap to barely float.
+- I have NOT run either activity. The Cartesian diver is a standard classroom demonstration; the layered tank is the brief's suggestion. Try both once first: pick a condiment packet that just barely floats.
+- 2026-12-27: the pen cap was replaced with a condiment packet, after the University of Hawaii handout linked below. The build steps are Claude's wording.
 - Use warm tap water, not hot. Put the tank on a tray.
 - Added 2026-12-14: a drawing of the Scout float's size and power limits (2027 SCOUT Manual, Task 3, pp. 26 to 27). It is not a design for a float.
 - Reworked 2026-12-14 at the teacher's request: a Plan table (manual references with links, points for Scout and Ranger, minutes) replaced The period; Ranger-only slides, rows and sections are tagged R; the Materials list was moved to the top or dropped (nothing but pencils). Sessions are 2 to 4 hours, not 45 minutes, so the minutes are the old plan's and are likely short for an engaged class. The manual references and points in the table were added from the manuals' printed pages and have not been checked line by line.
@@ -33,7 +34,7 @@ This is the hands-on companion to [Reading the Water Column]({{ '/rov2027/task-3
 
 ## Materials
 
-- A clear plastic bottle with a cap, a pen cap or small dropper, water.
+- A clear plastic bottle with a cap (about 500 mL), water, a few kinds of unopened condiment packet and a glass to test them in.
 - A clear tank or tall jar, cold water with blue food coloring, warm tap water with red food coloring, a spoon, thermometers, a tray.
 - For the sensor part: a waterproof temperature sensor on a string and a board to read it.
 
@@ -56,7 +57,19 @@ You can do this lesson on your own.
 3. Open the answer key below to check your own work. Where the lab asks for your own measurements, the key tells you what pattern to expect, not exact numbers.
 4. Tell your teacher one thing that surprised you.
 
-You need a clear plastic bottle with a cap, a pen cap, a clear glass or jar, warm and cold water, food coloring and a thermometer. If you do not have a thermometer, skip part 2 and use the practice profile in Reading the Water Column. Allow about 40 minutes.
+You need a clear plastic bottle with a cap, a few condiment packets, a clear glass or jar, warm and cold water, food coloring and a thermometer. If you do not have a thermometer, skip part 2 and use the practice profile in Reading the Water Column. Allow about 40 minutes.
+
+## Make the diver
+
+A packet of ketchup or soy sauce already has a little air sealed inside, so there is nothing to fill or balance.
+
+1. Drop a few packets in a glass of water. Pick one that just barely floats. One that sinks will not work, and one that rides high may be too hard to sink.
+2. Push it into the bottle, fill the bottle to the very top and cap it tight.
+3. Squeeze, then let go.
+
+Squeezing raises the pressure of the water inside the bottle. That pressure squeezes the air in the packet into less room, so the packet keeps less water out of the way and gets less upward push. It sinks. Going deeper in a pool raises the pressure too. Squeezing fakes depth.
+
+Another version of this activity, with photos: [Cartesian Divers, University of Hawaii](https://www.soest.hawaii.edu/oceanfest/downloads/Cartesian_Divers_(rev.Sept2012).pdf){:target="_blank" rel="noopener"} (PDF).
 
 ## Learning goals
 
@@ -74,7 +87,7 @@ Slides and sections marked <span class="rbadge">R</span> are Ranger only; a Scou
 | Slides | What | In the manual | Points: Scout / Ranger | Minutes |
 |---|---|---|---|---|
 | 1 | Launch: A real float changes its volume, not its mass | none | none | 5 |
-| 2 and 3 | Cartesian diver: Fill the bottle to the top with a pen cap holding a small air bubble, cap it and squeeze | not in the manual | none | 15 |
+| 2 and 3 | Cartesian diver: Put a condiment packet in a full bottle, cap it and squeeze | not in the manual | none | 15 |
 | 4 and 5 | Thermocline tank: Cold blue water in the bottom | not in the manual | none | 20 |
 | 6 | Going further | not in the manual | none | 15 |
 | 7 | Points: Where Task 3's points are | [Scout pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27); [Ranger pp. 46 to 53](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf#page=47) | 50 / 70 | 2 |
