@@ -17,7 +17,7 @@ Each session teaches two things:
 <div class="season"><p><strong>The 2027 competition.</strong> This year's tasks, rules and ocean theme. See <a href="{{ '/2027/scoutlessons/' | relative_url }}">the 2027 Scout lessons</a>.</p></div>
 </div>
 
-## Lessons
+## Session / Lesson Plans
 
 The [season overview]({{ '/scout-curriculum/overview/' | relative_url }}) has the goals and pacing for all nine sessions. Each plan has the timing and the teacher notes.
 
