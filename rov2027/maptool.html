@@ -14,6 +14,7 @@ DRAFT NOTES (delete before publishing)
 - The prompt text and the straight-line guess are Claude's wording. The straight-line guess is a sanity check, not a forecast.
 - The map uses no outside requests unless a student ticks "Show a map background", which loads OpenStreetMap tiles. Not tried on the school network.
 - Land (added 2026-12-13): rov2027/land.js is Natural Earth 1:50m land (public domain), simplified to 0.02 degrees by tools/build_landmap.py (source: the ne_50m_land.geojson file at github.com/nvkelso/natural-earth-vector, not re-checked against naturalearthdata.com). Loaded only when Land is ticked. Lakes are skipped; islands under 0.004 square degrees are dropped. "Flat" is plain latitude and longitude as x and y; "Projected" is Mercator. Which one MATE's competition map uses is unknown (the manual only says it has latitude and longitude lines).
+- Finer coastlines (2026-12-28): rov2027/land-detail.js is Natural Earth 1:10m for the areas the tool zooms into (BOXES in the same script).
 - Nothing is saved in the browser. The page has not been opened in a browser by Claude; only the parsing and KML code was run in Node.
 -->
 <title>Hurricane Map Tool</title>
@@ -419,15 +420,28 @@ const unymap = y => isMerc() ? unmercLat(y) : y * 180 / Math.PI;
 // Names for what is in view: [name, south, north, west, east]. The first box that holds a spot wins.
 const LANDS = [['Hawaii', 18, 23, -161, -154], ['Cuba', 19.8, 23.3, -85, -74], ['Hispaniola', 17.5, 20.1, -74.5, -68],
   ['Florida', 24.5, 30.8, -87.5, -80], ['Mexico', 14.5, 26, -118, -86.5], ['Central America', 7, 18, -92, -77],
-  ['United States', 25, 49, -125, -66], ['Philippines', 5, 19.5, 116.5, 127], ['Taiwan', 21.8, 25.4, 120, 122.1],
+  ['Louisiana', 28.8, 31, -93.8, -89.7], ['Louisiana', 28.8, 30, -89.7, -88.9], ['North Carolina', 34.7, 36.5, -79.5, -75.3],
+  ['North Carolina', 34, 34.7, -78.2, -76], ['South Carolina', 32.5, 33.8, -80.5, -79.1], ['United States', 25, 49, -125, -66], ['Philippines', 5, 19.5, 116.5, 127], ['Taiwan', 21.8, 25.4, 120, 122.1],
   ['Japan', 30, 42, 129, 146], ['Korea', 34, 39, 126, 130], ['China', 21, 41, 105, 122]];
 const WATERS = [['Gulf of Mexico', 18, 30.7, -98, -81], ['Caribbean Sea', 9, 22, -89, -60], ['Atlantic Ocean', 0, 60, -82, -5],
   ['South China Sea', 0, 23, 105, 121], ['East China Sea', 24, 34, 118, 129], ['Sea of Japan', 35.6, 50, 128, 140],
   ['Philippine Sea', 5, 30, 121.3, 140], ['Pacific Ocean', -60, 60, 100, 180], ['Pacific Ocean', -60, 60, -180, -77]];
-function onLand(lon, lat) {
+// The finer coastline where the whole view fits inside one of its regions, the coarse world map otherwise.
+function ringBox(r) {
+  let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
+  for (let i = 0; i < r.length; i += 2) { a = Math.min(a, r[i]); b = Math.max(b, r[i]); c = Math.min(c, r[i + 1]); d = Math.max(d, r[i + 1]); }
+  return [a, b, c, d];
+}
+function coast(lonMin, lonMax, latMin, latMax) {
+  const region = (window.LAND_DETAIL || []).find(g => lonMin >= g.box[0] && latMin >= g.box[1] && lonMax <= g.box[2] && latMax <= g.box[3]);
+  const rings = region ? region.rings : window.LAND || [];
+  if (!rings.boxes) rings.boxes = rings.map(ringBox);
+  return rings;
+}
+function onLand(rings, lon, lat) {
   let inside = false;
-  window.LAND.forEach((r, j) => {
-    const b = window.LANDBOX[j];
+  rings.forEach((r, j) => {
+    const b = rings.boxes[j];
     if (lon < b[0] || lon > b[1] || lat < b[2] || lat > b[3]) return;
     for (let i = 0, k = r.length - 2; i < r.length; k = i, i += 2) {
       if ((r[i + 1] > lat) !== (r[k + 1] > lat) && lon < (r[k] - r[i]) * (lat - r[i + 1]) / (r[k + 1] - r[i + 1]) + r[i]) inside = !inside;
@@ -436,11 +450,11 @@ function onLand(lon, lat) {
   return inside;
 }
 // Put each name at its roomiest spot: far from the coast and the edges, and clear of the practice storm.
-function placeNames(v, P) {
+function placeNames(rings, v, P) {
   const nx = 30, ny = 22, cw = W / nx, ch = H / ny, cell = [];
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
     const x = (i + 0.5) * cw, y = (j + 0.5) * ch;
-    cell.push(onLand((v.cx + (x - W / 2) / v.k) * 180 / Math.PI, unymap(v.cy - (y - H / 2) / v.k)));
+    cell.push(onLand(rings, (v.cx + (x - W / 2) / v.k) * 180 / Math.PI, unymap(v.cy - (y - H / 2) / v.k)));
   }
   const best = {};
   const eye = practicing() ? P(storm.lon, storm.lat) : null, R = 0.9 * v.k * Math.PI / 180;
@@ -455,10 +469,23 @@ function placeNames(v, P) {
     for (let b = 0; b < ny; b++) for (let a = 0; a < nx; a++) if (cell[b * nx + a] !== land) room = Math.min(room, Math.hypot((a - i) / 2, b - j));
     if (!best[hit[0]] || room > best[hit[0]].room) best[hit[0]] = { room, x, y, land };
   }
+  // a state's name makes the country's name redundant
+  if (['Louisiana', 'North Carolina', 'South Carolina', 'Florida'].some(n => best[n] && best[n].room >= 1.4)) delete best['United States'];
   return Object.keys(best).filter(n => best[n].room >= 1.4).map(n => {
     const b = best[n];
     return `<text x="${b.x.toFixed(1)}" y="${b.y.toFixed(1)}" text-anchor="middle" font-size="19" ${b.land ? 'font-weight="700" fill="#4d4527"' : 'font-style="italic" fill="#0f3553"'} paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round" opacity="0.9">${n}</text>`;
   }).join('');
+}
+// The student's own reading from step 1, as a red dot. Off the map, it waits at the nearest edge.
+function myDot(P) {
+  const la = complete($('myLat').value, 'lat'), lo = complete($('myLon').value, 'lon');
+  if (!la || !lo) return '';
+  const [px, py] = P(lo.v, la.v);
+  const x = Math.max(12, Math.min(W - 12, px)), y = Math.max(36, Math.min(H - 30, py));
+  const off = x !== px || y !== py;
+  let s = `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="#d5201a" stroke="#fff" stroke-width="2.5"/>`;
+  if (off) s += `<text x="${x < W / 2 ? x + 13 : x - 13}" y="${Math.max(30, y + 5).toFixed(1)}" text-anchor="${x < W / 2 ? 'start' : 'end'}" font-size="15" font-weight="700" fill="#a3120d" paint-order="stroke" stroke="#fff" stroke-width="3">your point is off the map</text>`;
+  return s;
 }
 function autoView(pts) {
   if (!pts.length && practicing()) return { cx: storm.clon * Math.PI / 180, cy: ymap(storm.clat), k: W / (5 * Math.PI / 180) };
@@ -498,15 +525,11 @@ function drawMap(forExport) {
   const credits = [];
   if (practicing()) credits.push('Storm: Hurricane Isabel, NASA');
   if (showTiles) credits.push('\u00a9 OpenStreetMap contributors');
-  if (window.LAND && !showTiles) {
-    if (!window.LANDBOX) window.LANDBOX = window.LAND.map(r => {
-      let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
-      for (let i = 0; i < r.length; i += 2) { a = Math.min(a, r[i]); b = Math.max(b, r[i]); c = Math.min(c, r[i + 1]); d = Math.max(d, r[i + 1]); }
-      return [a, b, c, d];
-    });
+  const rings = coast(lonMin, lonMax, latMin, latMax);
+  if (rings.length && !showTiles) {
     let d = '';
-    window.LAND.forEach((r, j) => {
-      const bx = window.LANDBOX[j];
+    rings.forEach((r, j) => {
+      const bx = rings.boxes[j];
       if (bx[1] < lonMin || bx[0] > lonMax || bx[3] < latMin || bx[2] > latMax) return;
       for (let i = 0; i < r.length; i += 2) {
         const q = P(r[i], r[i + 1]);
@@ -540,7 +563,7 @@ function drawMap(forExport) {
     s += `<line x1="0" y1="${y.toFixed(1)}" x2="${W}" y2="${y.toFixed(1)}" stroke="#5b6b7b" stroke-width="1" opacity="0.55"/>`;
     s += `<text x="6" y="${(y - 4).toFixed(1)}" font-size="13" fill="#2b3945" ${halo}>${fmtDM(Math.round(la * 600) / 600, 'lat')}</text>`;
   }
-  if (window.LAND && !showTiles) s += placeNames(v, P);
+  if (rings.length && !showTiles) s += placeNames(rings, v, P);
   // lines
   const path = pts => pts.map(p => P(p.lon, p.lat).map(n => n.toFixed(1)).join(',')).join(' ');
   if (obs.length > 1) s += `<polyline points="${path(obs)}" fill="none" stroke="#202020" stroke-width="3" stroke-linejoin="round"/>`;
@@ -567,9 +590,10 @@ function drawMap(forExport) {
     s += label(x, y, i, [isNaN(o.wind) ? 'predicted' : `predicted ${o.wind} km/h`]);
   });
   if (!obs.length && !hunt) s += `<text x="${W / 2}" y="${H / 2}" font-size="20" text-anchor="middle" fill="#2b3945">Enter the data sheet to plot the points</text>`;
-  if (hunt && revealed) { const [x, y] = P(storm.lon, storm.lat); s += `<path d="M${x - 22} ${y}H${x + 22}M${x} ${y - 22}V${y + 22}" stroke="#b42318" stroke-width="2.5"/>`; }
+  if (hunt && revealed) { const [x, y] = P(storm.lon, storm.lat); s += `<path d="M${x - 22} ${y}H${x + 22}M${x} ${y - 22}V${y + 22}" stroke="#111" stroke-width="2.5"/>`; }
+  s += myDot(P);
   s += `</g>`;
-  if (credits.length) s += `<text x="${W - 6}" y="${H - 6}" font-size="11" text-anchor="end" fill="#111" ${halo}>${xmlEsc(credits.join('. '))}</text>`;
+  if (credits.length) s += `<text x="${W - 6}" y="15" font-size="11" text-anchor="end" fill="#111" ${halo}>${xmlEsc(credits.join('. '))}</text>`;
   s += `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" fill="none" stroke="#333"/>`;
   // key
   s += `<text x="10" y="${H + 20}" font-size="14" font-weight="700" fill="#111">Saffir-Simpson hurricane wind scale (wind speed, km/h)</text>`;
@@ -611,10 +635,12 @@ function zoomBy(f, e) {
 }
 
 /* ---------- eye check ---------- */
-// Complete means degrees, minutes and a hemisphere (or a minus sign), so nothing is judged half typed.
+// Finished means degrees with a direction letter, which is typed last: minutes left out are zero.
+// A minus sign comes first, so it also needs the minutes before the reading counts.
 function complete(s, axis) {
   const p = parseCoord(s, axis);
-  return p && !p.noHem && (s.match(/\d+(?:\.\d+)?/g) || []).length >= 2 ? p : null;
+  if (!p || p.noHem) return null;
+  return /[NSEW]/i.test(s) || (s.match(/\d+(?:\.\d+)?/g) || []).length >= 2 ? p : null;
 }
 function practiceCheck(out) {
   ['myLat', 'myLon'].forEach((id, i) => $(id).classList.toggle('bad', !!$(id).value.trim() && !parseCoord($(id).value, i ? 'lon' : 'lat')));
@@ -626,7 +652,7 @@ function practiceCheck(out) {
     const ok = dLat <= 5.001 && dLon <= 5.001;
     bits.push(`Latitude is off by ${dLat.toFixed(1)}', longitude by ${dLon.toFixed(1)}'.`);
     bits.push(ok ? '<span class="ok">Both within 5 arcminutes. You found it.</span>' : '<span class="no">Not yet.</span>');
-  } else bits.push('Give degrees, minutes and a direction in both boxes.');
+  } else bits.push('Give a position and a direction in both boxes.');
   if (revealed) bits.push(`The eye is at ${fmtDMS(storm.lat, 'lat')}, ${fmtDMS(storm.lon, 'lon')}.`);
   out.innerHTML = bits.join('<br>');
 }
@@ -689,7 +715,7 @@ function needData() { if (!observed().length) { alert('Enter the data sheet firs
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.dataset && t.dataset.t) { (t.dataset.t === 'd' ? rows : pred)[+t.dataset.r][+t.dataset.c] = t.value; updateAll(); }
-  else if (['myLat', 'myLon', 'trLat', 'trLon'].includes(t.id)) eyeCheck();
+  else if (['myLat', 'myLon', 'trLat', 'trLon'].includes(t.id)) { eyeCheck(); render(); }
   if (t.dataset && t.dataset.t) eyeCheck();
 });
 // pasting a whole table (tabs or commas, many lines) into any data box fills the table
@@ -717,6 +743,8 @@ let landAsked = false;
 function ensureLand() {
   if (window.LAND || landAsked) return;
   landAsked = true;
+  const fine = document.createElement('script'); fine.src = '/rov2027/land-detail.js'; fine.onload = render;
+  document.head.appendChild(fine);
   const sc = document.createElement('script'); sc.src = '/rov2027/land.js';
   sc.onload = render;
   sc.onerror = () => { landAsked = false; alert('The coastline file did not load.'); };
