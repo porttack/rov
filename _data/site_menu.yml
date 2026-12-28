@@ -3,7 +3,7 @@
 # external: true marks a link that leaves this site.
 - title: Home
   url: /
-- title: ROV Curriculum (Scout)
+- title: Scout ROV Curriculum
   url: /scout-curriculum/
 - title: MATE 2027 Scout
   url: /2027/scoutlessons/

@@ -568,3 +568,5 @@ details#this-season-2027 { background: #e6f2fb; border-color: #2a7fb8; summary {
   font-size: 18px; font-weight: 800; letter-spacing: 0.1em; line-height: 1.4; text-transform: uppercase;
   -webkit-print-color-adjust: exact; print-color-adjust: exact;
 }
+.slides-icon { width: 1.05em; height: 1.05em; vertical-align: -0.17em; margin-left: 3px; }
+a:has(> .slides-icon) { white-space: nowrap; }
