@@ -60,6 +60,9 @@ DRAFT NOTES (delete before publishing)
   .check { list-style:none; margin:6px 0 0; padding:0; }
   .check li { padding:3px 0; font-size:14px; }
   .check b { display:inline-block; min-width:56px; }
+  label.pick { display:flex; gap:6px; align-items:center; font-weight:600; }
+  [hidden] { display:none !important; }
+  .draft-sticker { display:inline-block; transform:rotate(-4deg); margin-left:8px; padding:0 8px; vertical-align:4px; border:3px solid #b42318; border-radius:6px; color:#b42318; background:#fff; font-size:15px; font-weight:800; letter-spacing:0.1em; line-height:1.4; text-transform:uppercase; }
   .toolbar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:0 0 8px; font-size:14px; }
   .toolbar label { display:inline-flex; gap:5px; align-items:center; margin:0; color:var(--ink); }
   /* embedded in a lesson or a slide: ?embed=map | eye | plot | predict */
@@ -83,7 +86,7 @@ DRAFT NOTES (delete before publishing)
 </head>
 <body>
 <header>
-  <h1>Hurricane Map Tool</h1>
+  <h1>Hurricane Map Tool <span class="draft-sticker">Beta</span></h1>
   <p>Type or paste the data sheet, and the map plots every point, labels each with its wind speed and shows the Saffir-Simpson key. It also checks your eye reading and writes the AI prompt. Nothing here is saved, so download your files before you close the page.</p>
   <p class="hint">Scout teams only need step 1. Ranger teams do all four. Why 5 arcminutes, and how to read a map: <a href="/rov2027/task-2-find-the-eye/">Find the Eye</a>.</p>
 </header>
@@ -92,17 +95,26 @@ DRAFT NOTES (delete before publishing)
 <div class="controls">
 
 <details open id="d1">
-<summary>1. Check the eye position</summary>
+<summary>1. Read the eye of the hurricane</summary>
 <div class="body">
-  <p class="hint">Report latitude and longitude in degrees, minutes and seconds. You must be within 5 arcminutes (5') of the true position, on both. Type a position any way you like: <b>18 28 N</b>, <b>18°28'30" N</b> or <b>-153.1833</b>.</p>
+  <label class="pick" id="practiceLabel"><input type="checkbox" id="practice"> Practice with a random hurricane on this map</label>
+  <p class="hint" id="introPractice">Find the eye of the hurricane on the map and type its position. It is checked when both boxes are complete.</p>
+  <p class="hint" id="introOwn">Read the eye from your own map picture first. This box does not show a picture. It only compares your reading with the picture's answer. <a href="/rov2027/hurricane-practice/">Hurricane Path Practice</a> makes practice sheets with answer keys.</p>
+  <p class="hint">Type the degrees, a space, the minutes and the direction letter. Add seconds as a third number if you want them. Each position must be within 5 arcminutes (5') of the true one.</p>
   <div class="two">
-    <div><label for="myLat">My latitude</label><input type="text" id="myLat" placeholder="18°28' N"></div>
-    <div><label for="myLon">My longitude</label><input type="text" id="myLon" placeholder="153°11' W"></div>
-    <div><label for="trLat">Practice answer, latitude</label><input type="text" id="trLat"></div>
-    <div><label for="trLon">Practice answer, longitude</label><input type="text" id="trLon"></div>
+    <div><label for="myLat">My latitude</label><input type="text" id="myLat"></div>
+    <div><label for="myLon">My longitude</label><input type="text" id="myLon"></div>
   </div>
-  <div class="out" id="eyeOut">Fill in all four boxes to see how close you are.</div>
-  <p class="hint">At the competition you only get one try and nobody tells you the answer. This box is for practice with MATE's posted examples, where the answer is given.</p>
+  <div class="two" id="ownAnswer">
+    <div><label for="trLat">The picture's answer, latitude</label><input type="text" id="trLat"></div>
+    <div><label for="trLon">The picture's answer, longitude</label><input type="text" id="trLon"></div>
+  </div>
+  <div class="out" id="eyeOut"></div>
+  <div class="row" id="practiceButtons">
+    <button type="button" id="newStorm">New hurricane</button>
+    <button type="button" class="alt" id="reveal">Show the answer</button>
+  </div>
+  <p class="hint">At the competition you only get one try and nobody tells you the answer.</p>
 </div>
 </details>
 
@@ -166,14 +178,13 @@ DRAFT NOTES (delete before publishing)
       <button type="button" class="alt" id="zin" aria-label="Zoom in">+</button>
       <button type="button" class="alt" id="zout" aria-label="Zoom out">&minus;</button>
       <button type="button" class="alt" id="fit">Fit all points</button>
-      <label>Map <select id="proj"><option value="flat">Flat (x is longitude, y is latitude)</option><option value="merc">Projected (Mercator)</option></select></label>
-      <label><input type="checkbox" id="land" checked> Land</label>
+      <label><input type="checkbox" id="proj"> Projected (Mercator)</label>
       <label><input type="checkbox" id="showTime"> Times</label>
       <label><input type="checkbox" id="showPres"> Pressure</label>
       <label id="tilesLabel"><input type="checkbox" id="tiles"> Street map background (needs Projected; loads from OpenStreetMap)</label>
     </div>
     <div id="mapHost"></div>
-    <p class="hint noprint" style="margin:6px 0 0">Drag to move the map, scroll to zoom. Grid lines are in degrees and minutes. Flat is the coordinate plane from math class: equal steps in degrees across and up. Projected is how Google Earth's flat maps and most charts are drawn: north and south stretch toward the poles so shapes keep their angles. The coastlines are simplified, so use the grid, not the coast, to read a position.</p>
+    <p class="hint noprint" style="margin:6px 0 0">Drag to move the map, scroll to zoom. Grid lines are in degrees and minutes. Unchecked, the map is flat: the coordinate plane from math class: equal steps in degrees across and up. Projected is how Google Earth's flat maps and most charts are drawn: north and south stretch toward the poles so shapes keep their angles. The coastlines are simplified, so use the grid, not the coast, to read a position.</p>
   </div>
 </div>
 </div>
@@ -307,6 +318,32 @@ const blankRow = () => ['', '', '', '', '', ''];
 let rows = Array.from({ length: 8 }, blankRow);
 let pred = Array.from({ length: 4 }, () => ['', '', '']);
 let manualView = null;           // {cx, cy, k} once the student pans or zooms
+let storm = null, revealed = false;   // the practice hurricane: {lat, lon, clat, clon} in decimal degrees
+// Water near a coast, so there is land in view: [south, north, west, east, toward land in degrees of latitude, of longitude].
+const SEAS = [
+  [17.4, 18.4, -156.6, -154.2, 1.2, 0],      // south of Hawaii
+  [16.4, 17.4, -105.0, -102.6, 1.2, 0],      // off western Mexico
+  [32.4, 33.4, -77.4, -75.8, 1.2, -0.5],     // off the Carolinas
+  [27.2, 27.9, -93.0, -89.5, 1.4, 0],        // Gulf of Mexico
+  [15.0, 17.0, 123.4, 124.4, 0, -1.6],       // east of the Philippines
+  [31.0, 31.9, 133.6, 136.4, 1.6, 0]         // south of Japan
+];
+function newStorm() {
+  const b = SEAS[Math.floor(Math.random() * SEAS.length)];
+  const pick = (lo, hi) => Math.round((lo + Math.random() * (hi - lo)) * 60) / 60;   // to the arcminute
+  const lat = pick(b[0], b[1]), lon = pick(b[2], b[3]);
+  // the view leans toward the coast and is not centered on the eye
+  storm = { lat, lon, clat: lat + b[4] * 0.7 + pick(-0.2, 0.2), clon: lon + b[5] * 0.7 + pick(-0.6, 0.6) };
+  revealed = false; manualView = null;
+}
+// The practice hurricane shows only while the map has no data of the student's own.
+function practicing() { return $('practice').checked && !observed().length && !predicted().length; }
+// The clouds are Hurricane Isabel, 10 September 2003 (NASA MODIS, public domain), with the ocean made
+// see-through. The eye is at the exact center of the picture.
+function drawStorm(P, k) {
+  const [x, y] = P(storm.lon, storm.lat), R = 0.9 * k * Math.PI / 180;
+  return `<image href="/assets/img/rov2027/hurricane-overlay.png" x="${(x - R).toFixed(1)}" y="${(y - R).toFixed(1)}" width="${(2 * R).toFixed(1)}" height="${(2 * R).toFixed(1)}"/>`;
+}
 const W = 900, H = 640, KEYH = 70;
 
 const $ = id => document.getElementById(id);
@@ -375,11 +412,56 @@ function refreshDerived() {
 /* ---------- map ---------- */
 const merc = lat => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI / 180) / 2));
 const unmercLat = y => Math.atan(Math.sinh(y)) * 180 / Math.PI;
-const isMerc = () => $('proj').value === 'merc';
+const isMerc = () => $('proj').checked;
 // the vertical map coordinate: stretched (Mercator) or plain latitude (flat)
 const ymap = lat => isMerc() ? merc(Math.max(-85, Math.min(85, lat))) : lat * Math.PI / 180;
 const unymap = y => isMerc() ? unmercLat(y) : y * 180 / Math.PI;
+// Names for what is in view: [name, south, north, west, east]. The first box that holds a spot wins.
+const LANDS = [['Hawaii', 18, 23, -161, -154], ['Cuba', 19.8, 23.3, -85, -74], ['Hispaniola', 17.5, 20.1, -74.5, -68],
+  ['Florida', 24.5, 30.8, -87.5, -80], ['Mexico', 14.5, 26, -118, -86.5], ['Central America', 7, 18, -92, -77],
+  ['United States', 25, 49, -125, -66], ['Philippines', 5, 19.5, 116.5, 127], ['Taiwan', 21.8, 25.4, 120, 122.1],
+  ['Japan', 30, 42, 129, 146], ['Korea', 34, 39, 126, 130], ['China', 21, 41, 105, 122]];
+const WATERS = [['Gulf of Mexico', 18, 30.7, -98, -81], ['Caribbean Sea', 9, 22, -89, -60], ['Atlantic Ocean', 0, 60, -82, -5],
+  ['South China Sea', 0, 23, 105, 121], ['East China Sea', 24, 34, 118, 129], ['Sea of Japan', 35.6, 50, 128, 140],
+  ['Philippine Sea', 5, 30, 121.3, 140], ['Pacific Ocean', -60, 60, 100, 180], ['Pacific Ocean', -60, 60, -180, -77]];
+function onLand(lon, lat) {
+  let inside = false;
+  window.LAND.forEach((r, j) => {
+    const b = window.LANDBOX[j];
+    if (lon < b[0] || lon > b[1] || lat < b[2] || lat > b[3]) return;
+    for (let i = 0, k = r.length - 2; i < r.length; k = i, i += 2) {
+      if ((r[i + 1] > lat) !== (r[k + 1] > lat) && lon < (r[k] - r[i]) * (lat - r[i + 1]) / (r[k + 1] - r[i + 1]) + r[i]) inside = !inside;
+    }
+  });
+  return inside;
+}
+// Put each name at its roomiest spot: far from the coast and the edges, and clear of the practice storm.
+function placeNames(v, P) {
+  const nx = 30, ny = 22, cw = W / nx, ch = H / ny, cell = [];
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const x = (i + 0.5) * cw, y = (j + 0.5) * ch;
+    cell.push(onLand((v.cx + (x - W / 2) / v.k) * 180 / Math.PI, unymap(v.cy - (y - H / 2) / v.k)));
+  }
+  const best = {};
+  const eye = practicing() ? P(storm.lon, storm.lat) : null, R = 0.9 * v.k * Math.PI / 180;
+  const marks = observed().concat(predicted()).map(p => P(p.lon, p.lat));
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const land = cell[j * nx + i], x = (i + 0.5) * cw, y = (j + 0.5) * ch;
+    const lon = (v.cx + (x - W / 2) / v.k) * 180 / Math.PI, lat = unymap(v.cy - (y - H / 2) / v.k);
+    const hit = (land ? LANDS : WATERS).find(n => lat >= n[1] && lat <= n[2] && lon >= n[3] && lon <= n[4]);
+    if (!hit || (eye && Math.hypot(x - eye[0], y - eye[1]) < R + 40)) continue;
+    if (marks.some(m => Math.abs(m[0] - x) < 130 && Math.abs(m[1] - y) < 45)) continue;
+    let room = Math.min((i + 1) / 2.5, (nx - i) / 2.5, j + 1, ny - j);   // names are wide, so sides count more
+    for (let b = 0; b < ny; b++) for (let a = 0; a < nx; a++) if (cell[b * nx + a] !== land) room = Math.min(room, Math.hypot((a - i) / 2, b - j));
+    if (!best[hit[0]] || room > best[hit[0]].room) best[hit[0]] = { room, x, y, land };
+  }
+  return Object.keys(best).filter(n => best[n].room >= 1.4).map(n => {
+    const b = best[n];
+    return `<text x="${b.x.toFixed(1)}" y="${b.y.toFixed(1)}" text-anchor="middle" font-size="19" ${b.land ? 'font-weight="700" fill="#4d4527"' : 'font-style="italic" fill="#0f3553"'} paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round" opacity="0.9">${n}</text>`;
+  }).join('');
+}
 function autoView(pts) {
+  if (!pts.length && practicing()) return { cx: storm.clon * Math.PI / 180, cy: ymap(storm.clat), k: W / (5 * Math.PI / 180) };
   if (!pts.length) return { cx: -76 * Math.PI / 180, cy: ymap(31), k: (W * 0.8) / (12 * Math.PI / 180) };
   let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
   for (const p of pts) {
@@ -399,7 +481,7 @@ function drawMap(forExport) {
   const showTiles = $('tiles').checked && isMerc() && !forExport;
   let s = `<svg id="map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H + KEYH}" font-family="Helvetica, Arial, sans-serif">`;
   s += `<defs><clipPath id="clip"><rect width="${W}" height="${H}"/></clipPath></defs>`;
-  s += `<rect width="${W}" height="${H + KEYH}" fill="#fff"/><g clip-path="url(#clip)"><rect width="${W}" height="${H}" fill="#e3edf5"/>`;
+  s += `<rect width="${W}" height="${H + KEYH}" fill="#fff"/><g clip-path="url(#clip)"><rect width="${W}" height="${H}" fill="${practicing() ? '#7fa8c9' : '#e3edf5'}"/>`;
   if (showTiles) {
     const z = Math.max(0, Math.min(12, Math.round(Math.log2(2 * Math.PI * v.k / 256)))), n = 2 ** z;
     const tx = lon => (lon + 180) / 360 * n, ty = lat => (Math.PI - merc(lat)) / (2 * Math.PI) * n;
@@ -414,8 +496,9 @@ function drawMap(forExport) {
     }
   }
   const credits = [];
+  if (practicing()) credits.push('Storm: Hurricane Isabel, NASA');
   if (showTiles) credits.push('\u00a9 OpenStreetMap contributors');
-  if ($('land').checked && window.LAND && !showTiles) {
+  if (window.LAND && !showTiles) {
     if (!window.LANDBOX) window.LANDBOX = window.LAND.map(r => {
       let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
       for (let i = 0; i < r.length; i += 2) { a = Math.min(a, r[i]); b = Math.max(b, r[i]); c = Math.min(c, r[i + 1]); d = Math.max(d, r[i + 1]); }
@@ -434,10 +517,19 @@ function drawMap(forExport) {
     s += `<path d="${d}" fill="#efe8cf" stroke="#7d7660" stroke-width="1" fill-rule="evenodd" stroke-linejoin="round"/>`;
     credits.push('Coastlines: Natural Earth');
   }
+  const hunt = practicing();
+  if (hunt) s += drawStorm(P, v.k);
   // grid: smallest step whose lines are at least 80 px apart
   const steps = [1 / 60, 1 / 12, 1 / 6, 0.25, 0.5, 1, 2, 5, 10, 20, 30];
   const step = steps.find(t => t * Math.PI / 180 * v.k >= 80) || 30;
   const halo = 'paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round"';
+  // while practicing, thin unlabeled lines every tenth of a step (or fifth), for reading between the labels
+  if (hunt) {
+    const minor = [1 / 60, 1 / 12, 1 / 6, 0.5, 1].find(t => t * Math.PI / 180 * v.k >= 28) || 1;
+    const thin = 'stroke="#1b2a38" stroke-width="0.6" opacity="0.35"';
+    for (let lo = Math.ceil(lonMin / minor) * minor; lo <= lonMax; lo += minor) { const x = P(lo, 0)[0].toFixed(1); s += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" ${thin}/>`; }
+    for (let la = Math.ceil(latMin / minor) * minor; la <= latMax; la += minor) { const y = P(0, la)[1].toFixed(1); s += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" ${thin}/>`; }
+  }
   for (let lo = Math.ceil(lonMin / step) * step; lo <= lonMax; lo += step) {
     const x = P(lo, 0)[0];
     s += `<line x1="${x.toFixed(1)}" y1="0" x2="${x.toFixed(1)}" y2="${H}" stroke="#5b6b7b" stroke-width="1" opacity="0.55"/>`;
@@ -448,6 +540,7 @@ function drawMap(forExport) {
     s += `<line x1="0" y1="${y.toFixed(1)}" x2="${W}" y2="${y.toFixed(1)}" stroke="#5b6b7b" stroke-width="1" opacity="0.55"/>`;
     s += `<text x="6" y="${(y - 4).toFixed(1)}" font-size="13" fill="#2b3945" ${halo}>${fmtDM(Math.round(la * 600) / 600, 'lat')}</text>`;
   }
+  if (window.LAND && !showTiles) s += placeNames(v, P);
   // lines
   const path = pts => pts.map(p => P(p.lon, p.lat).map(n => n.toFixed(1)).join(',')).join(' ');
   if (obs.length > 1) s += `<polyline points="${path(obs)}" fill="none" stroke="#202020" stroke-width="3" stroke-linejoin="round"/>`;
@@ -473,7 +566,8 @@ function drawMap(forExport) {
     s += `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" font-size="10" font-weight="700" text-anchor="middle" fill="#111">P${o.n}</text>`;
     s += label(x, y, i, [isNaN(o.wind) ? 'predicted' : `predicted ${o.wind} km/h`]);
   });
-  if (!obs.length) s += `<text x="${W / 2}" y="${H / 2}" font-size="20" text-anchor="middle" fill="#2b3945">Enter the data sheet to plot the points</text>`;
+  if (!obs.length && !hunt) s += `<text x="${W / 2}" y="${H / 2}" font-size="20" text-anchor="middle" fill="#2b3945">Enter the data sheet to plot the points</text>`;
+  if (hunt && revealed) { const [x, y] = P(storm.lon, storm.lat); s += `<path d="M${x - 22} ${y}H${x + 22}M${x} ${y - 22}V${y + 22}" stroke="#b42318" stroke-width="2.5"/>`; }
   s += `</g>`;
   if (credits.length) s += `<text x="${W - 6}" y="${H - 6}" font-size="11" text-anchor="end" fill="#111" ${halo}>${xmlEsc(credits.join('. '))}</text>`;
   s += `<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" fill="none" stroke="#333"/>`;
@@ -517,8 +611,31 @@ function zoomBy(f, e) {
 }
 
 /* ---------- eye check ---------- */
+// Complete means degrees, minutes and a hemisphere (or a minus sign), so nothing is judged half typed.
+function complete(s, axis) {
+  const p = parseCoord(s, axis);
+  return p && !p.noHem && (s.match(/\d+(?:\.\d+)?/g) || []).length >= 2 ? p : null;
+}
+function practiceCheck(out) {
+  ['myLat', 'myLon'].forEach((id, i) => $(id).classList.toggle('bad', !!$(id).value.trim() && !parseCoord($(id).value, i ? 'lon' : 'lat')));
+  if (!practicing()) { out.textContent = 'The map is showing your data. Press Clear in step 2 to get the practice hurricane back.'; return; }
+  const la = complete($('myLat').value, 'lat'), lo = complete($('myLon').value, 'lon');
+  const bits = [];
+  if (la && lo) {
+    const dLat = Math.abs(la.v - storm.lat) * 60, dLon = Math.abs(lo.v - storm.lon) * 60;
+    const ok = dLat <= 5.001 && dLon <= 5.001;
+    bits.push(`Latitude is off by ${dLat.toFixed(1)}', longitude by ${dLon.toFixed(1)}'.`);
+    bits.push(ok ? '<span class="ok">Both within 5 arcminutes. You found it.</span>' : '<span class="no">Not yet.</span>');
+  } else bits.push('Give degrees, minutes and a direction in both boxes.');
+  if (revealed) bits.push(`The eye is at ${fmtDMS(storm.lat, 'lat')}, ${fmtDMS(storm.lon, 'lon')}.`);
+  out.innerHTML = bits.join('<br>');
+}
 function eyeCheck() {
   const g = id => $(id).value, out = $('eyeOut');
+  const on = $('practice').checked;
+  $('introPractice').hidden = !on; $('practiceButtons').hidden = !on;
+  $('introOwn').hidden = on; $('ownAnswer').hidden = on;
+  if (on) { practiceCheck(out); return; }
   const mine = [parseCoord(g('myLat'), 'lat'), parseCoord(g('myLon'), 'lon')], tru = [parseCoord(g('trLat'), 'lat'), parseCoord(g('trLon'), 'lon')];
   const any = ['myLat', 'myLon', 'trLat', 'trLon'].some(id => g(id).trim());
   if (!any) { out.textContent = 'Fill in all four boxes to see how close you are.'; return; }
@@ -560,7 +677,7 @@ function loadText(text) {
   const t = parseTable(text);
   if (!t.length) { alert('No rows with a readable latitude and longitude were found.'); return; }
   rows = t.map(r => r.slice()); while (rows.length < 8) rows.push(blankRow());
-  manualView = null; buildTables(); updateAll();
+  manualView = null; buildTables(); updateAll(); eyeCheck();
 }
 function download(name, type, data) {
   const a = document.createElement('a');
@@ -573,14 +690,18 @@ document.addEventListener('input', e => {
   const t = e.target;
   if (t.dataset && t.dataset.t) { (t.dataset.t === 'd' ? rows : pred)[+t.dataset.r][+t.dataset.c] = t.value; updateAll(); }
   else if (['myLat', 'myLon', 'trLat', 'trLon'].includes(t.id)) eyeCheck();
+  if (t.dataset && t.dataset.t) eyeCheck();
 });
 // pasting a whole table (tabs or commas, many lines) into any data box fills the table
 $('dataTable').addEventListener('paste', e => {
   const text = (e.clipboardData || window.clipboardData).getData('text');
   if (/\n/.test(text.trim()) || /\t/.test(text)) { e.preventDefault(); loadText(text); }
 });
-$('loadEx').onclick = () => loadText(MANUAL);
-$('clearAll').onclick = () => { rows = Array.from({ length: 8 }, blankRow); manualView = null; buildTables(); updateAll(); };
+$('loadEx').onclick = () => { loadText(MANUAL); eyeCheck(); };
+$('clearAll').onclick = () => { rows = Array.from({ length: 8 }, blankRow); manualView = null; buildTables(); updateAll(); eyeCheck(); };
+$('practice').onchange = () => { manualView = null; $('myLat').value = $('myLon').value = ''; eyeCheck(); render(); };
+$('newStorm').onclick = () => { newStorm(); $('myLat').value = $('myLon').value = ''; eyeCheck(); render(); };
+$('reveal').onclick = () => { revealed = true; eyeCheck(); render(); };
 $('csvFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => loadText(r.result); r.readAsText(f); e.target.value = ''; };
 $('addRow').onclick = () => { rows.push(blankRow()); buildTables(); updateAll(); };
 $('addPred').onclick = () => { pred.push(['', '', '']); buildTables(); updateAll(); };
@@ -594,14 +715,13 @@ $('guess').onclick = () => {
 ['showTime', 'showPres', 'tiles'].forEach(id => $(id).onchange = render);
 let landAsked = false;
 function ensureLand() {
-  if (!$('land').checked || window.LAND || landAsked) return;
+  if (window.LAND || landAsked) return;
   landAsked = true;
   const sc = document.createElement('script'); sc.src = '/rov2027/land.js';
   sc.onload = render;
-  sc.onerror = () => { landAsked = false; $('land').checked = false; alert('The coastline file did not load.'); };
+  sc.onerror = () => { landAsked = false; alert('The coastline file did not load.'); };
   document.head.appendChild(sc);
 }
-$('land').onchange = () => { ensureLand(); render(); };
 function syncProj() { $('tiles').disabled = !isMerc(); $('tilesLabel').style.opacity = isMerc() ? 1 : 0.5; }
 $('proj').onchange = () => { manualView = null; syncProj(); render(); };
 $('fit').onclick = () => { manualView = null; render(); };
@@ -634,15 +754,18 @@ $('dlPng').onclick = () => {
 $('print').onclick = () => window.print();
 
 // Addresses for lessons and slides: ?embed=map|eye|plot|predict, &example=1 (the manual's data sheet),
-// &guess=1 (a straight-line guess for the predicted points), &proj=flat|merc, &land=0, &times=1,
+// &guess=1 (a straight-line guess for the predicted points), &proj=flat|merc, &times=1,
 // &myLat=, &myLon=, &trLat=, &trLon= (eye check boxes)
 (function () {
   const q = new URLSearchParams(location.search);
   if (q.get('embed')) document.body.dataset.embed = q.get('embed');
-  if (q.get('proj') === 'merc' || q.get('proj') === 'flat') $('proj').value = q.get('proj');
-  if (q.has('land')) $('land').checked = q.get('land') !== '0';
+  if (q.get('proj') === 'merc' || q.get('proj') === 'flat') $('proj').checked = q.get('proj') === 'merc';
   if (q.get('times')) $('showTime').checked = true;
   ['myLat', 'myLon', 'trLat', 'trLon'].forEach(id => { if (q.get(id)) $(id).value = q.get(id); });
+  // practice is the default on the full page; a lesson's embed or a filled-in link keeps the plain checker
+  newStorm();
+  $('practice').checked = !['embed', 'example', 'myLat', 'myLon', 'trLat', 'trLon'].some(n => q.has(n));
+  if (q.has('embed')) $('practiceLabel').hidden = true;
   if (q.get('example')) loadText(MANUAL);
   if (q.get('guess')) $('guess').click();
 })();
