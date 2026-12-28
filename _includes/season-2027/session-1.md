@@ -5,15 +5,15 @@
 
 ### Also print this season
 
-- [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
-- [Float organizer]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
+- [Task 1 organizer&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/task1-organizer/' | relative_url }}), front and back, one per student
+- [Float organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/floats-organizer/' | relative_url }}), page 1 today, page 2 saved for session 4
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener | [Robots That Watch the Ocean]({{ '/rov2027/floats-slides/' | relative_url }}?slides=1-8,14,15) | How floats work, and why: the worldwide float program. Left out: comparing real data, points and the pool activity. [Full deck]({{ '/rov2027/floats-slides/' | relative_url }}) |
-| Task 1 | [Task 1, Scout]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=1-9) | The story and the points. Left out: run planning and the closing sentence. [Full deck]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) |
+| Ocean opener | [Robots That Watch the Ocean&nbsp;{% include slides-icon.html %}]({{ '/rov2027/floats-slides/' | relative_url }}?slides=1-8,14,15) | How floats work, and why: the worldwide float program. Left out: comparing real data, points and the pool activity. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/floats-slides/' | relative_url }}) |
+| Task 1 | [Task 1, Scout&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=1-9) | The story and the points. Left out: run planning and the closing sentence. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}) |
 
 ### Ocean opener
 
@@ -21,7 +21,7 @@
 
 ### The task
 
-**Task 1.** The slides tell the ocean story, then show the points, and students fill them in on the organizer. Then give each group one part to read in the 2027 SCOUT Manual, [starting at page 20](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21) (pages 20 to 22). Each group writes on the back of its [Task 1 organizer]({{ '/scout-curriculum/task1-organizer/' | relative_url }}) and explains its part standing up:
+**Task 1.** The slides tell the ocean story, then show the points, and students fill them in on the organizer. Then give each group one part to read in the 2027 SCOUT Manual, [starting at page 20](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=21) (pages 20 to 22). Each group writes on the back of its [Task 1 organizer&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/task1-organizer/' | relative_url }}) and explains its part standing up:
 
 | Part | Steps |
 |---|---|
@@ -29,7 +29,7 @@
 | Green crabs | Deploy the new trap, return the old one |
 | Seafloor observatory | Node, sensor, connection |
 
-The deck ends with a [team talk slide]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=10) (plan your run) and an [exit ticket slide]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=11) (one sentence). Neither has a worksheet. The back of the organizer asks much the same, so use them only if there is time. They are not the team retro, which each team fills in at clean-up.
+The deck ends with a [team talk slide&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=10) (plan your run) and an [exit ticket slide&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task1-summary-scout-slides/' | relative_url }}?slides=11) (one sentence). Neither has a worksheet. The back of the organizer asks much the same, so use them only if there is time. They are not the team retro, which each team fills in at clean-up.
 
 With fewer than three groups, you or another adult read the parts left over with whoever finishes first. Keep the unanswered questions for session 4. Scoring across all tasks and safety inspection move to session 2.
 

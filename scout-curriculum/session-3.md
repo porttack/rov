@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 3: motor control and connections"
 permalink: /scout-curriculum/session-3/
+session: 3
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: 4 hour sessions; Scouts will use motor controllers; strain relief and tethers matter; ocean material every class; dig into the manual; duty card, team retro, one minute table talk.
@@ -9,6 +11,8 @@ Claude's words: all wording, timing, the bench steps, the seal and pull tests, t
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 23-26, 38-42, 47, 59). SeaMATE slides and videos are linked, not copied; videos not watched.
 To check: which motor controller (its voltage range, wiring, what it does when the signal is lost); that a meter across the motor leads gives a readable number on it; whether your meters read resistance high enough to show a leak in salt water; try the whole bench once yourself. FLUID-004S (p. 41) against the syringe hydraulics diagram note (p. 59): ask MATE or the regional coordinator.
 To do: standards, date. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can connect a motor controller and check it before powering it, run a motor at different speeds in both directions, seal a wet connection and test the seal, and say what strain relief protects.
 
@@ -51,7 +55,7 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-3-sheet/' | relative_url }}), front and back, one per student
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-3-sheet/' | relative_url }}), front and back, one per student
 - The duty card and team retro, one per team
 
 ## Slides to show

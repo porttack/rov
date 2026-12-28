@@ -4,13 +4,13 @@
 
 ### Also print this season
 
-- [Green crab organizer]({{ '/rov2027/crab-organizer/' | relative_url }}), page 1 today
+- [Green crab organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/crab-organizer/' | relative_url }}), page 1 today
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (green crab) | [Green Crab]({{ '/rov2027/crab-slides/' | relative_url }}?slides=1-8) | The green crab story. Left out: the trap swap, the trapping model and points. [Full deck]({{ '/rov2027/crab-slides/' | relative_url }}) |
+| Ocean opener (green crab) | [Green Crab&nbsp;{% include slides-icon.html %}]({{ '/rov2027/crab-slides/' | relative_url }}?slides=1-8) | The green crab story. Left out: the trap swap, the trapping model and points. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/crab-slides/' | relative_url }}) |
 
 ### Pages
 

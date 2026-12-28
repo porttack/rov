@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 6: first water and troubleshooting"
 permalink: /scout-curriculum/session-6/
+session: 6
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: 4 hour sessions; troubleshooting and multimeters matter; piloting matters; dig into the manual; ocean material every class; duty card, team retro, one minute table talk.
@@ -9,6 +11,8 @@ Claude's words: all wording, timing, the planted faults, drive drills, worksheet
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 37, 43-48). Existing slides linked.
 To check: our tank's depth and the regional's times; try each planted fault once; this session assumes the robot passed the session 5 check, or close to it.
 To do: standards, date. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can find a fault by testing instead of guessing, put a checked robot in the water safely, trim it, and drive it on purpose.
 
@@ -53,10 +57,10 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-6-sheet/' | relative_url }}), front and back, one per student
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-6-sheet/' | relative_url }}), front and back, one per student
 - This year's pool rules from the manual, one set per team
 - Session 5's inspection sheet for each robot
-- [Table talk feedback form]({{ '/scout-curriculum/table-talk-form/' | relative_url }}), if you want written feedback
+- [Table talk feedback form&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/table-talk-form/' | relative_url }}), if you want written feedback
 - The duty card and team retro, one per team
 
 ## Slides to show
@@ -67,7 +71,7 @@ Do not print these.
 |---|---|---|
 | Short lesson | [Troubleshooting slides]({{ '/scout-curriculum/angelfish-troubleshooting-pictures/' | relative_url }}?slides=1,4-8,10-18,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vTqmRzMcibVbk7c2fuwQFP7KXkfP8fc69AoR6ZLEIQu3HubhruIKn_XGyrjcQNOVqNQcZ_7uDl5gsJ2/pub?start=false&loop=false&delayms=3000)) | The four steps and three faults (fault slides reworded). Left out: when to troubleshoot, a repeated diagram and the closing recap. |
 
-Also for this session: [Pool crew slides]({{ '/scout-curriculum/pool-crew-slides/' | relative_url }}) (draft), before the drive drills.
+Also for this session: [Pool crew slides&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/pool-crew-slides/' | relative_url }}) (draft), before the drive drills.
 
 ## Order early
 

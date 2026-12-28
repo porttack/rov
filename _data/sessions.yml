@@ -1,0 +1,7 @@
+# Scout sessions, in order. _includes/session-nav.html reads this; change a name here and in the page title together.
+- {n: 1, name: "Predict, measure, test"}
+- {n: 2, name: "Electricity and the power wire"}
+- {n: 3, name: "Motor control and connections"}
+- {n: 4, name: "Requirements and design"}
+- {n: 5, name: "Build and diagram"}
+- {n: 6, name: "First water and troubleshooting"}

@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 4: requirements and design"
 permalink: /scout-curriculum/session-4/
+session: 4
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: 4 hour sessions; dig into the manual and interpret requirements; float is its own competency; buoyancy table; comparing designs; ocean material every class; duty card, team retro, one minute table talk.
@@ -9,6 +11,8 @@ Claude's words: all wording, timing, the worksheet, the made-up float example, t
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 26-31, 38, 41). Existing slides linked.
 To check: build or borrow stand-in props; ask MATE or the regional coordinator whether the float's manual pumps and syringes (pp. 27-28) are affected by FLUID-004S (p. 41), and whether our regional wants float documentation early.
 To do: standards, date. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can turn pages of the manual into a list of requirements, compare more than one idea against that list, and choose one and say why.
 
@@ -47,9 +51,9 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-4-sheet/' | relative_url }}), front and back, one per student
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-4-sheet/' | relative_url }}), front and back, one per student
 - The float pages of this year's manual, one set per group
-- [Table talk feedback form]({{ '/scout-curriculum/table-talk-form/' | relative_url }}), if you want written feedback
+- [Table talk feedback form&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/table-talk-form/' | relative_url }}), if you want written feedback
 - The duty card and team retro, one per team
 
 ## Slides to show

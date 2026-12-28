@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 1: predict, measure, test"
 permalink: /scout-curriculum/session-1/
+session: 1
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: two PVC ROVs already built from ROV-in-a-Bag kits and never in water; measure buoyancy and test; teach setup and clean-up at the start; dig into the manual; ocean material every class; 4 hour sessions; 2 or 3 teams not yet chosen. Also Eric's: two tables per team, lock the correct wheels, chairs back, own tools put away about hourly, tank outside, ROV and float into boxes, unfinished work in a box, food clean-up, a student checker per team and a parent over them, supply request list, a shared team retro for the binder with names and colors, every team has every responsibility.
@@ -9,6 +11,8 @@ Claude's words: all of the wording, the timing, the jobs, the measuring method a
 Buoyancy table: weights are from the X Academy Underwater Robotics workbook (used with permission). Starred volumes are Claude's calculation (weight divided by 1.45 g/cm³ for PVC, 7.85 for rebar), not measurements. Pipe, foam and motor values are as X Academy had them; foam and motor are unchecked.
 Not checked: whether the kit frames use the same 1/2 inch PVC fittings as the table; the fuse and connectors on the two existing robots; the hang-in-water method with your scale.
 To do: standards, date, try the timing. Not linked from the menu or home page. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can set up and clean up the work area without being walked through it. They can say why something floats or sinks, measure the volume of a part, and compare a prediction with what happened.
 
@@ -57,11 +61,11 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
-- [Buoyancy organizer]({{ '/scout-curriculum/buoyancy-organizer/' | relative_url }}), front and back, one per student
-- [Setup and clean-up card]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
-- [Team retro]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
-- [Supply requests]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-1-sheet/' | relative_url }}), front and back, one per student
+- [Buoyancy organizer&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/buoyancy-organizer/' | relative_url }}), front and back, one per student
+- [Setup and clean-up card&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/setup-card/' | relative_url }}), one per team
+- [Team retro&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/team-retro/' | relative_url }}), one per team, two pages, three-hole punched
+- [Supply requests&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/supply-requests/' | relative_url }}), one for the wall
 - [Competency checklist]({{ '/competencies/checklist/' | relative_url }}), one per student, for the binder
 
 ## Slides to show
@@ -70,13 +74,13 @@ Do not print these.
 
 | When | Deck | What you will see |
 |---|---|---|
-| Setup | [EDGE]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
-| Setup | [Workspace and workmanship]({{ '/scout-curriculum/workspace-slides/' | relative_url }}) | All |
-| Table talk | [Table talk]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
-| Start of Measure | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-15) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | Sink, float, density and measuring volume, with MATE's pictures mixed in. Left out: the examples, trim and pressure, which come later today. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| Setup | [EDGE&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/edge-slides/' | relative_url }}) | All |
+| Setup | [Workspace and workmanship&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/workspace-slides/' | relative_url }}) | All |
+| Table talk | [Table talk&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/table-talk-slides/' | relative_url }}) | All |
+| Start of Measure | [Buoyancy&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=1-15) with its organizer. Read the [teacher notes]({{ '/scout-curriculum/buoyancy-notes/' | relative_url }}) first. | Sink, float, density and measuring volume, with MATE's pictures mixed in. Left out: the examples, trim and pressure, which come later today. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
 | During Measure, or any time | [Buoyancy simulator](https://phet.colorado.edu/sims/html/buoyancy-basics/latest/buoyancy-basics_all.html){:target="_blank" rel="noopener"} (PhET) | Blocks you drag into water. Opens in a new window. |
-| Start of Predict again | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=16,17), the two worked examples | Only the two worked examples. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
-| After the first water test | [Buoyancy]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=18-26) | Only the end: trimming, flotation examples, trapped air, and pressure and depth. [Full deck]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| Start of Predict again | [Buoyancy&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=16,17), the two worked examples | Only the two worked examples. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
+| After the first water test | [Buoyancy&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}?slides=18-26) | Only the end: trimming, flotation examples, trapped air, and pressure and depth. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/buoyancy-slides/' | relative_url }}) |
 
 ## Have ready
 
@@ -100,7 +104,7 @@ Times are a guide. Keep the order.
 
 | About | Block | What happens |
 |---|---|---|
-| 25 min | Setup routine | [EDGE slides]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
+| 25 min | Setup routine | [EDGE slides&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/edge-slides/' | relative_url }}) first. Then teach the card with EDGE. Each team puts a name by each duty, moves its tables and gets tools out, then does it again for speed. |
 | 25 min | Ocean opener | This season's topic (see This season, above) |
 | 15 min | Predictions | Safety talk, then Part 1 of the sheet. Each student writes alone before talking. |
 | 30 min | Measure | Part 2 and the table. Groups take different parts and share results. |
@@ -151,7 +155,7 @@ From MATE's AngelFish kit guide, made by SeaMATE. They are linked, not copied. A
 |---|---|---|
 | [General ROV Safety](https://docs.google.com/presentation/d/e/2PACX-1vQEQXSIhGcaffHC5DnCaiZvovV9TKEB17tKZ3Zyfhsxfqh1SduKwSiyXOxY7IypGIFTXM5WuVWv5vUF/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/safety/' | relative_url }})) | Slides, 22 | Setup: the new student safety talk |
 | [ROV 101 and ROV Design](https://docs.google.com/presentation/d/e/2PACX-1vTxSTfTTV6Y601BRUoN1joIKW8vRKHoN4OZ3epYmaFIOA5eGM7X1GRqINjU6NK2Yuo8Pe1LIJ9sbXBU/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/rov-101/' | relative_url }})) | Slides, 22 | Teacher preparation, or a few slides at the start |
-| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Instead of our buoyancy slides, with [its organizer]({{ '/scout-curriculum/buoyancy-organizer-seamate/' | relative_url }}) |
+| [ROV Buoyancy](https://docs.google.com/presentation/d/e/2PACX-1vT4lhGP8Euf1IuZu-spJrXZLpItdY2G_Tg93Rrn5PXLhHocZvjfpOekKVaBAUf0K3CzC6KVbnQ4yTFL/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/buoyancy/' | relative_url }})) | Slides, 20 | Instead of our buoyancy slides, with [its organizer&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/buoyancy-organizer-seamate/' | relative_url }}) |
 
 No AngelFish video fits this session: theirs are about building the kit, not predicting and measuring.
 

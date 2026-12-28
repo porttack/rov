@@ -4,14 +4,14 @@
 
 ### Also print this season
 
-- [Solar panel organizer]({{ '/rov2027/solar-panel-organizer/' | relative_url }}), page 1 today (Parts 1 and 2)
+- [Solar panel organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/solar-panel-organizer/' | relative_url }}), page 1 today (Parts 1 and 2)
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (working in space) | [Solar Panel Pit Stop]({{ '/rov2027/solar-panel-slides/' | relative_url }}?slides=1-7) | The opening story. Left out: the breaker and plug, carrying the panel, points and team planning. [Full deck]({{ '/rov2027/solar-panel-slides/' | relative_url }}) |
-| Manual | [Task 2 summary, Scout]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}?slides=1-8) | The story and the points. Left out: run planning and the closing sentence. [Full deck]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) |
+| Ocean opener (working in space) | [Solar Panel Pit Stop&nbsp;{% include slides-icon.html %}]({{ '/rov2027/solar-panel-slides/' | relative_url }}?slides=1-7) | The opening story. Left out: the breaker and plug, carrying the panel, points and team planning. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/solar-panel-slides/' | relative_url }}) |
+| Manual | [Task 2 summary, Scout&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}?slides=1-8) | The story and the points. Left out: run planning and the closing sentence. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task2-summary-scout-slides/' | relative_url }}) |
 
 ### The task
 

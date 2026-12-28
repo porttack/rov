@@ -1,0 +1,12 @@
+{%- comment -%} One line: breadcrumb, then previous and next session. Pages set "session: N". {%- endcomment -%}
+{%- assign prev_n = page.session | minus: 1 -%}
+{%- assign next_n = page.session | plus: 1 -%}
+{%- assign prev = site.data.sessions | where: "n", prev_n | first -%}
+{%- assign next = site.data.sessions | where: "n", next_n | first -%}
+<nav class="comp-nav" aria-label="Scout sessions">
+<span><a href="{{ '/scout-curriculum/' | relative_url }}">Scout curriculum</a> · <a href="{{ '/competencies/' | relative_url }}">Competencies</a></span>
+<span class="steps">
+{%- if prev %}<a href="{{ '/scout-curriculum/session-' | append: prev.n | append: '/' | relative_url }}" title="{{ prev.n }}. {{ prev.name }}">← {{ prev.n }}</a>{% endif -%}
+{%- if next %}<a href="{{ '/scout-curriculum/session-' | append: next.n | append: '/' | relative_url }}" title="{{ next.n }}. {{ next.name }}">{{ next.n }}. {{ next.name }} →</a>{% endif -%}
+</span>
+</nav>

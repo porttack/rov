@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 2: electricity and the power wire"
 permalink: /scout-curriculum/session-2/
+session: 2
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: 4 hour sessions; ocean material every class; dig into the manual; duty card, team retro, one minute table talk; Scouts do not need to solder with an iron; only Eric signs checks.
@@ -9,6 +11,8 @@ Claude's words: all wording, timing, the meter and power wire checks, table talk
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 4, 33-41). SeaMATE decks are linked, not copied; only their text was read.
 To check: what your kits already include (fuse, holder, Powerpoles); that your meters have a continuity beep; try the power wire once yourself before class.
 To do: standards, date. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can take a voltage reading and a continuity check, say what a fuse protects, make a motor run both ways with a switch, and make a power wire that passes a check.
 
@@ -49,7 +53,7 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-2-sheet/' | relative_url }}), front and back, one per student
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-2-sheet/' | relative_url }}), front and back, one per student
 - The duty card and team retro, one per team
 
 ## Slides to show

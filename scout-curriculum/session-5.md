@@ -2,6 +2,8 @@
 layout: page
 title: "Scout session 5: build and diagram"
 permalink: /scout-curriculum/session-5/
+session: 5
+draft: true
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Eric's words and choices: 4 hour sessions; build the robot; dig into the manual; ocean material every class; teams at two tables; duty card, team retro, one minute table talk.
@@ -9,6 +11,8 @@ Claude's words: all wording, timing, the worksheet, the inspection check, table 
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 34-35, 37-42, 49-50, 59). Videos not watched.
 To check: which documents our regional wants and when (p. 59); run the inspection check once on one of the two kit ROVs; this session assumes session 4 ended with a choice.
 To do: standards, date. -->
+
+{% include session-nav.html %}
 
 **Learning goals.** Students can draw a diagram of their own wiring with a fuse on it, build and wire to their plan, check their robot against the safety rules, and power it up dry.
 
@@ -50,7 +54,7 @@ What is inside changes each year.
 
 ## Print
 
-- [Student sheet]({{ '/scout-curriculum/session-5-sheet/' | relative_url }}), front and back, one per student
+- [Student sheet&nbsp;{% include print-icon.html %}]({{ '/scout-curriculum/session-5-sheet/' | relative_url }}), front and back, one per student
 - The inspection pages of this year's manual, one set per team
 - [Safety inspection sheet](https://drive.google.com/file/d/1iimtXa2Z9BTaMtp9ifOo8pDvF-XEsSq6/view?usp=sharing) (MATE; check it against this year's manual)
 - The duty card and team retro, one per team

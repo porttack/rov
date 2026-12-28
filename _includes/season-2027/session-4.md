@@ -4,14 +4,14 @@
 
 ### Also print this season
 
-- [Water column organizer]({{ '/rov2027/water-column-organizer/' | relative_url }}), page 1 today
+- [Water column organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/water-column-organizer/' | relative_url }}), page 1 today
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (the water column) | [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}?slides=1-9) | How a float profiles, and graphing temperature. Left out: light and depth, holding a depth, and points. [Full deck]({{ '/rov2027/water-column-slides/' | relative_url }}) |
-| After the requirements list | [Task 3 summary, Scout]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}?slides=1-5) | The float requirements. Left out: float planning and the closing sentence. [Full deck]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}) |
+| Ocean opener (the water column) | [Reading the Water Column&nbsp;{% include slides-icon.html %}]({{ '/rov2027/water-column-slides/' | relative_url }}?slides=1-9) | How a float profiles, and graphing temperature. Left out: light and depth, holding a depth, and points. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/water-column-slides/' | relative_url }}) |
+| After the requirements list | [Task 3 summary, Scout&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}?slides=1-5) | The float requirements. Left out: float planning and the closing sentence. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/task3-summary-scout-slides/' | relative_url }}) |
 
 ### Float pages
 
@@ -35,5 +35,5 @@ A common miss: the float's fuse is 5 A, smaller than the robot's 15 A.
 
 ### Season references
 
-- [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}) (slides)
+- [Reading the Water Column&nbsp;{% include slides-icon.html %}]({{ '/rov2027/water-column-slides/' | relative_url }}) (slides)
 - [2027 SCOUT Manual](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf), [pp. 26 to 31](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=27) and [38](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=39)

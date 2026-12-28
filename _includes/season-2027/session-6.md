@@ -4,13 +4,13 @@
 
 ### Also print this season
 
-- [Find the Eye organizer]({{ '/rov2027/find-the-eye-organizer/' | relative_url }}), front and back (Scouts skip Part 5)
+- [Find the Eye organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/find-the-eye-organizer/' | relative_url }}), front and back (Scouts skip Part 5)
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener (hurricane eyes) | [Find the Eye]({{ '/rov2027/find-the-eye-slides/' | relative_url }}?slides=1-18) | Finding the eye on a map. Left out: map projections, the manual data sheet and the AI prompt (Scouts skip these). [Full deck]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) |
+| Ocean opener (hurricane eyes) | [Find the Eye&nbsp;{% include slides-icon.html %}]({{ '/rov2027/find-the-eye-slides/' | relative_url }}?slides=1-18) | Finding the eye on a map. Left out: map projections, the manual data sheet and the AI prompt (Scouts skip these). [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/find-the-eye-slides/' | relative_url }}) |
 
 ### Pages
 

@@ -4,13 +4,13 @@
 
 ### Also print this season
 
-- [Seagrass organizer]({{ '/rov2027/seagrass-organizer/' | relative_url }}), page 1 today
+- [Seagrass organizer&nbsp;{% include print-icon.html %}]({{ '/rov2027/seagrass-organizer/' | relative_url }}), page 1 today
 
 ### Season slides
 
 | When | Deck | What you will see |
 |---|---|---|
-| Ocean opener | [Seagrass]({{ '/rov2027/seagrass-slides/' | relative_url }}?slides=1-7) | Eelgrass and cloudy water. Left out: the water sample, collecting and planting, and points. [Full deck]({{ '/rov2027/seagrass-slides/' | relative_url }}) |
+| Ocean opener | [Seagrass&nbsp;{% include slides-icon.html %}]({{ '/rov2027/seagrass-slides/' | relative_url }}?slides=1-7) | Eelgrass and cloudy water. Left out: the water sample, collecting and planting, and points. [Full deck&nbsp;{% include slides-icon.html %}]({{ '/rov2027/seagrass-slides/' | relative_url }}) |
 
 ### Rules and pages
 
