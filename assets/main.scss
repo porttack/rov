@@ -4,6 +4,9 @@
 // Minima's skin first, then the slice of learn.porttack.com's stylesheet that
 // ROV lessons use (lesson page, notes page, callouts, print rules). Copied,
 // not shared: two sites cannot share Sass without a third repo.
+// minima's default is 800px; wider so tables and lesson plans have room
+$content-width: 960px;
+
 @import "minima";
 
 .pathway-back {
