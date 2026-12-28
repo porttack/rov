@@ -29,6 +29,10 @@ This is the robot at work: a crew that checks before power, a pilot who can stop
 ● is for every Scout. ○ is going further.
 
 - ● Run the check with my team before power goes on
+- ● Connect a camera and get its picture on a screen
+- ○ Aim a camera so the pilot can see both the tool and the target, and say what it can’t see
+- ○ Add a tool that picks up, hooks or pushes something, and say why we chose that kind
+- ○ Try our tool on a prop, say what went wrong, and change it
 - ○ Drive to a spot and stop there
 - ○ Do one task prop three times in a row
 - ○ Feed and recover the tether without tangles
