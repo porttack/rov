@@ -383,71 +383,74 @@ const DECK_TITLE = "EDGE: How We Learn and Teach";
 const LESSON_HREF = "/scout-curriculum/session-1/";
 const SLIDES = [
   {
-    "kind": "title",
-    "kicker": "How we learn and teach",
-    "title": "EDGE",
-    "subtitle": "Explain, Demonstrate, Guide, Enable",
-    "notes": "EDGE is Scouting's Teaching EDGE method. Source: Scouting magazine, 'Living on the EDGE', blog.scoutingmagazine.org, May 5, 2017. About 10 minutes with the practice. Wording here is a paraphrase."
+    kind: "scene", scene: "cover",
+    kicker: "How we learn and teach",
+    title: "EDGE",
+    lines: ["Explain, Demonstrate, Guide, Enable"],
+    notes: "EDGE is Scouting's Teaching EDGE method. Source: Scouting magazine, 'Living on the EDGE', blog.scoutingmagazine.org, May 5, 2017. The wording and drawings here are ours."
   },
   {
-    "kind": "bullets",
-    "kicker": "Why",
-    "title": "You will learn things here, and you will teach them",
-    "bullets": [
-      "Someone new may join at any time",
-      "Your team needs more than one person who can do each job"
-    ],
-    "notes": "Ask who has taught someone something, and what went wrong."
+    kind: "scene", scene: "sandwich",
+    kicker: "Warm-up",
+    title: "Can you explain a sandwich?",
+    lines: ["Tell me how to make one", "I will do exactly what you say"],
+    notes: "Take a few instructions from the room, or go straight to the video. Acting it out with real food needs an allergy check first."
   },
   {
-    "kind": "bullets",
-    "kicker": "1. Explain",
-    "title": "Say what and why",
-    "bullets": [
-      "Name the skill",
-      "List the steps",
-      "Ask a question to check"
-    ],
-    "notes": "The teacher talks. Keep it short. A drawing helps."
+    kind: "youtube",
+    kicker: "Watch",
+    title: "Exact instructions",
+    youtube: "cDA3_5982h8",
+    credit: "Video: Josh Darnit, on YouTube",
+    bullets: ["What did the kids mean?", "What did they say?"],
+    notes: "Exact Instructions Challenge by Josh Darnit. Stop it whenever the class has the point."
   },
   {
-    "kind": "bullets",
-    "kicker": "2. Demonstrate",
-    "title": "Show it",
-    "bullets": [
-      "Use the real tool",
-      "Say what you are doing as you do it",
-      "Go slowly enough to follow"
-    ],
-    "notes": "The learner watches. Hands stay with the teacher."
+    kind: "strip",
+    kicker: "A better way",
+    title: "Four steps",
+    notes: "Each step adds something. The next four slides try them one at a time on the same skill."
   },
   {
-    "kind": "bullets",
-    "kicker": "3. Guide",
-    "title": "They try, you coach",
-    "bullets": [
-      "Their hands, not yours",
-      "Ask before you fix",
-      "This takes the longest"
-    ],
-    "notes": "This is the step people skip, and the one where adults and fast students take the tool back."
+    kind: "scene", scene: "explain", pause: 2,
+    kicker: "Round 1: Explain",
+    title: "Words only",
+    lines: ["Sit back to back", "Say what it is and why", "Say the steps. No looking"],
+    notes: "Pairs. The teacher in each pair gets one small skill: a figure eight knot or a paper boat, something the learner does not know yet. Have cord and paper ready. Give the teacher a finished one to hide. Stop at two minutes even if nobody is close, and do not let them peek."
   },
   {
-    "kind": "bullets",
-    "kicker": "4. Enable",
-    "title": "They do it on their own",
-    "bullets": [
-      "Step back",
-      "Let them finish",
-      "Next, they can teach it"
-    ],
-    "notes": "Enable means they can do it without you."
+    kind: "scene", scene: "demonstrate", pause: 2,
+    kicker: "Round 2: Demonstrate",
+    title: "Show, without talking",
+    lines: ["Face each other", "Do it slowly, once", "Learner: just watch"],
+    notes: "Same pairs, same skill. Ask: what did you see that words did not tell you? What did you miss because nobody said it?"
   },
   {
-    "kind": "bullets",
-    "kicker": "Badges: what I am looking for",
-    "title": "Where are you with a competency?",
-    "bullets": [
+    kind: "scene", scene: "guide", pause: 3,
+    kicker: "Round 3: Guide",
+    title: "They try, you coach",
+    lines: ["Learner holds it", "Teacher: hands behind your back", "Ask, do not fix"],
+    notes: "This is the step people skip, and the one where adults and fast students take the tool back. It takes the longest."
+  },
+  {
+    kind: "scene", scene: "enable", pause: 2,
+    kicker: "Round 4: Enable",
+    title: "Step away",
+    lines: ["Teacher walks away", "Learner does it alone", "Then teach someone else"],
+    notes: "Enable means they can do it without you. A pair that cannot yet goes back to Guide, and that is fine."
+  },
+  {
+    kind: "scene", scene: "grab",
+    kicker: "Spot the bad teacher",
+    title: "What went wrong?",
+    lines: ["Watch me teach", "Call out the problem", "Which step did I break?"],
+    notes: "Teach something badly on purpose: rush the explanation, skip the showing, take it out of their hands, or never let go. One fault at a time works best."
+  },
+  {
+    kind: "bullets",
+    kicker: "Badges: what I am looking for",
+    title: "Where are you with a competency?",
+    bullets: [
       "0. Not yet",
       "1. I have heard it explained",
       "2. I have seen it done",
@@ -455,44 +458,118 @@ const SLIDES = [
       "4. I can do it on my own",
       "Star: I have taught someone else, using EDGE"
     ],
-    "notes": "These are learner levels: where you are with a competency. EDGE is how we teach, so the two do not line up one to one. Levels are earned by showing, not by worksheets. A blank means not yet."
+    notes: "These are learner levels: where you are with a competency. EDGE is how we teach, so the two do not line up one to one. Levels are earned by showing, not by worksheets. A blank means not yet."
   },
   {
-    "kind": "bullets",
-    "kicker": "Try it",
-    "title": "Teach your partner one small thing",
-    "bullets": [
-      "Use all four steps",
-      "Then switch"
-    ],
-    "notes": "Pick something tiny from the room: reading the scale, locking a wheel, coiling a tether. Watch for the teacher taking it out of the learner's hands."
-  },
-  {
-    "kind": "bullets",
-    "kicker": "Try it",
-    "title": "Pick one to teach",
-    "bullets": [
-      "Tie a figure eight knot",
-      "Coil a cord so it does not tangle",
-      "Weigh something in a cup, zeroing the cup first",
-      "Fold a paper boat, then see if it floats",
-      "Invent a fourth move for rock, paper, scissors"
-    ],
-    "notes": "Leave this up during the five minutes. Have string, a cord, a scale, a cup, paper and a tub ready. If a pair does not know the skill, they learn it from a neighbor first, which is EDGE again.",
-    "pause": 5
-  },
-  {
-    "kind": "bullets",
-    "kicker": "Ask for what you need",
-    "title": "Say which step",
-    "bullets": [
-      "Can you explain it again?",
-      "Can you show me?",
-      "Can you watch me try?"
-    ],
-    "notes": "End here. Use these three questions all season."
+    kind: "scene", scene: "ask",
+    kicker: "Ask for what you need",
+    title: "Say which step",
+    lines: ["Can you explain it again?", "Can you show me?", "Can you watch me try?"],
+    notes: "End here. Use these three questions all season."
   }
 ];
+
+/* ---------- drawings (original): a teacher in blue, a learner in orange ---------- */
+const BLUE = "#2a7ae2", ORANGE = "#e8720c", INK = "#1b1f23", SKIN = "#f2c79b", ROPE = "#8a5a2b";
+// x is the middle of the body, y the floor. arms: where each hand is, from the shoulders. look: -1 left, 1 right.
+function Kid({ x, y = 340, color, left = [-52, 70], right = [52, 70], mood = "smile", look = 0 }) {
+  const sh = y - 150;
+  const mouth = { smile: "M-13 12 Q0 24 13 12", frown: "M-13 22 Q0 10 13 22", flat: "M-11 17 H11", open: "M-7 17 a7 8 0 1 0 14 0 a7 8 0 1 0 -14 0" }[mood];
+  return (
+    <g>
+      <path d={`M${x - 20} ${y - 60} V${y} M${x + 20} ${y - 60} V${y}`} stroke={INK} strokeWidth="18" strokeLinecap="round" />
+      <rect x={x - 38} y={sh - 8} width="76" height="108" rx="30" fill={color} />
+      {[left, right].map(([dx, dy], i) => { const sx = x + (i ? 28 : -28); return (
+        <g key={i}>
+          <path d={`M${sx} ${sh + 16} Q${(sx + x + dx) / 2 + (i ? 12 : -12)} ${sh + dy / 2 + 22} ${x + dx} ${sh + dy}`} fill="none" stroke={color} strokeWidth="18" strokeLinecap="round" />
+          <circle cx={x + dx} cy={sh + dy} r="11" fill={SKIN} />
+        </g>); })}
+      <g transform={`translate(${x} ${sh - 52})`}>
+        <circle r="42" fill={SKIN} />
+        <path d="M-42 -4 Q-40 -46 0 -44 Q42 -46 42 -4 Q20 -24 -8 -22 Q-30 -20 -42 -4Z" fill={INK} />
+        <circle cx={-14 + look * 8} cy="-4" r="5" fill={INK} /><circle cx={14 + look * 8} cy="-4" r="5" fill={INK} />
+        <path d={mouth} transform={`translate(${look * 6} 0)`} fill={mood === "open" ? INK : "none"} stroke={INK} strokeWidth="4" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+}
+// a figure eight knot, more or less
+function Knot({ x, y, s = 1, loose }) {
+  const d = loose ? "M-60 10 C-30 -40 10 40 30 0 S60 -20 64 20" : "M-62 24 C-30 24 -20 -34 6 -34 C34 -34 30 0 0 4 C-30 8 -28 40 4 40 C32 40 28 6 2 -8 C-12 -16 30 -24 62 -18";
+  return <g transform={`translate(${x} ${y}) scale(${s})`}><path d={d} fill="none" stroke={ROPE} strokeWidth="9" strokeLinecap="round" /></g>;
+}
+function Bubble({ x, y, w, h, tail, children }) {
+  return (
+    <g>
+      <path d={`M${tail[0]} ${tail[1]} L${x + w / 2 - 18} ${y + h - 4} L${x + w / 2 + 18} ${y + h - 4}Z`} fill="#fff" stroke={INK} strokeWidth="3" />
+      <rect x={x} y={y} width={w} height={h} rx="26" fill="#fff" stroke={INK} strokeWidth="3" />
+      {children}
+    </g>
+  );
+}
+const Word = ({ x, y, size = 30, color = INK, children }) => <text x={x} y={y} fontSize={size} fontWeight="800" fill={color} textAnchor="middle" fontFamily="Helvetica,Arial,sans-serif">{children}</text>;
+
+function Scene({ name, width = 600 }) {
+  const parts = {
+    cover: <g><Kid x={170} color={BLUE} right={[95, 5]} look={1} /><Kid x={430} color={ORANGE} left={[-95, 5]} mood="open" look={-1} /><Knot x={300} y={192} s={1.2} /></g>,
+    sandwich: <g>
+      <Kid x={130} color={BLUE} mood="flat" right={[110, 20]} look={1} />
+      <rect x="250" y="262" width="320" height="16" rx="6" fill="#9a7b56" /><path d="M275 278V340M545 278V340" stroke="#9a7b56" strokeWidth="14" />
+      <rect x="270" y="196" width="100" height="66" rx="18" fill="#e9c58c" stroke="#b07f3f" strokeWidth="5" />
+      <rect x="292" y="128" width="62" height="70" rx="10" fill="#c98a3d" stroke={INK} strokeWidth="3" /><rect x="290" y="116" width="66" height="16" rx="4" fill="#d5201a" />
+      <rect x="420" y="206" width="56" height="56" rx="10" fill="#7a2c8f" stroke={INK} strokeWidth="3" /><rect x="418" y="194" width="60" height="16" rx="4" fill="#d5201a" />
+      <path d="M496 254 L562 226" stroke="#8a949e" strokeWidth="9" strokeLinecap="round" />
+      <Word x={425} y={120} size={84} color={BLUE}>?</Word></g>,
+    explain: <g>
+      <path d="M300 96V340" stroke="#c9d1d9" strokeWidth="6" strokeDasharray="14 12" />
+      <Kid x={205} color={BLUE} mood="open" look={-1} left={[-70, 25]} />
+      <Kid x={395} color={ORANGE} mood="flat" look={1} left={[-20, 80]} right={[55, 60]} /><Knot x={460} y={262} s={0.8} loose />
+      <Bubble x={20} y={10} w={190} h={88} tail={[180, 122]}><Word x={115} y={50} size={24}>Over, under,</Word><Word x={115} y={82} size={24}>around...</Word></Bubble>
+      <Word x={480} y={90} size={64} color={ORANGE}>?</Word><Word x={535} y={135} size={44} color={ORANGE}>?</Word></g>,
+    demonstrate: <g>
+      <Kid x={170} color={BLUE} mood="flat" left={[20, 30]} right={[110, 25]} look={1} />
+      <Knot x={250} y={212} />
+      <Kid x={440} color={ORANGE} mood="open" look={-1} />
+      <path d="M392 120 L305 180 M400 146 L322 204" stroke={ORANGE} strokeWidth="5" strokeDasharray="3 12" strokeLinecap="round" />
+      <Word x={170} y={60} size={34} color={BLUE}>shhh</Word></g>,
+    guide: <g>
+      <Kid x={180} color={BLUE} left={[10, 78]} right={[-10, 78]} look={1} />
+      <Kid x={420} color={ORANGE} left={[-55, 45]} right={[20, 50]} mood="flat" /><Knot x={402} y={240} s={0.9} />
+      <Bubble x={70} y={12} w={300} h={70} tail={[196, 108]}><Word x={220} y={57} size={28}>What comes next?</Word></Bubble></g>,
+    enable: <g>
+      <Kid x={100} y={340} color={BLUE} right={[70, -15]} look={1} />
+      <path d="M36 345H180" stroke="#c9d1d9" strokeWidth="5" strokeDasharray="10 10" />
+      <Kid x={420} color={ORANGE} left={[-62, -55]} right={[62, -55]} />
+      <Knot x={420} y={50} s={1.1} />
+      <path d="M335 40 l-28 -14 M335 72 l-32 6 M505 40 l28 -14 M505 72 l32 6" stroke="#f2b705" strokeWidth="8" strokeLinecap="round" />
+      <Word x={85} y={80} size={30} color={BLUE}>Nice.</Word></g>,
+    grab: <g>
+      <Kid x={200} color={BLUE} right={[125, 40]} left={[75, 62]} mood="smile" look={1} />
+      <Kid x={420} color={ORANGE} left={[-92, 46]} mood="frown" look={-1} />
+      <Knot x={325} y={235} />
+      <Bubble x={60} y={14} w={270} h={70} tail={[212, 108]}><Word x={195} y={59} size={28}>Here, let me.</Word></Bubble>
+      <Word x={505} y={90} size={70} color="#d5201a">!</Word></g>,
+    ask: <g>
+      <Kid x={200} color={BLUE} look={1} />
+      <Kid x={420} color={ORANGE} left={[-55, 45]} right={[62, -40]} look={-1} mood="open" /><Knot x={372} y={240} s={0.7} loose />
+      <Bubble x={300} y={8} w={270} h={70} tail={[410, 106]}><Word x={435} y={53} size={28}>Can you show me?</Word></Bubble></g>
+  };
+  return <svg width={width} viewBox="0 0 600 360" role="img" aria-label="Drawing of a teacher and a learner">{parts[name]}</svg>;
+}
+function Strip() {
+  const steps = [["E", "Explain", "explain"], ["D", "Demonstrate", "demonstrate"], ["G", "Guide", "guide"], ["E", "Enable", "enable"]];
+  return (
+    <div style={{ display: "flex", gap: 18, marginTop: 30 }}>
+      {steps.map(([letter, word, scene], i) => (
+        <div key={i} style={{ flex: 1, border: "3px solid " + BLUE, borderRadius: 18, padding: "14px 6px", textAlign: "center" }}>
+          <div style={{ fontSize: 84, fontWeight: 800, color: BLUE, lineHeight: 1 }}>{letter}</div>
+          <Scene name={scene} width={250} />
+          <div style={{ fontSize: 30, fontWeight: 700 }}>{word}</div>
+        </div>
+      ))}
+    </div>
+  );
+}
 const { useState, useEffect, useRef, useCallback } = React;
 
 // Official MATE PDFs (PDF page = printed page + 1, because of the cover).
@@ -647,6 +724,28 @@ function Stage({ slide, aspect, index }) {
       </div>
     );
   }
+  if (slide.kind === "scene") {
+    return (
+      <div className={"stage " + arClass}>
+        {slide.pause && <PauseBar minutes={slide.pause} slideKey={index} />}
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title" style={{ marginBottom: 16 }}>{slide.title}</h1>
+        <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
+          <Scene name={slide.scene} width={slide.pause ? 520 : 600} />
+          <div className="slide-body" style={{ fontSize: 34 }}>{slide.lines.map((t, i) => <p key={i} style={{ margin: "0 0 22px" }}>{t}</p>)}</div>
+        </div>
+      </div>
+    );
+  }
+  if (slide.kind === "strip") {
+    return (
+      <div className={"stage " + arClass}>
+        <p className="kicker">{slide.kicker}</p>
+        <h1 className="slide-title" style={{ marginBottom: 0 }}>{slide.title}</h1>
+        <Strip />
+      </div>
+    );
+  }
   if (slide.kind === "youtube") {
     return (
       <div className={"stage compact " + arClass}>
@@ -737,6 +836,7 @@ function OutlineCard({ slide, heading }) {
       <h2>{heading}</h2>
       {slide.pause && <p className="outline-bullets">Stop here: {slide.pause} minutes.</p>}
       {slide.bullets && <p className="outline-bullets">On slide: {bulletsToText(slide.bullets)}</p>}
+      {slide.lines && <p className="outline-bullets">On slide: {slide.lines.join(" / ")}</p>}
       <div className="outline-notes"><p>{renderNotes(slide.notes)}</p></div>
     </div>
   );
