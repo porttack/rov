@@ -3,12 +3,12 @@
 # external: true marks a link that leaves this site.
 - title: Home
   url: /
-- title: ROV 2027 Scout
-  url: /2027/scoutlessons/
-- title: ROV 2027 Ranger
-  url: /2027/rangerlessons/
-- title: Scout ROV Curriculum
+- title: ROV Curriculum (Scout)
   url: /scout-curriculum/
+- title: MATE 2027 Scout
+  url: /2027/scoutlessons/
+- title: MATE 2027 Ranger
+  url: /2027/rangerlessons/
 - title: MATE's slide decks
   url: /rovmate/library/
 - title: ROV Scout Journey

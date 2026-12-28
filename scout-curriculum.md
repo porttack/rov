@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Scout ROV Curriculum"
+title: "ROV Curriculum (Scout)"
 permalink: /scout-curriculum/
 ---
 <!-- DRAFT NOTES, delete before publishing.
 Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material, with a competency table taken from the competencies page. MATE has not been asked about reusing the icons. The wording is Claude's; rewrite it in your own voice. -->
 
-<p><strong>Draft.</strong> A nine session season for MATE ROV Scout teams. It is still being written and has not been taught.</p>
+<p>A nine session season for MATE ROV Scout teams. It is still being written and has not been taught.</p>
 
 <style>.two{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.two>div{flex:1 1 17em;border:2px solid;border-left-width:10px;border-radius:8px;padding:8px 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.two p{margin:0}.two .gen{background:#f1eaf9;border-color:#6b3fa0}.two .season{background:#e6f2fb;border-color:#2a7fb8}</style>
 
