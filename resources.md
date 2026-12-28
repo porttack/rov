@@ -30,7 +30,6 @@ A working inventory for the teacher. It lists what exists for a MATE ROV team, b
 | [Pico projects](https://learn.porttack.com/pico/) | learn | MicroPython on a Raspberry Pi Pico, with the hardware project sequence | 12 chapters, 15 numbered projects, organizers, slides | Adapted book plus your own project pages. Foundation for sensors and servos. |
 | [Electronics 101](https://learn.porttack.com/electronics101/) | learn | Tinkercad circuit sequence | 6 lessons | Built. |
 | [The MATE map](https://learn.porttack.com/standards/mate/) | learn | MATE's skills, competencies and aims cross-referenced to standards | Generated pages | Built. |
-| [RANGER 2027 Manual Navigator](/ranger2027/) | here | A study aid for the 2027 Ranger manual: questions and answers, rules, changes from 2026, tasks, a planner | Built | Paraphrase with printed-page citations only; the manuals' text is never published. |
 
 ## 1. Understand the contest
 
@@ -112,7 +111,6 @@ ROV 2027 has one list for [Scout](/2027/scoutlessons/) and one for [Ranger](/202
 - **Task 3:** reading the water column, the float lab (diver and thermocline), robots that watch the ocean, and a summary.
 - **After the tasks:** the whole scoreboard; documents, build and safety.
 - **Tools for Task 2:** the [Hurricane Map Tool](/rov2027/maptool/) checks an eye reading, plots a data sheet and writes the AI prompt; [Hurricane Path Practice](/rov2027/hurricane-practice/) makes a fresh practice sheet for a storm anywhere in the world.
-- The manual itself, by topic, is the [RANGER 2027 Manual Navigator](/ranger2027/).
 - The float lessons load Argo data, a photo and the CS50 float pages from learn.porttack.com, so they depend on those staying where they are.
 
 ## 11. Practice in the simulator

@@ -50,7 +50,7 @@ The float lessons load real Argo float data and one photo from [learn.porttack.c
 
 ## The RANGER 2027 Navigator and the other tools
 
-The [Navigator](/ranger2027/) searches its content inside your browser. It uses no AI service and makes no network requests while you use it. The planning page keeps what you type in the page's address, after the `#`, which stays in your browser unless you copy the link and share it. The Hurricane Map Tool and Hurricane Path Practice also run entirely in your browser. A file they let you save is written to your own device when you ask.
+The Navigator (`/ranger2027/`, not linked from the site for now) searches its content inside your browser. It uses no AI service and makes no network requests while you use it. The planning page keeps what you type in the page's address, after the `#`, which stays in your browser unless you copy the link and share it. The Hurricane Map Tool and Hurricane Path Practice also run entirely in your browser. A file they let you save is written to your own device when you ask.
 
 ## Hosting and standard web server logs
 

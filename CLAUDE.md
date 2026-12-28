@@ -78,6 +78,8 @@ slvrov.porttack.com for as long as those links circulate.
 
 ## RANGER 2027 Manual Navigator (`ranger2027-src/` source, `ranger2027/` built output)
 
+**Hidden (the author, 2026-12-28).** No page on this site links to it "for now"; the address still works. Do not add links back unless the author says so.
+
 Moved here from learn.porttack.com on 2026-12-13 (same path, `/ranger2027/`; learn now forwards). The notes below came with it.
 
 A static study aid at `/ranger2027/` for the MATE ROV Competition 2027 RANGER class (started 2026-11-30, the user: students may NOT use AI, so all AI work happens at build time and the published site has no models, API calls or tracking; search runs in the browser with MiniSearch). Vite + React + HashRouter, plain static files. **`ranger2027/` is generated output: never edit it by hand, rebuild with `cd ranger2027-src && npm run build` and commit it.** `ranger2027-src/` is in `_config.yml` `exclude:`; `node_modules/`, the generated `src/data/` and `data/extracted/` are in `.gitignore`. No Actions workflow. Linked from the home page and the inventory. **Read `ranger2027-src/README.md` before working on it.**

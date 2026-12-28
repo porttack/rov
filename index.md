@@ -28,7 +28,6 @@ Material for running an ROV program, for the MATE ROV Competition.
 
 ## The competition
 
-- **[RANGER 2027 Manual Navigator](/ranger2027/).** The Ranger manual by topic, in our own words with page citations. It never shows the manual's text.
 - **MATE's class pages:** [Scout](https://materovcompetition.org/scout) and [Ranger](https://materovcompetition.org/ranger). Each lists the manual, the Floats preview mission, the competition briefing and the scoring rubrics.
 - **The 2027 manuals (PDF, from MATE):** [Scout](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf) and [Ranger](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20RANGER%20Manual%20Final_w_CoverPage.pdf). We link to them and do not copy them.
 
