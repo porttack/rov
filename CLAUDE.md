@@ -175,7 +175,7 @@ Every such box ends with what Ranger adds or changes, or says that nothing is ad
 Each uses `layout: competency` (icons after the title, listed in `_data/competencies.yml`), sets `competency: N` and includes `competency-nav.html` first; add a new page to `_data/competencies.yml` so the previous and next buttons find it.
 
 **Words (the author, 2026-12-27).** **MATE skills** are MATE's nine ROV and nine employability skills. **Competencies**
-are our ten. **Checks** are the lines a mentor watches and dates. Do not call ours "skills". The pages are
+are our nine. Ocean and mission is not one of them (2026-12-28): its checks are season material, under "This season". **Checks** are the lines a mentor watches and dates. Do not call ours "skills". The pages are
 `/scout-curriculum/competencies/` and `/competency-checklist/`; the old `skills` addresses forward.
 **Colors:** green is MATE ROV skills, orange MATE employability skills, blue this season, **purple (#6b3fa0) our
 competencies and checks**. A yellow highlight marks MATE items that are not in our checklist.
