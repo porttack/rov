@@ -512,7 +512,7 @@ const SLIDES = [
   {
     "kind": "skills",
     "kicker": "Our competencies",
-    "title": "Our nine competencies",
+    "title": "Our ten competencies",
     "skills": [
       [
         "Workmanship and workspace",
@@ -614,13 +614,26 @@ const SLIDES = [
             "Technical Presentation"
           ]
         ]
+      ],
+      [
+        "Software and systems",
+        [
+          [
+            "systems",
+            "System Design"
+          ],
+          [
+            "control",
+            "Control/Electrical"
+          ]
+        ]
       ]
     ],
     "notes": "The pictures are the MATE ROV skills that go with each one. The matching is ours, not MATE's. The next slides take one competency at a time."
   },
   {
     "kind": "skill",
-    "kicker": "1 of 9",
+    "kicker": "1 of 10",
     "title": "Workmanship and workspace",
     "rov": [
       [
@@ -680,7 +693,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "2 of 9",
+    "kicker": "2 of 10",
     "title": "Engineering process",
     "rov": [
       [
@@ -732,7 +745,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "3 of 9",
+    "kicker": "3 of 10",
     "title": "Electrical and wiring",
     "rov": [
       [
@@ -779,7 +792,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "4 of 9",
+    "kicker": "4 of 10",
     "title": "Control and motion",
     "rov": [
       [
@@ -830,7 +843,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "5 of 9",
+    "kicker": "5 of 10",
     "title": "Vehicle design and buoyancy",
     "rov": [
       [
@@ -877,7 +890,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "6 of 9",
+    "kicker": "6 of 10",
     "title": "Testing and troubleshooting",
     "rov": [
       [
@@ -925,7 +938,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "7 of 9",
+    "kicker": "7 of 10",
     "title": "Sensors, payload and tools",
     "rov": [
       [
@@ -969,7 +982,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "8 of 9",
+    "kicker": "8 of 10",
     "title": "Teamwork and organization",
     "rov": [
       [
@@ -1021,7 +1034,7 @@ const SLIDES = [
   },
   {
     "kind": "skill",
-    "kicker": "9 of 9",
+    "kicker": "9 of 10",
     "title": "Communication and documentation",
     "rov": [
       [
@@ -1058,6 +1071,45 @@ const SLIDES = [
       ]
     ],
     "notes": "The competition scores a presentation and written documents. Table talk is practice."
+  },
+  {
+    "kind": "skill",
+    "kicker": "10 of 10",
+    "title": "Software and systems",
+    "rov": [
+      [
+        "systems",
+        "System Design"
+      ],
+      [
+        "control",
+        "Control/Electrical"
+      ]
+    ],
+    "also": [],
+    "items": [
+      [
+        "●",
+        "Draw what connects to what, and show where the code runs"
+      ],
+      [
+        "○",
+        "Change a program that controls the robot"
+      ],
+      [
+        "◇",
+        "Get live video to the pilot, and measure or describe the delay"
+      ],
+      [
+        "◇",
+        "Have the robot hold or reach something on its own, and say when it fails"
+      ],
+      [
+        "◇",
+        "Test a machine learning model on pictures it has not seen, and say what it gets wrong"
+      ]
+    ],
+    "notes": "Lines with an open diamond are Ranger checks. They are here so Scouts can see where this goes."
   },
   {
     "kind": "skill",
@@ -1313,7 +1365,7 @@ function Stage({ slide, aspect, index }) {
             {slide.also.map(ic => <p key={ic[0]}><img src={iconSrc(ic)} alt="" />{ic[1]}</p>)}
           </div>
         </div>
-        <p className="skill-key">● for every Scout &nbsp; ○ going further</p>
+        <p className="skill-key">● for every Scout &nbsp; ○ going further &nbsp; ◇ Ranger</p>
       </div>
     );
   }

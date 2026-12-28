@@ -39,6 +39,7 @@ The [season overview]({{ '/scout-curriculum/overview/' | relative_url }}) has th
 <tr><th scope="row">7. Payload and float<span class="sh"></span></th><td class="co"></td><td>Payload and float, both tried in water. Not written yet.</td><td class="se"></td></tr>
 <tr><th scope="row">8. Practice<span class="sh"></span></th><td class="co"></td><td>Timed runs and a fix list. Not written yet.</td><td class="se"></td></tr>
 <tr><th scope="row">9. Practice and rehearsal<span class="sh"></span></th><td class="co"></td><td>A full run and the presentation. Not written yet.</td><td class="se"></td></tr>
+<tr><th scope="row">10. Software and systems<span class="ic"><img src="{{ '/assets/img/mate-icons/systems.png' | relative_url }}" alt=""> System Design</span></th><td>None yet</td><td></td></tr>
 </tbody>
 </table>
 
@@ -67,7 +68,7 @@ These are the competencies we work on. The icons are MATE's ROV skills (2027 SCO
 
 - [What you will learn&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/competency-slides/' | relative_url }})
 - [EDGE: how we learn and teach&nbsp;{% include slides-icon.html %}]({{ '/scout-curriculum/edge-slides/' | relative_url }})
-- [Competency checklist&nbsp;{% include print-icon.html %}]({{ '/competencies/scout-checklist/' | relative_url }}) (two pages, front and back)
+- [Competency checklist&nbsp;{% include print-icon.html %}]({{ '/competencies/checklist/' | relative_url }}) (two pages, front and back)
 
 ## For the room
 

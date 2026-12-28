@@ -17,7 +17,7 @@ This session teaches two things: competencies and this season's competition.
 <details open markdown="1" id="skills-today">
 <summary><strong>1. Competencies</strong></summary>
 
-These checks come from the [competency checklist]({{ '/competencies/scout-checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. ○ is going further. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
+These checks come from the [competency checklist]({{ '/competencies/checklist/' | relative_url }}), and they can be signed today. ● is for every Scout. ○ is going further. A mentor dates a check when a student does it on their own, so pick a few to watch closely.
 
 **9. Communication and documentation**
 

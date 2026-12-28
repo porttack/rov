@@ -128,7 +128,7 @@ Open concerns and where they are: `todo.md`.
 
 ## Skill workbooks (work a student can do outside class)
 
-One per competency on `competencies/scout-checklist.html`, modeled on the general idea of Scout merit badge workbooks
+One per competency on `competencies/checklist.html`, modeled on the general idea of Scout merit badge workbooks
 (looked at 2026-12-27: http://usscouts.org/mb/worksheets/list.asp). Those are copyrighted by the U.S. Scouting Service
 Project and the requirements by BSA: **never copy their wording, requirements or layout files**. Write our own.
 First example: `competencies/workmanship-and-workspace-workbook.html`.
@@ -166,7 +166,7 @@ come from a source the student looks up, not from us. The sheet does not ask the
 
 ## Scout: general material and the season
 
-**Where competencies live (the author, 2026-12-28).** `competencies/` (`/competencies/`): the overview, one page per competency, each workbook at `/competencies/<name>/workbook/`, and the Scout checklist. They are not only Scout's: other classes may add checks. Sessions, room sheets and slide decks stay in `scout-curriculum/`. Old addresses were not forwarded.
+**Where competencies live (the author, 2026-12-28).** `competencies/` (`/competencies/`): the overview, one page per competency, each workbook at `/competencies/<name>/workbook/`, and the competency checklist. They are not only Scout's: other classes may add checks. Sessions, room sheets and slide decks stay in `scout-curriculum/`. Old addresses were not forwarded.
 
 **Drafts (the author, 2026-12-27).** Every competency page and workbook except number 1 carries a draft sticker until the author clears it: `draft: true` on a page, `<span class="draft">DRAFT</span>` in a workbook or deck title.
 
@@ -177,8 +177,8 @@ Every such box ends with what Ranger adds or changes, or says that nothing is ad
 Each uses `layout: competency` (icons after the title, listed in `_data/competencies.yml`), sets `competency: N` and includes `competency-nav.html` first; add a new page to `_data/competencies.yml` so the previous and next buttons find it.
 
 **Words (the author, 2026-12-27).** **MATE skills** are MATE's nine ROV and nine employability skills. **Competencies**
-are our nine. Ocean and mission is not one of them (2026-12-28): its checks are season material, under "This season". **Checks** are the lines a mentor watches and dates. Do not call ours "skills". The pages are
-`/competencies/` and `/competencies/scout-checklist/`.
+are our ten (Software and systems added 2026-12-28). Ocean and mission is not one of them (2026-12-28): its checks are season material, under "This season". **Checks** are the lines a mentor watches and dates: ● every Scout, ○ going further, ◇ Ranger. There is one checklist for all classes. Do not call ours "skills". The pages are
+`/competencies/` and `/competencies/checklist/`.
 **Colors:** green is MATE ROV skills, orange MATE employability skills, blue this season, **purple (#6b3fa0) our
 competencies and checks**. A yellow highlight marks MATE items that are not in our checklist.
 
