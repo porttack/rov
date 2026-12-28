@@ -590,6 +590,19 @@ const SLIDES = [
     notes: "The competition wants seconds too. One minute is 60 seconds, the same idea one level down. Read the 5-minute rule out of the manual with them. If you have time, ask them what a wrong sign would do to the answer."
   },
   {
+    kind: "bullets",
+    pause: 10,
+    kicker: "Real storms",
+    title: "Try it on a real hurricane",
+    bullets: [
+      { text: "Open the Hurricane Map Tool", href: "/rov2027/maptool/" },
+      "Pick one of five hurricanes",
+      "Stop on an hour and find the eye",
+      "Type the position: within 5 arcminutes?"
+    ],
+    notes: "The tool opens on hourly satellite pictures of Hurricane Melissa, with four other storms to pick. The colors show how cold, and so how high, the cloud tops are. The map follows the storm; Whole path shows everywhere it went. Some hours have no clear eye and the tool says so. The answer it checks against is the middle of the eye as seen in that picture, not the official track. Pressing Play downloads a whole storm, up to about 18 MB a student, so on a slow network have them step instead."
+  },
+  {
     "kind": "points",
     "kicker": "Task 2: Zero-G Training Camp (Scout 2.2, Ranger 2.3)",
     "title": "Where the points are",
@@ -619,7 +632,7 @@ const SLIDES = [
     kicker: "Next",
     title: "A curved map",
     subtitle: "The same ocean, drawn the way a globe gets flattened",
-    notes: "The one-page curved-map worksheet is for a second day. Collect page 2 if you want to look at the minutes. Slides 18 to 23 are the Ranger day: plot the 8 points and predict a path."
+    notes: "The one-page curved-map worksheet is for a second day. Collect page 2 if you want to look at the minutes. Slides 21 to 27 are the Ranger day: plot the 8 points and predict a path."
   },
   {
     kind: "bullets",
@@ -677,7 +690,21 @@ const SLIDES = [
     title: "Flat or projected?",
     src: "/rov2027/maptool/?embed=map&example=1&proj=flat",
     height: 520,
-    notes: "Use the Map menu above the map to switch between Flat (latitude and longitude as plain x and y, the coordinate plane from page 1) and Projected (Mercator, the way Google Earth's flat maps are drawn). The track bends differently. Ask which one the competition map looks like. I do not know, so ask students what they see in the practice examples MATE posts. Turn Land off to see the grid alone."
+    notes: "Use the Projected box above the map to switch between Flat (latitude and longitude as plain x and y, the coordinate plane from page 1) and Projected (Mercator, the way Google Earth's flat maps are drawn). The track bends differently. Ask which one the competition map looks like. I do not know, so ask students what they see in the practice examples MATE posts."
+  },
+  {
+    kind: "bullets",
+    ranger: true,
+    pause: 15,
+    kicker: "Ranger: your rules",
+    title: "Is your rule true?",
+    bullets: [
+      "Predict four points by hand",
+      "Write down the rules you used",
+      "Show what really happened",
+      "Which rules failed, and when?"
+    ],
+    notes: "In the Hurricane Map Tool, pick a storm and fill in the first 8 readings. Students predict four more points and write their rules before they see anything else. Then they tick Show what really happened in step 3. An AI leans on what you tell it, so a rule that is wrong can steer the answer. If a group is stuck, offer one of these to test, after they have tried their own. Hurricanes change slowly: not for wind, since Milton gained 111 km/h in 12 hours and Ian lost 130. North of about 25 N they curve northeast and speed up: Melissa and Milton fit, Ian turned that way but sped up later, and Kiko and Beryl stayed south of 25 N. Wind drops over water below 26 C or land: Kiko and the landfalls fit, but Milton also lost much of its wind over water warmer than 27 C. Five storms is a small sample. Have students check another storm before they trust a rule."
   },
   {
     kind: "embed",
@@ -686,7 +713,7 @@ const SLIDES = [
     title: "A guess, and a prompt for the AI",
     src: "/rov2027/maptool/?embed=predict&example=1&guess=1",
     height: 500,
-    notes: "The dashed circles are a straight-line guess from the last two points. A hurricane curves, so ask whether students believe it. The text box is the prompt, built from the track, wind, pressure and sea surface temperature. The manual asks for an AI graphic with at least four predicted points (2027 RANGER Manual, p. 41). The tool does not call an AI. Which AI tools students may use at school is not settled."
+    notes: "The dashed circles are a straight-line guess from the last two points. A hurricane curves, so ask whether students believe it. The text box is for the students' own prompt, with their data as CSV text under it. Show an example prompt is there to look at after they have written theirs. The manual asks for an AI graphic with at least four predicted points (2027 RANGER Manual, p. 41). The tool does not call an AI. Which AI tools students may use at school is not settled."
   }
 ];
 

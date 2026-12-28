@@ -11,13 +11,13 @@ DRAFT NOTES, delete before publishing
 - If you add a form, analytics, a video embed or browser storage, this page has to change first.
 -->
 
-Effective date: December 13, 2026. Updated December 14, 2026.
+Effective date: December 13, 2026. Updated December 28, 2026.
 
 ## Short version
 
 This site does not collect, store, or transmit any personal information from anyone who visits it. There are no accounts, no forms, no cookies, and no analytics or tracking scripts. It keeps nothing in your browser. Every page is a static file with nowhere for visitor data to go.
 
-Three things are worth knowing. The slide pages load a few code libraries from another site, unpkg.com. Some lessons and slides show a YouTube video. And a few lessons load data or a photo from [learn.porttack.com](https://learn.porttack.com), a companion site run by the same teacher. All three are explained below.
+A few things are worth knowing. The slide pages load a few code libraries from another site, unpkg.com. Some lessons and slides show a YouTube video. And a few lessons load data or a photo from [learn.porttack.com](https://learn.porttack.com), a companion site run by the same teacher. The Hurricane Map Tool also has two map backgrounds you can switch on, which load from NASA and OpenStreetMap. All of these are explained below.
 
 ## Why that is true, technically
 
@@ -43,6 +43,10 @@ The lesson slide decks are web pages that use React and Babel, two open source c
 ## Videos (YouTube)
 
 Some lessons and slide decks show a video in a YouTube player. YouTube is run by Google. These pages use the "privacy-enhanced" player (`youtube-nocookie.com`), which YouTube says does not store information about you until you play the video. When a page with a player loads, your browser contacts YouTube, which sees your IP address and browser type, and if you play the video YouTube's own [privacy policy](https://policies.google.com/privacy) applies. Nothing else on the page is sent to YouTube.
+
+## The Hurricane Map Tool's map backgrounds
+
+If you check "Live satellite" in the [Hurricane Map Tool](/rov2027/maptool/), your browser loads a picture of that part of the world from NASA's imagery service (`gibs.earthdata.nasa.gov`). NASA's servers see the usual request details, such as your IP address and the area of the map in view. Nothing you typed is sent. "Street map background" loads map pictures from OpenStreetMap (`tile.openstreetmap.org`) in the same way. Both boxes are unchecked until you check them.
 
 ## Pages that use files from learn.porttack.com
 

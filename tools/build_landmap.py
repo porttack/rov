@@ -34,7 +34,7 @@ def area(r):
     return abs(sum(r[i][0] * r[i - 1][1] - r[i - 1][0] * r[i][1] for i in range(len(r)))) / 2
 
 # [west, south, east, north]. Each holds one of the practice hurricane areas with room to pan.
-BOXES = [[-163, 13, -149, 25], [-111, 12, -96, 23], [-100, 22, -68, 40], [116, 9, 129, 23], [127, 26, 143, 38]]
+BOXES = [[-163, 13, -149, 25], [-111, 12, -96, 23], [-100, 22, -68, 40], [116, 9, 129, 23], [127, 26, 143, 38], [-86, 13, -69, 25]]
 
 def clip(r, box):
     w, s, e, n = box
