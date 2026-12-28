@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "5. Vehicle design and buoyancy"
-permalink: /scout-curriculum/vehicle-design-and-buoyancy/
+permalink: /competencies/vehicle-design-and-buoyancy/
 source: original
 draft: true
 competency: 5
@@ -17,7 +17,7 @@ Not written here: a picture or diagram for any section. -->
 
 Before a robot can do a job it has to sit still in the water, the right way up. This one is about why things float, how to trim a robot and how to build the frame that holds it all.
 
-**Start here:** [Workbook 5: Vehicle design and buoyancy]({{ '/scout-curriculum/vehicle-workbook/' | relative_url }}). This page has ideas to help you fill it in.
+**Start here:** [Workbook 5: Vehicle design and buoyancy]({{ '/competencies/vehicle-design-and-buoyancy/workbook/' | relative_url }}). This page has ideas to help you fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** Glasses on to cut pipe, fingers clear of the blade and out of the pipe. Power off and unplugged before you add foam or weight. An adult at the tank, and only your arms go in.
@@ -100,7 +100,7 @@ Several arrangements can work. Be ready to say why yours is yours.
 
 ## Do it
 
-- [Workbook 5: Vehicle design and buoyancy]({{ '/scout-curriculum/vehicle-workbook/' | relative_url }}), to do outside class
+- [Workbook 5: Vehicle design and buoyancy]({{ '/competencies/vehicle-design-and-buoyancy/workbook/' | relative_url }}), to do outside class
 - [Buoyancy organizer]({{ '/scout-curriculum/buoyancy-organizer/' | relative_url }}) and the [session 1 buoyancy table]({{ '/scout-curriculum/session-1-sheet/' | relative_url }})
 - We work on this in [session 1]({{ '/scout-curriculum/session-1/' | relative_url }}), [session 4]({{ '/scout-curriculum/session-4/' | relative_url }}), [session 5]({{ '/scout-curriculum/session-5/' | relative_url }}) and [session 6]({{ '/scout-curriculum/session-6/' | relative_url }}).
 

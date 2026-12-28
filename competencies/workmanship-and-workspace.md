@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "1. Workmanship and workspace"
-permalink: /scout-curriculum/workmanship-and-workspace/
+permalink: /competencies/workmanship-and-workspace/
 source: original
 competency: 1
 ---
@@ -15,7 +15,7 @@ The workbook asks for first aid to be looked up, so none is given here. -->
 
 A good team can find its tools, keep its fingers and hand a judge a robot with nothing sharp on it. This one is about how you treat the room, the tools, the robot and each other.
 
-**Start here:** [Workbook 1: Workmanship and workspace]({{ '/scout-curriculum/workmanship-workbook/' | relative_url }}). This page has ideas to help you fill it in.
+**Start here:** [Workbook 1: Workmanship and workspace]({{ '/competencies/workmanship-and-workspace/workbook/' | relative_url }}). This page has ideas to help you fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** Glasses and closed toe shoes, hair tied back. No tools swinging, no running near water. Nothing gets cut or plugged in until an adult says so. If someone says stop, stop.
@@ -56,7 +56,7 @@ A good team can find its tools, keep its fingers and hand a judge a robot with n
 - Ask an adult before power goes on. Unplug before your hands go in the wiring.
 - Dry your hands before you touch a plug or the supply.
 - At the tank, work with a second person, and leave no tools or parts beside it.
-- What a fuse and a short circuit are is in [3. Electrical and wiring]({{ '/scout-curriculum/electrical-and-wiring/' | relative_url }}).
+- What a fuse and a short circuit are is in [3. Electrical and wiring]({{ '/competencies/electrical-and-wiring/' | relative_url }}).
 
 ## Cutting and sharp things
 
@@ -82,7 +82,7 @@ Look at your robot as if it were someone else's. Feel for sharp edges, look for 
 
 ## Do it
 
-- [Workbook 1: Workmanship and workspace]({{ '/scout-curriculum/workmanship-workbook/' | relative_url }}), to do outside class
+- [Workbook 1: Workmanship and workspace]({{ '/competencies/workmanship-and-workspace/workbook/' | relative_url }}), to do outside class
 - We work on this in [session 1]({{ '/scout-curriculum/session-1/' | relative_url }}) and [session 5]({{ '/scout-curriculum/session-5/' | relative_url }}).
 
 ## Go further

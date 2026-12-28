@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "2. Engineering process"
-permalink: /scout-curriculum/engineering-process/
+permalink: /competencies/engineering-process/
 source: original
 draft: true
 competency: 2
@@ -16,7 +16,7 @@ The mentor line: this page teaches a way of deciding and proposes no design. The
 
 Engineers do not start with glue. They find out what the job is, think of several ways to do it, choose one for a reason and then test it. This one is about that habit.
 
-**Start here:** [Workbook 2: Engineering process]({{ '/scout-curriculum/engineering-workbook/' | relative_url }}). This page has ideas to help you fill it in.
+**Start here:** [Workbook 2: Engineering process]({{ '/competencies/engineering-process/workbook/' | relative_url }}). This page has ideas to help you fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** A test is still work with tools and water. Glasses on, nothing powered until a mentor has looked, and an adult there at the tank.
@@ -79,7 +79,7 @@ Drop any idea that misses a must. Compare the rest on the nice list: what is sim
 
 ## Do it
 
-- [Workbook 2: Engineering process]({{ '/scout-curriculum/engineering-workbook/' | relative_url }}), to do outside class
+- [Workbook 2: Engineering process]({{ '/competencies/engineering-process/workbook/' | relative_url }}), to do outside class
 - [Session 4 student sheet]({{ '/scout-curriculum/session-4-sheet/' | relative_url }}): requirements, sketches, a choice and a test on a prop
 - We work on this in [session 4]({{ '/scout-curriculum/session-4/' | relative_url }}).
 

@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "7. Sensors, payload and tools"
-permalink: /scout-curriculum/sensors-payload-and-tools/
+permalink: /competencies/sensors-payload-and-tools/
 source: original
 draft: true
 competency: 7
@@ -17,7 +17,7 @@ Not written here: a picture or diagram for any section. -->
 
 This is the robot at work: a crew that checks before power, a pilot who can stop on the spot they meant, someone on the tether and numbers you can trust.
 
-**Start here:** [Workbook 7: Sensors, payload and tools]({{ '/scout-curriculum/sensors-workbook/' | relative_url }}). This page has ideas to help you fill it in.
+**Start here:** [Workbook 7: Sensors, payload and tools]({{ '/competencies/sensors-payload-and-tools/workbook/' | relative_url }}). This page has ideas to help you fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** One person says "hands clear" and waits for an answer before power goes on. The pilot says "power off" before anyone reaches in or lifts. Keep the tether out of walkways, the deck dry and closed toe shoes on. Only arms go in the tank, and never without an adult.
@@ -63,7 +63,7 @@ It carries power and signals, and it drags. Keep a loose curve: tight pulls the 
 
 Payload is anything the robot carries besides itself. Weight on one side tips it, and weight anywhere pulls it down.
 
-Write what the job needs, then sketch your own ideas. Only after that, look at this list: push it, carry it on part of the frame, hook it, scoop it, clamp it, hold it with a magnet, use no new tool at all, or your own way. Then choose one and say why, as in [competency 2]({{ '/scout-curriculum/engineering-process/' | relative_url }}).
+Write what the job needs, then sketch your own ideas. Only after that, look at this list: push it, carry it on part of the frame, hook it, scoop it, clamp it, hold it with a magnet, use no new tool at all, or your own way. Then choose one and say why, as in [competency 2]({{ '/competencies/engineering-process/' | relative_url }}).
 
 Doing it three times in a row shows it was not luck. If you miss, change one thing and start the count again.
 
@@ -85,7 +85,7 @@ Doing it three times in a row shows it was not luck. If you miss, change one thi
 
 ## Do it
 
-- [Workbook 7: Sensors, payload and tools]({{ '/scout-curriculum/sensors-workbook/' | relative_url }}), to do outside class
+- [Workbook 7: Sensors, payload and tools]({{ '/competencies/sensors-payload-and-tools/workbook/' | relative_url }}), to do outside class
 - The drive drills on the [session 6 sheet]({{ '/scout-curriculum/session-6-sheet/' | relative_url }})
 - We work on this in [session 4]({{ '/scout-curriculum/session-4/' | relative_url }}) and [session 6]({{ '/scout-curriculum/session-6/' | relative_url }}).
 

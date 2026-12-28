@@ -4,9 +4,9 @@
 {%- assign prev = site.data.competencies | where: "n", prev_n | first -%}
 {%- assign next = site.data.competencies | where: "n", next_n | first -%}
 <nav class="comp-nav" aria-label="Competencies">
-<span><a href="{{ '/scout-curriculum/' | relative_url }}">Scout curriculum</a> › <a href="{{ '/scout-curriculum/competencies/' | relative_url }}">Competencies</a></span>
+<span><a href="{{ '/competencies/' | relative_url }}">Competencies</a> · <a href="{{ '/scout-curriculum/' | relative_url }}">Scout curriculum</a></span>
 <span class="steps">
-{%- if prev %}<a href="{{ '/scout-curriculum/' | append: prev.slug | append: '/' | relative_url }}" title="{{ prev.n }}. {{ prev.name }}">← {{ prev.n }}</a>{% endif -%}
-{%- if next %}<a href="{{ '/scout-curriculum/' | append: next.slug | append: '/' | relative_url }}" title="{{ next.n }}. {{ next.name }}">{{ next.n }}. {{ next.name }} →</a>{% endif -%}
+{%- if prev %}<a href="{{ '/competencies/' | append: prev.slug | append: '/' | relative_url }}" title="{{ prev.n }}. {{ prev.name }}">← {{ prev.n }}</a>{% endif -%}
+{%- if next %}<a href="{{ '/competencies/' | append: next.slug | append: '/' | relative_url }}" title="{{ next.n }}. {{ next.name }}">{{ next.n }}. {{ next.name }} →</a>{% endif -%}
 </span>
 </nav>

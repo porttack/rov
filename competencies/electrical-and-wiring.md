@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "3. Electrical and wiring"
-permalink: /scout-curriculum/electrical-and-wiring/
+permalink: /competencies/electrical-and-wiring/
 source: original
 draft: true
 competency: 3
@@ -16,7 +16,7 @@ Not written here: a picture or diagram for any section. -->
 
 Power has to get from the supply to your motors safely. This page covers how to measure it, protect it and connect it.
 
-**Start here:** [Workbook 3: Electrical and wiring]({{ '/scout-curriculum/electricity-workbook/' | relative_url }}). This page has what you need to fill it in.
+**Start here:** [Workbook 3: Electrical and wiring]({{ '/competencies/electrical-and-wiring/workbook/' | relative_url }}). This page has what you need to fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** Never put a meter or a wire in a wall outlet. Never join red to black. Practice on battery packs. Do not plug anything into the 12 V supply until a mentor has checked it. Water and power stay apart.
@@ -121,7 +121,7 @@ A system integration diagram, or **SID**, is a map of your wiring. Lines are wir
 
 ## Do it
 
-- [Workbook 3: Electrical and wiring]({{ '/scout-curriculum/electricity-workbook/' | relative_url }}), to do outside class
+- [Workbook 3: Electrical and wiring]({{ '/competencies/electrical-and-wiring/workbook/' | relative_url }}), to do outside class
 - We work on this in [session 2]({{ '/scout-curriculum/session-2/' | relative_url }}), [session 3]({{ '/scout-curriculum/session-3/' | relative_url }}) and [session 5]({{ '/scout-curriculum/session-5/' | relative_url }}).
 
 ## Go further

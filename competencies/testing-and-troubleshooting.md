@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "6. Testing and troubleshooting"
-permalink: /scout-curriculum/testing-and-troubleshooting/
+permalink: /competencies/testing-and-troubleshooting/
 source: original
 draft: true
 competency: 6
@@ -17,7 +17,7 @@ Not written here: a picture or diagram for any section. -->
 
 Something will stop working, maybe on the pool deck. People who fix things fast are not guessing faster. They know what should happen, and they check one thing at a time.
 
-**Start here:** [Workbook 6: Testing and troubleshooting]({{ '/scout-curriculum/testing-workbook/' | relative_url }}). This page has ideas to help you fill it in.
+**Start here:** [Workbook 6: Testing and troubleshooting]({{ '/competencies/testing-and-troubleshooting/workbook/' | relative_url }}). This page has ideas to help you fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** Unplug before you touch a wire. Use the continuity setting only with the power off. A mentor watches any test with the power on. Never make a short circuit to test something, and never pump air into a sealed housing to look for leaks. Dry hands, and the supply back from the edge.
@@ -57,7 +57,7 @@ Ask four questions: What should happen? What happens? What still works? What cha
 
 - **Power off:** use continuity on one piece at a time. No beep means no path.
 - **Power on,** on a practice circuit from a battery pack, with a mentor there: put the black probe on battery negative and move the red probe along the path. In a simple circuit with one path, you read the battery voltage before the break and about zero after it.
-- Never use the amps setting. [Competency 3]({{ '/scout-curriculum/electrical-and-wiring/' | relative_url }}) says why.
+- Never use the amps setting. [Competency 3]({{ '/competencies/electrical-and-wiring/' | relative_url }}) says why.
 
 ## Leaks and loose joints
 
@@ -84,7 +84,7 @@ Write the date, what should happen, what did happen, your guess, your test, the 
 
 ## Do it
 
-- [Workbook 6: Testing and troubleshooting]({{ '/scout-curriculum/testing-workbook/' | relative_url }}), to do outside class
+- [Workbook 6: Testing and troubleshooting]({{ '/competencies/testing-and-troubleshooting/workbook/' | relative_url }}), to do outside class
 - The fault log on the [session 6 sheet]({{ '/scout-curriculum/session-6-sheet/' | relative_url }})
 - We work on this in [session 6]({{ '/scout-curriculum/session-6/' | relative_url }}).
 

@@ -1,7 +1,7 @@
 ---
 layout: competency
 title: "4. Control and motion"
-permalink: /scout-curriculum/control-and-motion/
+permalink: /competencies/control-and-motion/
 source: original
 draft: true
 competency: 4
@@ -17,7 +17,7 @@ Not written here: a picture or diagram for any section. -->
 
 Power that gets there safely is competency 3. This one is about making the robot do what you told it to: which way, how fast and which motor.
 
-**Start here:** [Workbook 4: Control and motion]({{ '/scout-curriculum/control-workbook/' | relative_url }}). This page has what you need to fill it in.
+**Start here:** [Workbook 4: Control and motion]({{ '/competencies/control-and-motion/workbook/' | relative_url }}). This page has what you need to fill it in.
 
 <div class="callout warning" markdown="1">
 **Safety.** Hands and hair stay away from propellers before power goes on, and say so out loud. Practice on battery packs. Do not plug anything into the 12 V supply until a mentor has checked it. Unplug before you move a wire.
@@ -85,7 +85,7 @@ To learn yours, run one motor at a time and write down what happens. If a motor 
 
 ## Do it
 
-- [Workbook 4: Control and motion]({{ '/scout-curriculum/control-workbook/' | relative_url }}), to do outside class
+- [Workbook 4: Control and motion]({{ '/competencies/control-and-motion/workbook/' | relative_url }}), to do outside class
 - We work on this in [session 2]({{ '/scout-curriculum/session-2/' | relative_url }}) and [session 3]({{ '/scout-curriculum/session-3/' | relative_url }}).
 
 ## Go further
