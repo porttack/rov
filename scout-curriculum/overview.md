@@ -19,7 +19,7 @@ Claude's wording of the plan worked out with Eric, 2026-12-26 and 27. Sessions 1
 | **Manual** | Task 1 | Scoring, inspection, power rules | Task 2, sealing, strain relief, fluid power | Task 3, one list of requirements | Documents, spec sheet, inspection |
 | **Short lesson** | Weight and displaced water | Voltage, current, ground, fuse, meter | Motor controllers, PWM | Comparing alternatives | Reading and drawing a SID |
 | **Hands-on** | Measure, water test | Meter, reversing switch, power wire | Variable speed motor, seal, strain relief, claws | Sketch, test on props, buoyancy table | Build, wire, draw a SID |
-| **Extra** | Explain a missed prediction | Find a planted fault | Plot speed against stick position | Cartesian diver | Start the float |
+| **Extra** | Explain a missed prediction | Find a planted fault | Plot speed against stick position | Compare a second idea | Start the float |
 | **Done when** | Predictions and results side by side | Each took a meter reading, wire passes | A motor runs both ways at varying speed | Requirements list and a design | Dry power-up passes, SID drawn |
 
 ## The rest

@@ -78,6 +78,10 @@ Embedded from YouTube; only checked that they can be embedded. Watch and correct
 
 ## Todo
 
+### Possible Ranger lessons
+
+- **Float Lab** (`_rov2027/task-3-float-lab-diver-and-thermocline.md`, with slides, worksheet and organizer): a condiment packet Cartesian diver and a layered warm and cold tank. Taken out of the Scout pages on 2026-12-27 (not in the manual, no points). Neither activity has been tried. Related for Ranger: a float that changes its volume earns more points, and the float records temperature with depth.
+
 - **The hurricane map format.** MATE's Competition Class pages list "Hurricane eye latitude/longitude practice examples" under Product Demonstration Resources, but I could not find or open them (no link in the text of either page). Look at them to see whether the map has minute marks or only degree lines, and whether a ruler is allowed, then correct the Find the Eye lesson's "What the map might look like" section and the practice generator's map styles (`assets/js/rov2027/hurricane-render.js`, the "The map" option).
 - **MATE at the NBL, and the years (2026-12-15).** The 2027 manuals say earlier space-themed tasks were staged in the NBL pool (Scout p. 7, Ranger p. 9) but give no year. Web pages I found but did not open say MATE's international competition was at the NASA Johnson Space Center NBL in 2005 (June 17 to 19), 2011 (June 16) and 2016 (June 23 to 25), with 2006 planned; the list may be longer. Used in the Zero-G seminar slide for paragraph 7, the overview deck's space slide and the Task 2 summary lesson, with a NASA photo (public domain). Ask MATE for the years before telling students. Could also use it in the Orbital Fumble, Cargo Docking, SGANT and Solar lessons.
 - **Float pictures.** The overview deck now shows an Argo float on a ship's deck (CC BY 4.0, Antti Leppänen). The Water Column and Float Lab lesson pages still show an underwater deployment photo (`argo-float-deploy.jpg`); the author said the picture was not a good match for the floats he has seen.

@@ -8,7 +8,7 @@
 - Some installed props must stay put for the whole run ([pp. 22 to 23](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=23)).
 - No phones or messaging during a run ([p. 46](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=47)).
 - Float temperatures must be within 4 °C of the judge's sensor ([p. 29](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=30)). Graph them with depth on the side and temperature across ([p. 30](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=31)).
-- Season slides: [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}) and [Float Lab]({{ '/rov2027/float-lab-slides/' | relative_url }}).
+- Season slides: [Reading the Water Column]({{ '/rov2027/water-column-slides/' | relative_url }}).
 
 **What Ranger adds or changes**
 

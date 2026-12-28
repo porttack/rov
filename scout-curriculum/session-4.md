@@ -7,7 +7,7 @@ permalink: /scout-curriculum/session-4/
 Eric's words and choices: 4 hour sessions; dig into the manual and interpret requirements; float is its own competency; buoyancy table; comparing designs; ocean material every class; duty card, team retro, one minute table talk.
 Claude's words: all wording, timing, the worksheet, the made-up float example, table talk prompts, answer key and supply list. Not taught.
 Checked: rules and pages against the 2027 SCOUT Manual (printed pp. 26-31, 38, 41). Existing slides linked.
-To check: build or borrow stand-in props; try the Cartesian diver (the Float Lab lesson says it has not been run); ask MATE or the regional coordinator whether the float's manual pumps and syringes (pp. 27-28) are affected by FLUID-004S (p. 41), and whether our regional wants float documentation early.
+To check: build or borrow stand-in props; ask MATE or the regional coordinator whether the float's manual pumps and syringes (pp. 27-28) are affected by FLUID-004S (p. 41), and whether our regional wants float documentation early.
 To do: standards, date. -->
 
 **Learning goals.** Students can turn pages of the manual into a list of requirements, compare more than one idea against that list, and choose one and say why.
@@ -40,7 +40,6 @@ What is inside changes each year.
 
 - Ocean opener: the water column
 - Task 3: the float requirements
-- Float Lab for fast groups
 
 {% include season-2027/session-4.md %}
 
@@ -67,7 +66,6 @@ Do not print these.
 | Stand-ins for a few of this season's props, built roughly to the manual's sizes | Testing on props |
 | Tape measures, the scale, calculators | Buoyancy table and float size |
 | Cardboard, pipe offcuts, string, tape, hooks and clips | Rough models |
-| Clear bottles with caps, a few kinds of unopened condiment packet | Cartesian diver |
 
 <div class="callout warning" markdown="1">
 **Safety.** Rough models do not get powered. Glasses on for cutting pipe. Nobody goes into or leans over the big tank without an adult there. Nothing plugged in goes near the water today.
