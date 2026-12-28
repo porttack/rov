@@ -8,15 +8,30 @@ Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material,
 
 <p><strong>Draft.</strong> A nine session season for MATE ROV Scout teams. It is still being written and has not been taught.</p>
 
-## For students and families
+<style>.two{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.two>div{flex:1 1 17em;border:2px solid;border-left-width:10px;border-radius:8px;padding:8px 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.two p{margin:0}.two .gen{background:#f1eaf9;border-color:#6b3fa0}.two .season{background:#e6f2fb;border-color:#2a7fb8}</style>
 
-- [What you will learn]({{ '/scout-curriculum/competency-slides/' | relative_url }}) (slides)
-- [EDGE: how we learn and teach]({{ '/scout-curriculum/edge-slides/' | relative_url }}) (slides)
-- [Competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}) (two pages, front and back)
+Each session teaches two things:
+
+<div class="two">
+<div class="gen"><p><strong>Scout ROV competencies.</strong> What it takes to build and run any ROV, in any season. See <a href="{{ '/scout-curriculum/competencies/' | relative_url }}">the ten competencies</a>.</p></div>
+<div class="season"><p><strong>The 2027 competition.</strong> This year's tasks, rules and ocean theme. See <a href="{{ '/2027/scoutlessons/' | relative_url }}">the 2027 Scout lessons</a>.</p></div>
+</div>
+
+## Lessons
+
+Each session plan has a part for the competencies and a part for this season.
+
+- [Season overview]({{ '/scout-curriculum/overview/' | relative_url }}): all nine sessions on one page
+- [Session 1: predict, measure, test]({{ '/scout-curriculum/session-1/' | relative_url }})
+- [Session 2: electricity and the power wire]({{ '/scout-curriculum/session-2/' | relative_url }})
+- [Session 3: motor control and connections]({{ '/scout-curriculum/session-3/' | relative_url }})
+- [Session 4: requirements and design]({{ '/scout-curriculum/session-4/' | relative_url }})
+- [Session 5: build and diagram]({{ '/scout-curriculum/session-5/' | relative_url }})
+- [Session 6: first water and troubleshooting]({{ '/scout-curriculum/session-6/' | relative_url }})
 
 ## Competencies
 
-These are the competencies we work on. The icons are MATE's ROV skills (2027 SCOUT Manual, [p. 3](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=4)), and which go with each competency is our match. [Competencies and materials]({{ '/scout-curriculum/competencies/' | relative_url }}) has the checks in each competency, with all the slides, sheets and organizers.
+These are the competencies we work on. The icons are MATE's ROV skills (2027 SCOUT Manual, [p. 3](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2027%20MATE%20ROV%20Competition/Full%20Competition%20Manuals/2027%20SCOUT%20Manual%20Final_w_CoverPage.pdf#page=4)), and which go with each competency is our match. [Scout competencies]({{ '/scout-curriculum/competencies/' | relative_url }}) has the checks in each competency, with all the slides, sheets and organizers.
 
 <style>.sk{width:100%}.sk thead th{background:#6b3fa0;color:#fff;border-color:#6b3fa0}.sk tbody th{background:#f1eaf9}.sk th,.sk td{border:1px solid #ccc;padding:6px 8px;vertical-align:top;text-align:left}.sk .ic{display:flex;align-items:center;gap:6px;margin-top:4px;font-weight:normal;font-size:.85em}.sk .ic img{width:22px;height:22px}</style>
 
@@ -36,15 +51,11 @@ These are the competencies we work on. The icons are MATE's ROV skills (2027 SCO
 </tbody>
 </table>
 
-## Lessons
+## For students and families
 
-- [Season overview]({{ '/scout-curriculum/overview/' | relative_url }}): all nine sessions on one page
-- [Session 1: predict, measure, test]({{ '/scout-curriculum/session-1/' | relative_url }})
-- [Session 2: electricity and the power wire]({{ '/scout-curriculum/session-2/' | relative_url }})
-- [Session 3: motor control and connections]({{ '/scout-curriculum/session-3/' | relative_url }})
-- [Session 4: requirements and design]({{ '/scout-curriculum/session-4/' | relative_url }})
-- [Session 5: build and diagram]({{ '/scout-curriculum/session-5/' | relative_url }})
-- [Session 6: first water and troubleshooting]({{ '/scout-curriculum/session-6/' | relative_url }})
+- [What you will learn]({{ '/scout-curriculum/competency-slides/' | relative_url }}) (slides)
+- [EDGE: how we learn and teach]({{ '/scout-curriculum/edge-slides/' | relative_url }}) (slides)
+- [Competency checklist]({{ '/scout-curriculum/competency-checklist/' | relative_url }}) (two pages, front and back)
 
 ## For the room
 
