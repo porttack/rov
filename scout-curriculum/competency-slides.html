@@ -1304,7 +1304,7 @@ function Stage({ slide, aspect, index }) {
       <div className={"stage compact ours " + arClass}>
         <p className="kicker">{slide.kicker}</p>
         <h1 className="slide-title">{slide.title}</h1>
-        <ol className="skill-list">{slide.skills.map(k => <li key={k[0]}><span>{k[0]}</span>{k[1].map(ic => <img key={ic[0]} src={iconSrc(ic)} alt={ic[1]} title={ic[1]} />)}</li>)}</ol>
+        <ol className="skill-list">{slide.skills.map(k => <li key={k[0]}><span>{k[0]}</span></li>)}</ol>
       </div>
     );
   }
