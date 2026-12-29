@@ -28,6 +28,10 @@ collections:
     output: true
     permalink: /rovmate/decks/:name/
 
+# Local preview only: "bundle exec jekyll serve" uses this port, so it does not collide
+# with another site on 4000. GitHub Pages ignores it.
+port: 4010
+
 defaults:
   - scope:
       path: ""
