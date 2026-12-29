@@ -222,6 +222,7 @@ a new kind of page arrives. The FERPA and children's wording is a legal claim co
   and must stay out of every commit.
 - **"New for 2027" labels in the manuals are unreliable.** Diff against the
   previous year before calling anything new.
+- **MATE's skill icons** (`assets/img/mate-icons/`) are used with MATE's permission (the author, 2026-12-28). Credit them with the CC BY-NC-ND 4.0 link and "used with permission". The permission covers the icons, not manual text.
 - Original content is CC BY-NC-SA 4.0, code is MIT (see `LICENSE`). No ads,
   sponsor logos or donation links on teaching pages; team fundraising belongs
   on slvrov.

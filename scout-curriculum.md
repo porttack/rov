@@ -4,7 +4,7 @@ title: "Scout ROV Curriculum"
 permalink: /scout-curriculum/
 ---
 <!-- DRAFT NOTES, delete before publishing.
-Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material, with a competency table taken from the competencies page. MATE has not been asked about reusing the icons. The wording is Claude's; rewrite it in your own voice. -->
+Rebuilt 2026-12-27 at Eric's direction as the front page for the Scout material, with a competency table taken from the competencies page. MATE gave permission to use the icons (noted 2026-12-28). The wording is Claude's; rewrite it in your own voice. -->
 
 <p>A nine session season for MATE ROV Scout teams. It is still being written and has not been taught.</p>
 
