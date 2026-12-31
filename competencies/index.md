@@ -2,6 +2,7 @@
 layout: page
 title: "Competencies"
 permalink: /competencies/
+image: /assets/img/competencies-preview.jpg
 title_slides: /scout-curriculum/competency-slides/
 title_slides_label: What you will learn
 ---
