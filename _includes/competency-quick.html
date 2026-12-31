@@ -3,8 +3,8 @@
 <a href="{{ '/scout-curriculum/competency-slides/' | relative_url }}">What you will learn {% include slides-icon.html %}</a>
 </p>
 <ol class="cq-list">
-{% for c in site.data.competencies %}<li value="{{ c.n }}"><a href="{{ '/competencies/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a> <a class="cq-wb" href="{{ '/competencies/' | append: c.slug | append: '/workbook/' | relative_url }}">Workbook</a></li>
-{% endfor %}<li value="8"><a href="{{ '/competencies/#c8' | relative_url }}">Teamwork and organization</a> <span class="cq-none">no workbook yet</span></li>
-<li value="9"><a href="{{ '/competencies/#c9' | relative_url }}">Communication and documentation</a> <span class="cq-none">no workbook yet</span></li>
-<li value="10"><a href="{{ '/competencies/#c10' | relative_url }}">Software and systems</a> <span class="cq-none">no workbook yet</span></li>
+{% for c in site.data.competencies %}<li value="{{ c.n }}"><img class="cq-icon" src="{{ '/assets/img/competency-icons/' | append: c.slug | append: '.svg' | relative_url }}" alt=""> <a href="{{ '/competencies/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a> <a class="cq-wb" href="{{ '/competencies/' | append: c.slug | append: '/workbook/' | relative_url }}">Workbook</a></li>
+{% endfor %}<li value="8"><img class="cq-icon" src="{{ '/assets/img/competency-icons/' | append: 'teamwork-and-organization' | append: '.svg' | relative_url }}" alt=""> <a href="{{ '/competencies/#c8' | relative_url }}">Teamwork and organization</a> <span class="cq-none">no workbook yet</span></li>
+<li value="9"><img class="cq-icon" src="{{ '/assets/img/competency-icons/' | append: 'communication-and-documentation' | append: '.svg' | relative_url }}" alt=""> <a href="{{ '/competencies/#c9' | relative_url }}">Communication and documentation</a> <span class="cq-none">no workbook yet</span></li>
+<li value="10"><img class="cq-icon" src="{{ '/assets/img/competency-icons/' | append: 'software-and-systems' | append: '.svg' | relative_url }}" alt=""> <a href="{{ '/competencies/#c10' | relative_url }}">Software and systems</a> <span class="cq-none">no workbook yet</span></li>
 </ol>
