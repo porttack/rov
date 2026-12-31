@@ -248,7 +248,7 @@ and mains-adjacent power near teenagers is the real risk, not a syntax error.
 ## Local
 
 Jekyll with the `github-pages` gem and minima theme. Verification server on
-port 4010, never 4000: `bundle exec jekyll serve --port 4010`. Stop only a
+port 4012 (learn uses 4010), never 4000: `bundle exec jekyll serve --port 4012`. Stop only a
 server you started.
 
 Before moving content here, run the build and check the pages in a browser

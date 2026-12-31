@@ -581,3 +581,12 @@ a:has(> .slides-icon) { white-space: nowrap; }
   &:hover { background: $brand-color; color: #fff; text-decoration: none; }
 }
 .icon-credit { font-size: 13px; color: #666; }
+
+/* Competency quick list (_includes/competency-quick.html) */
+.cq-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.cq-buttons a, .cq-buttons a:visited { background: #6b3fa0; color: #fff; padding: 8px 16px; border-radius: 8px; font-weight: 600; }
+.cq-list { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, auto); grid-auto-flow: column; gap: 6px 14px; margin: 0 0 24px; padding: 0; list-style-position: inside; }
+.cq-list li { background: #f1eaf9; border-radius: 8px; padding: 7px 12px; margin: 0; }
+.cq-wb { float: right; font-size: 0.85em; border: 1px solid #6b3fa0; border-radius: 6px; padding: 0 8px; background: #fff; }
+.cq-none { float: right; font-size: 0.8em; color: #666; }
+@media (max-width: 700px) { .cq-list { display: block; } .cq-list li { margin-bottom: 6px; } }

@@ -29,8 +29,8 @@ collections:
     permalink: /rovmate/decks/:name/
 
 # Local preview only: "bundle exec jekyll serve" uses this port, so it does not collide
-# with another site on 4000. GitHub Pages ignores it.
-port: 4010
+# with another site on 4000, or learn on 4010. GitHub Pages ignores it.
+port: 4012
 
 defaults:
   - scope:

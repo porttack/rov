@@ -1,0 +1,10 @@
+<p class="cq-buttons">
+<a href="{{ '/competencies/checklist/' | relative_url }}">Competency checklist (checkoff sheet)</a>
+<a href="{{ '/scout-curriculum/competency-slides/' | relative_url }}">What you will learn {% include slides-icon.html %}</a>
+</p>
+<ol class="cq-list">
+{% for c in site.data.competencies %}<li value="{{ c.n }}"><a href="{{ '/competencies/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a> <a class="cq-wb" href="{{ '/competencies/' | append: c.slug | append: '/workbook/' | relative_url }}">Workbook</a></li>
+{% endfor %}<li value="8"><a href="{{ '/competencies/#c8' | relative_url }}">Teamwork and organization</a> <span class="cq-none">no workbook yet</span></li>
+<li value="9"><a href="{{ '/competencies/#c9' | relative_url }}">Communication and documentation</a> <span class="cq-none">no workbook yet</span></li>
+<li value="10"><a href="{{ '/competencies/#c10' | relative_url }}">Software and systems</a> <span class="cq-none">no workbook yet</span></li>
+</ol>

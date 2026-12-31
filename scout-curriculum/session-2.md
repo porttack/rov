@@ -88,7 +88,7 @@ Do not print these.
 |---|---|---|
 | 20 min | Setup | Duty card. New student gets the safety talk and a partner. |
 | 20 min | Ocean opener | This season's topic (see This season, above) |
-| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | Volts and ohms. Left out: lead storage, standing the meter, amps and the repeated warning. |
+| 20 min | Short lesson | Voltage, current, ground, fuse. Show the meter. [Meter slides]({{ '/scout-curriculum/angelfish-multimeter-pictures/' | relative_url }}?slides=1,3,4,5,6,9,10,11,12,13,16,2) ([original](https://docs.google.com/presentation/d/e/2PACX-1vQQmtfJgr958EwnIs4mHeInAdVA22NVUOaB35r6g2CjVZj4CBzTqzZXC9VqRRcdzcj1fs4ZxRsc_V79/pub?start=false&loop=false&delayms=3000)). Volts and ohms. Left out: lead storage, standing the meter, amps and the repeated warning. |
 | 35 min | Meter stations | Sheet Part 1 |
 | 30 min | Reversing switch | Sheet Part 2. [Switches](https://docs.google.com/presentation/d/e/2PACX-1vS87-iq1PT2Sxg2gHDr5IxD3xLUDWCJ1Pg8SIK3_OgzrH1tBLwpxf69Dx0fFs8KwAvm65sh5IB8q-gi/pub?start=false&loop=false&delayms=3000) ([notes]({{ '/rovmate/decks/switches/' | relative_url }})) |
 | 15 min | Break and food | |
